@@ -1,0 +1,14 @@
+{
+  "config": {
+    "target_words": 220,
+    "max_words": 300,
+    "overlap_words": 45
+  },
+  "total_chunks": 6219,
+  "unique_documents_covered": 244,
+  "min_chunk_words": 2,
+  "max_chunk_words": 300,
+  "mean_chunk_words": 231.96,
+  "unique_chunk_ids": 6219,
+  "elapsed_sec": 0.54
+}

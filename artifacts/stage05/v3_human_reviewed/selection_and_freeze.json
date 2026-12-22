@@ -1,0 +1,58 @@
+{
+  "frozen_utc": "2026-12-20T14:26:32.603069+00:00",
+  "selection_criterion": "Primary: val_mrr_at_5 DESC; Tie-breaker 1: val pairwise_accuracy DESC; Tie-breaker 2: val pos_minus_neg_gap DESC (NEVER public_eval).",
+  "selected_model_name": "config_a_pairwise_full49",
+  "selected_checkpoint_dir": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage05\\v3_human_reviewed\\models\\config_a_pairwise_full49",
+  "selected_val_diagnostics": {
+    "val_mrr_at_5": 1.0,
+    "per_question_mrr": {
+      "VQ01": 1.0,
+      "VQ02": 1.0,
+      "VQ03": 1.0,
+      "VQ04": 1.0
+    },
+    "mean_pos_logit": 1.2035,
+    "mean_hard_neg_logit": -4.7855,
+    "pos_minus_neg_gap": 5.989,
+    "min_pos_logit": -10.9426,
+    "max_neg_logit": 0.3081,
+    "pairwise_accuracy_on_val": 0.875
+  },
+  "zero_shot_val_diagnostics": {
+    "val_mrr_at_5": 1.0,
+    "per_question_mrr": {
+      "VQ01": 1.0,
+      "VQ02": 1.0,
+      "VQ03": 1.0,
+      "VQ04": 1.0
+    },
+    "mean_pos_logit": 1.4806,
+    "mean_hard_neg_logit": -4.7154,
+    "pos_minus_neg_gap": 6.1961,
+    "min_pos_logit": -11.088,
+    "max_neg_logit": 0.8819,
+    "pairwise_accuracy_on_val": 0.875
+  },
+  "note_vs_zero_shot": "NOTE_ZERO_SHOT_HAD_LARGER_VAL_LOGIT_GAP_THAN_ALL_FINE_TUNED_RUNS",
+  "ranking_order_on_val": [
+    {
+      "run": "config_a_pairwise_full49",
+      "val_mrr_at_5": 1.0,
+      "pairwise_accuracy_on_val": 0.875,
+      "pos_minus_neg_gap": 5.989
+    },
+    {
+      "run": "config_c_pairwise_no_shortcut39",
+      "val_mrr_at_5": 1.0,
+      "pairwise_accuracy_on_val": 0.875,
+      "pos_minus_neg_gap": 5.6407
+    },
+    {
+      "run": "config_b_bce_full49",
+      "val_mrr_at_5": 1.0,
+      "pairwise_accuracy_on_val": 0.875,
+      "pos_minus_neg_gap": 5.3986
+    }
+  ],
+  "public_eval_accessed_before_freeze": false
+}

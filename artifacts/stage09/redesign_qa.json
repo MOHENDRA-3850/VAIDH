@@ -1,0 +1,128 @@
+{
+  "baseUrl": "http://127.0.0.1:8000",
+  "timestamp": "2026-12-20T22:04:20.309Z",
+  "desktopScreenshots": [
+    "01_hero_initial.png",
+    "02_court_assembly.png",
+    "03_court_completed.png",
+    "04_disintegration_morph.png",
+    "05_lady_justice_assembly.png",
+    "06_lady_justice_completed.png",
+    "07_ashoka_heritage_reveal.png",
+    "08_vaidh_reveal.png",
+    "09_heritage_gallery.png",
+    "10_india_map_peacock.png",
+    "11_full_landing_desktop.png",
+    "12_workspace_overview.png",
+    "13_workspace_documents.png",
+    "14_workspace_search.png",
+    "15_workspace_graphrag.png",
+    "16_workspace_comparison.png",
+    "17_workspace_claims.png",
+    "18_workspace_meetings.png",
+    "19_workspace_security.png",
+    "20_tablet_768x1024.png"
+  ],
+  "mobileScreenshots": [
+    "01_mobile_hero_court_390x844.png",
+    "02_mobile_morph_stream_390x844.png",
+    "03_mobile_lady_justice_390x844.png",
+    "04_mobile_ashoka_heritage_390x844.png",
+    "05_mobile_vaidh_reveal_390x844.png",
+    "06_mobile_drawer_open_390x844.png",
+    "07_mobile_heritage_gallery_390x844.png",
+    "08_mobile_india_map_390x844.png",
+    "09_mobile_workspace_overview_390x844.png",
+    "10_mobile_workspace_drawer_390x844.png",
+    "11_mobile_workspace_search_390x844.png",
+    "12_mobile_workspace_comparison_390x844.png",
+    "13_mobile_landscape_844x390.png",
+    "14_tablet_landscape_1024x768.png"
+  ],
+  "viewportAudits": [
+    {
+      "viewport": "360x800",
+      "innerWidth": 360,
+      "scrollWidth": 360,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "375x812",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "390x844",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "393x873",
+      "innerWidth": 393,
+      "scrollWidth": 393,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "430x932",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "768x1024",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "1024x768",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "1280x800",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    },
+    {
+      "viewport": "1440x900",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowPx": 0,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "hasCanvas": true
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "webglDetected": true
+}

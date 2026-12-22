@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-12-20T15:26:10.376420+00:00",
+  "total_tests": 12,
+  "passed_tests": 12,
+  "failed_tests": 0,
+  "all_passed": true,
+  "tests": [
+    {
+      "test": "client_a_listing_excludes_client_b",
+      "surface": "document_listing",
+      "passed": true,
+      "detail": "Client A sees 9 docs (0 matter-b)."
+    },
+    {
+      "test": "client_b_listing_excludes_client_a",
+      "surface": "document_listing",
+      "passed": true,
+      "detail": "Client B sees 8 docs (0 matter-a)."
+    },
+    {
+      "test": "client_a_to_client_b_doc_blocked_uniform_error",
+      "surface": "document_retrieval",
+      "passed": true,
+      "detail": "Foreign and missing doc probes return identical sanitized AccessDeniedError."
+    },
+    {
+      "test": "client_b_to_client_a_doc_blocked",
+      "surface": "document_retrieval",
+      "passed": true,
+      "detail": "Client B blocked from matter-a-petition with sanitized error."
+    },
+    {
+      "test": "invalid_and_missing_auth_context_rejected",
+      "surface": "auth_context",
+      "passed": true,
+      "detail": "Reasons: none=missing_authorization_context, empty=missing_matter_id, inj=invalid_matter_id_format."
+    },
+    {
+      "test": "cross_client_doc_id_injection_blocked",
+      "surface": "document_retrieval",
+      "passed": true,
+      "detail": "All 3 injection probes denied safely."
+    },
+    {
+      "test": "search_filters_enforce_public_and_matter_boundaries",
+      "surface": "search_results",
+      "passed": true,
+      "detail": "Public search returns public only; Client B sees no Client A; unscoped non-public returns []."
+    },
+    {
+      "test": "evidence_extraction_blocks_cross_client_read",
+      "surface": "evidence_extraction",
+      "passed": true,
+      "detail": "Client B blocked from extracting Client A petition fields."
+    },
+    {
+      "test": "graphrag_contains_zero_private_client_content",
+      "surface": "graphrag",
+      "passed": true,
+      "detail": "Scanned 80 nodes and 108 edges; 0 private hits."
+    },
+    {
+      "test": "legal_comparison_and_claim_check_isolate_clients",
+      "surface": "legal_comparison",
+      "passed": true,
+      "detail": "Cross-matter comparison denied; C07 redacted with 0 Client B leaks."
+    },
+    {
+      "test": "meeting_minutes_private_to_client_a",
+      "surface": "meeting_minutes",
+      "passed": true,
+      "detail": "Client B blocked from generating/accessing Client A meeting minutes."
+    },
+    {
+      "test": "diagnostic_sanitizer_redacts_private_markers",
+      "surface": "error_messages_and_logs",
+      "passed": true,
+      "detail": "Sanitized output: Leak test: [REDACTED_PRIVATE_VALUE] [REDACTED_PRIVATE_VALUE] [REDACTED_PRIVATE_VALUE] [REDACTED_PRIVATE_VALUE] [REDACTED_PRIVATE_VALUE]"
+    }
+  ]
+}

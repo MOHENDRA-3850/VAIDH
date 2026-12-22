@@ -1,0 +1,285 @@
+{
+  "created_utc": "2026-12-20T14:26:32.570332+00:00",
+  "dataset_version": "v3_human_reviewed",
+  "human_confirmed_active_pairs": 65,
+  "manual_review_requirement_met": true,
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "common_hyperparams": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "epochs": 3,
+    "batch_size": 4,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "max_length": 256,
+    "patience": 2,
+    "seed": 42,
+    "local_files_only": true
+  },
+  "public_eval_accessed_during_training_or_selection": false,
+  "zero_shot_val_diagnostics": {
+    "val_mrr_at_5": 1.0,
+    "per_question_mrr": {
+      "VQ01": 1.0,
+      "VQ02": 1.0,
+      "VQ03": 1.0,
+      "VQ04": 1.0
+    },
+    "mean_pos_logit": 1.4806,
+    "mean_hard_neg_logit": -4.7154,
+    "pos_minus_neg_gap": 6.1961,
+    "min_pos_logit": -11.088,
+    "max_neg_logit": 0.8819,
+    "pairwise_accuracy_on_val": 0.875
+  },
+  "runs": {
+    "config_a_pairwise_full49": {
+      "description": "Full 49 human-reviewed train rows; pairwise margin loss",
+      "checkpoint_dir": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage05\\v3_human_reviewed\\models\\config_a_pairwise_full49",
+      "elapsed_seconds": 124.81,
+      "training_metadata": {
+        "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        "training_mode": "full_weight_fine_tuning",
+        "objective": "pairwise_margin",
+        "hyperparams": {
+          "epochs_requested": 3,
+          "best_epoch": 1,
+          "batch_size": 4,
+          "lr": 2e-05,
+          "weight_decay": 0.01,
+          "max_length": 256,
+          "margin": 1.0,
+          "seed": 42,
+          "patience": 2
+        },
+        "train_examples": 49,
+        "val_mrr_before_training": 1.0,
+        "best_val_mrr_at_5": 1.0,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.332502,
+            "steps": 13,
+            "rss_mib": 892.75,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.257217,
+            "steps": 13,
+            "rss_mib": 900.95,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.073501,
+            "steps": 13,
+            "rss_mib": 831.34,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          }
+        ],
+        "ram_start_mib": 406.44,
+        "ram_peak_mib": 1041.73,
+        "ram_end_mib": 820.39
+      },
+      "val_diagnostics": {
+        "val_mrr_at_5": 1.0,
+        "per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        },
+        "mean_pos_logit": 1.2035,
+        "mean_hard_neg_logit": -4.7855,
+        "pos_minus_neg_gap": 5.989,
+        "min_pos_logit": -10.9426,
+        "max_neg_logit": 0.3081,
+        "pairwise_accuracy_on_val": 0.875
+      }
+    },
+    "config_b_bce_full49": {
+      "description": "Objective ablation: same 49 human-reviewed train rows; pointwise BCE loss",
+      "checkpoint_dir": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage05\\v3_human_reviewed\\models\\config_b_bce_full49",
+      "elapsed_seconds": 69.27,
+      "training_metadata": {
+        "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        "training_mode": "full_weight_fine_tuning",
+        "objective": "pointwise_bce",
+        "hyperparams": {
+          "epochs_requested": 3,
+          "best_epoch": 1,
+          "batch_size": 4,
+          "lr": 2e-05,
+          "weight_decay": 0.01,
+          "max_length": 256,
+          "margin": null,
+          "seed": 42,
+          "patience": 2
+        },
+        "train_examples": 49,
+        "val_mrr_before_training": 1.0,
+        "best_val_mrr_at_5": 1.0,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.840602,
+            "steps": 13,
+            "rss_mib": 817.39,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.539074,
+            "steps": 13,
+            "rss_mib": 875.37,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.308854,
+            "steps": 13,
+            "rss_mib": 889.1,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          }
+        ],
+        "ram_start_mib": 379.08,
+        "ram_peak_mib": 1013.49,
+        "ram_end_mib": 880.12
+      },
+      "val_diagnostics": {
+        "val_mrr_at_5": 1.0,
+        "per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        },
+        "mean_pos_logit": 1.9339,
+        "mean_hard_neg_logit": -3.4648,
+        "pos_minus_neg_gap": 5.3986,
+        "min_pos_logit": -10.1902,
+        "max_neg_logit": 1.2073,
+        "pairwise_accuracy_on_val": 0.875
+      }
+    },
+    "config_c_pairwise_no_shortcut39": {
+      "description": "Shortcut ablation: 39 train rows (excludes 10 reused sc-fe54c077efe58bec easy negatives); pairwise margin loss",
+      "checkpoint_dir": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage05\\v3_human_reviewed\\models\\config_c_pairwise_no_shortcut39",
+      "elapsed_seconds": 89.42,
+      "training_metadata": {
+        "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        "training_mode": "full_weight_fine_tuning",
+        "objective": "pairwise_margin",
+        "hyperparams": {
+          "epochs_requested": 3,
+          "best_epoch": 1,
+          "batch_size": 4,
+          "lr": 2e-05,
+          "weight_decay": 0.01,
+          "max_length": 256,
+          "margin": 1.0,
+          "seed": 42,
+          "patience": 2
+        },
+        "train_examples": 34,
+        "val_mrr_before_training": 1.0,
+        "best_val_mrr_at_5": 1.0,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.832434,
+            "steps": 9,
+            "rss_mib": 744.59,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.221285,
+            "steps": 9,
+            "rss_mib": 878.65,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.129425,
+            "steps": 9,
+            "rss_mib": 844.41,
+            "val_mrr_at_5": 1.0,
+            "val_per_question_mrr": {
+              "VQ01": 1.0,
+              "VQ02": 1.0,
+              "VQ03": 1.0,
+              "VQ04": 1.0
+            }
+          }
+        ],
+        "ram_start_mib": 463.41,
+        "ram_peak_mib": 910.88,
+        "ram_end_mib": 837.26
+      },
+      "val_diagnostics": {
+        "val_mrr_at_5": 1.0,
+        "per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        },
+        "mean_pos_logit": 1.0788,
+        "mean_hard_neg_logit": -4.5619,
+        "pos_minus_neg_gap": 5.6407,
+        "min_pos_logit": -10.8925,
+        "max_neg_logit": 0.4369,
+        "pairwise_accuracy_on_val": 0.875
+      }
+    }
+  }
+}

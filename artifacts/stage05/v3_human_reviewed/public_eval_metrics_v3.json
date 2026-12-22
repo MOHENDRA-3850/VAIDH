@@ -1,0 +1,3570 @@
+{
+  "pool_file": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage03\\hybrid_candidate_pools_q01_q10.jsonl",
+  "pool_sizes": {
+    "Q01": 20,
+    "Q02": 20,
+    "Q03": 20,
+    "Q04": 20,
+    "Q05": 20,
+    "Q06": 20,
+    "Q07": 20,
+    "Q08": 20,
+    "Q09": 20,
+    "Q10": 20
+  },
+  "overlap_threshold": 0.3,
+  "inference_time_sec": {
+    "hybrid_baseline": 0.0,
+    "pretrained_zero_shot": 13.02,
+    "frozen_v3_config_a_pairwise_full49": 13.18
+  },
+  "aggregate_metrics": {
+    "hybrid_baseline": {
+      "strict_doc_recall_at_5": 0.9,
+      "strict_doc_mrr_at_5": 0.7833,
+      "dedup_doc_recall_at_5": 1.0,
+      "dedup_doc_mrr_at_5": 0.8167,
+      "passage_recall_at_5": 0.6,
+      "passage_mrr_at_5": 0.4033
+    },
+    "pretrained_zero_shot": {
+      "strict_doc_recall_at_5": 0.85,
+      "strict_doc_mrr_at_5": 0.7333,
+      "dedup_doc_recall_at_5": 1.0,
+      "dedup_doc_mrr_at_5": 0.7583,
+      "passage_recall_at_5": 0.5,
+      "passage_mrr_at_5": 0.3833
+    },
+    "frozen_v3_config_a_pairwise_full49": {
+      "strict_doc_recall_at_5": 0.85,
+      "strict_doc_mrr_at_5": 0.7333,
+      "dedup_doc_recall_at_5": 1.0,
+      "dedup_doc_mrr_at_5": 0.7583,
+      "passage_recall_at_5": 0.5,
+      "passage_mrr_at_5": 0.3667
+    }
+  },
+  "per_question": {
+    "Q01": {
+      "query_text": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "gold_document_ids": [
+        "sc-796c056cd27c4167"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 0.3333333333333333,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.3333333333333333,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.032522
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c3338e8abc4a9f30",
+              "document_id": "sc-26aa2adfaf277f30",
+              "score": 0.032266
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-17f85d5c51025875",
+              "document_id": "sc-796c056cd27c4167",
+              "score": 0.03009
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-d813543c171cc233",
+              "document_id": "sc-796c056cd27c4167",
+              "score": 0.030077
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-a09e326a570c42f0",
+              "document_id": "sc-796c056cd27c4167",
+              "score": 0.029462
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 0.3333333333333333,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.3333333333333333,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.995963,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c3338e8abc4a9f30",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.796664,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.553746,
+              "original_hybrid_rank": 6
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-40a332c4c5ea76de",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.445155,
+              "original_hybrid_rank": 12
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-17f85d5c51025875",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 4.191695,
+              "original_hybrid_rank": 3
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.995963
+            },
+            {
+              "chunk_id": "rc-c3338e8abc4a9f30",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.796664
+            },
+            {
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.553746
+            },
+            {
+              "chunk_id": "rc-40a332c4c5ea76de",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.445155
+            },
+            {
+              "chunk_id": "rc-17f85d5c51025875",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 4.191695
+            },
+            {
+              "chunk_id": "rc-c4c4cb103904eb9a",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 3.914082
+            },
+            {
+              "chunk_id": "rc-d813543c171cc233",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.398252
+            },
+            {
+              "chunk_id": "rc-c88edef4ee8e82b9",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 2.918544
+            },
+            {
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.893258
+            },
+            {
+              "chunk_id": "rc-a09e326a570c42f0",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 2.252275
+            },
+            {
+              "chunk_id": "rc-82dc12d8c54322eb",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 2.161984
+            },
+            {
+              "chunk_id": "rc-b3b5962f7b0dbe12",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 1.946345
+            },
+            {
+              "chunk_id": "rc-ad0295158f59f38f",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.747638
+            },
+            {
+              "chunk_id": "rc-181dea3d2b8f5739",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 1.388547
+            },
+            {
+              "chunk_id": "rc-d110d264b31ea099",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.548749
+            },
+            {
+              "chunk_id": "rc-4e805ef48a852487",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 0.098386
+            },
+            {
+              "chunk_id": "rc-97924630f09b3c35",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -0.104191
+            },
+            {
+              "chunk_id": "rc-5275e2b8f08bcef8",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -1.215255
+            },
+            {
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -3.244062
+            },
+            {
+              "chunk_id": "rc-3169943910e87b0f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -6.448948
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 0.3333333333333333,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.3333333333333333,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.745873,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c3338e8abc4a9f30",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.426955,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.130902,
+              "original_hybrid_rank": 6
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-40a332c4c5ea76de",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.087976,
+              "original_hybrid_rank": 12
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-17f85d5c51025875",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.867342,
+              "original_hybrid_rank": 3
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.745873
+            },
+            {
+              "chunk_id": "rc-c3338e8abc4a9f30",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.426955
+            },
+            {
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.130902
+            },
+            {
+              "chunk_id": "rc-40a332c4c5ea76de",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 4.087976
+            },
+            {
+              "chunk_id": "rc-17f85d5c51025875",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.867342
+            },
+            {
+              "chunk_id": "rc-c4c4cb103904eb9a",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 3.506172
+            },
+            {
+              "chunk_id": "rc-d813543c171cc233",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.00686
+            },
+            {
+              "chunk_id": "rc-c88edef4ee8e82b9",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 2.528251
+            },
+            {
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.525898
+            },
+            {
+              "chunk_id": "rc-a09e326a570c42f0",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 2.000044
+            },
+            {
+              "chunk_id": "rc-82dc12d8c54322eb",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.784674
+            },
+            {
+              "chunk_id": "rc-b3b5962f7b0dbe12",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 1.714532
+            },
+            {
+              "chunk_id": "rc-ad0295158f59f38f",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.509132
+            },
+            {
+              "chunk_id": "rc-181dea3d2b8f5739",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.981172
+            },
+            {
+              "chunk_id": "rc-d110d264b31ea099",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.131381
+            },
+            {
+              "chunk_id": "rc-4e805ef48a852487",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 0.000481
+            },
+            {
+              "chunk_id": "rc-97924630f09b3c35",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -0.508171
+            },
+            {
+              "chunk_id": "rc-5275e2b8f08bcef8",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -1.539932
+            },
+            {
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -3.317277
+            },
+            {
+              "chunk_id": "rc-3169943910e87b0f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -5.905768
+            }
+          ]
+        }
+      }
+    },
+    "Q02": {
+      "query_text": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "gold_document_ids": [
+        "sc-7e4e483983b04ca5"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 0.0,
+            "strict_doc_mrr_at_5": 0.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.3333333333333333,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.032002
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-a7b7885897c4f3dc",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.032002
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-185225628233875c",
+              "document_id": "sc-26aa2adfaf277f30",
+              "score": 0.031545
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.030092
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.03009
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 0.0,
+            "strict_doc_mrr_at_5": 0.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.25,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.928544,
+              "original_hybrid_rank": 10
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.740932,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.584111,
+              "original_hybrid_rank": 9
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-13fb98a1e36b05b8",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.352414,
+              "original_hybrid_rank": 8
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.330194,
+              "original_hybrid_rank": 4
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.928544
+            },
+            {
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.740932
+            },
+            {
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.584111
+            },
+            {
+              "chunk_id": "rc-13fb98a1e36b05b8",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.352414
+            },
+            {
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.330194
+            },
+            {
+              "chunk_id": "rc-bc98a79a7d41fb8f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.18506
+            },
+            {
+              "chunk_id": "rc-a7b7885897c4f3dc",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.992265
+            },
+            {
+              "chunk_id": "rc-185225628233875c",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 2.479256
+            },
+            {
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.123332
+            },
+            {
+              "chunk_id": "rc-40a332c4c5ea76de",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.821072
+            },
+            {
+              "chunk_id": "rc-fac71964e48a9574",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.823764
+            },
+            {
+              "chunk_id": "rc-a09e326a570c42f0",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -0.030819
+            },
+            {
+              "chunk_id": "rc-959a0d510b898d82",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": -0.065194
+            },
+            {
+              "chunk_id": "rc-f2cbc11e134828e6",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": -0.166331
+            },
+            {
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -0.229853
+            },
+            {
+              "chunk_id": "rc-ede3e661dab700e3",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -0.259116
+            },
+            {
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.379292
+            },
+            {
+              "chunk_id": "rc-fc43e243da997419",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -3.194422
+            },
+            {
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -4.465735
+            },
+            {
+              "chunk_id": "rc-ff1d0a09b8a7abce",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -6.447636
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 0.0,
+            "strict_doc_mrr_at_5": 0.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.25,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.556207,
+              "original_hybrid_rank": 10
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.391238,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.356751,
+              "original_hybrid_rank": 9
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-13fb98a1e36b05b8",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.066594,
+              "original_hybrid_rank": 8
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.95808,
+              "original_hybrid_rank": 4
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.556207
+            },
+            {
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.391238
+            },
+            {
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.356751
+            },
+            {
+              "chunk_id": "rc-13fb98a1e36b05b8",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": 3.066594
+            },
+            {
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.95808
+            },
+            {
+              "chunk_id": "rc-bc98a79a7d41fb8f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.757637
+            },
+            {
+              "chunk_id": "rc-a7b7885897c4f3dc",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.546839
+            },
+            {
+              "chunk_id": "rc-185225628233875c",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 2.28304
+            },
+            {
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 1.881171
+            },
+            {
+              "chunk_id": "rc-40a332c4c5ea76de",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.399159
+            },
+            {
+              "chunk_id": "rc-fac71964e48a9574",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.608322
+            },
+            {
+              "chunk_id": "rc-959a0d510b898d82",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 0.180532
+            },
+            {
+              "chunk_id": "rc-ede3e661dab700e3",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.116264
+            },
+            {
+              "chunk_id": "rc-f2cbc11e134828e6",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": -0.006655
+            },
+            {
+              "chunk_id": "rc-a09e326a570c42f0",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -0.21163
+            },
+            {
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -0.331502
+            },
+            {
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.470182
+            },
+            {
+              "chunk_id": "rc-fc43e243da997419",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -3.033858
+            },
+            {
+              "chunk_id": "rc-f955386d12e88e66",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -4.285524
+            },
+            {
+              "chunk_id": "rc-ff1d0a09b8a7abce",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -5.720287
+            }
+          ]
+        }
+      }
+    },
+    "Q03": {
+      "query_text": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "gold_document_ids": [
+        "sc-2438a5933b0f5db1"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.032266
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.032018
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.031054
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-185225628233875c",
+              "document_id": "sc-26aa2adfaf277f30",
+              "score": 0.03101
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-f147c2d57161fa63",
+              "document_id": "sc-2438a5933b0f5db1",
+              "score": 0.030415
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.869651,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-ede3e661dab700e3",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.657688,
+              "original_hybrid_rank": 7
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-66fc4891fb26145b",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.868522,
+              "original_hybrid_rank": 11
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.733778,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.634675,
+              "original_hybrid_rank": 9
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.869651
+            },
+            {
+              "chunk_id": "rc-ede3e661dab700e3",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.657688
+            },
+            {
+              "chunk_id": "rc-66fc4891fb26145b",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.868522
+            },
+            {
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.733778
+            },
+            {
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.634675
+            },
+            {
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.416854
+            },
+            {
+              "chunk_id": "rc-f147c2d57161fa63",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.394404
+            },
+            {
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.337739
+            },
+            {
+              "chunk_id": "rc-f2cbc11e134828e6",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 2.323549
+            },
+            {
+              "chunk_id": "rc-819ea13a92b80739",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.323152
+            },
+            {
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.084698
+            },
+            {
+              "chunk_id": "rc-959a0d510b898d82",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 2.073447
+            },
+            {
+              "chunk_id": "rc-185225628233875c",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.433807
+            },
+            {
+              "chunk_id": "rc-70758f91cf93badb",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.735813
+            },
+            {
+              "chunk_id": "rc-b7896cd961f46789",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -0.602639
+            },
+            {
+              "chunk_id": "rc-bc98a79a7d41fb8f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.013234
+            },
+            {
+              "chunk_id": "rc-0d7a1169fd40b696",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.135297
+            },
+            {
+              "chunk_id": "rc-3169943910e87b0f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.845158
+            },
+            {
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -4.352832
+            },
+            {
+              "chunk_id": "rc-53cfc6a8aa83e9bf",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -5.074781
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.766522,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-ede3e661dab700e3",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.659656,
+              "original_hybrid_rank": 7
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.719312,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.43417,
+              "original_hybrid_rank": 14
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-66fc4891fb26145b",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.420956,
+              "original_hybrid_rank": 11
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-f0a4053ca98262c7",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 5.766522
+            },
+            {
+              "chunk_id": "rc-ede3e661dab700e3",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 4.659656
+            },
+            {
+              "chunk_id": "rc-09d2400908e78e0e",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.719312
+            },
+            {
+              "chunk_id": "rc-fcf6daf7cb1a6266",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.43417
+            },
+            {
+              "chunk_id": "rc-66fc4891fb26145b",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 3.420956
+            },
+            {
+              "chunk_id": "rc-f88003c88c323f1a",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 3.420197
+            },
+            {
+              "chunk_id": "rc-f2cbc11e134828e6",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 2.606459
+            },
+            {
+              "chunk_id": "rc-959a0d510b898d82",
+              "document_id": "sc-7e4e483983b04ca5",
+              "reranker_score": 2.440565
+            },
+            {
+              "chunk_id": "rc-cdd1379c1472a8c6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 2.342742
+            },
+            {
+              "chunk_id": "rc-f147c2d57161fa63",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 1.970094
+            },
+            {
+              "chunk_id": "rc-819ea13a92b80739",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 1.898635
+            },
+            {
+              "chunk_id": "rc-185225628233875c",
+              "document_id": "sc-26aa2adfaf277f30",
+              "reranker_score": 1.660194
+            },
+            {
+              "chunk_id": "rc-c879a2c672c5b049",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 1.572061
+            },
+            {
+              "chunk_id": "rc-70758f91cf93badb",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": 0.218642
+            },
+            {
+              "chunk_id": "rc-b7896cd961f46789",
+              "document_id": "sc-796c056cd27c4167",
+              "reranker_score": -0.849357
+            },
+            {
+              "chunk_id": "rc-bc98a79a7d41fb8f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.222887
+            },
+            {
+              "chunk_id": "rc-0d7a1169fd40b696",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -1.86936
+            },
+            {
+              "chunk_id": "rc-3169943910e87b0f",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -2.126161
+            },
+            {
+              "chunk_id": "rc-041446dcaa1b529a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -3.969145
+            },
+            {
+              "chunk_id": "rc-53cfc6a8aa83e9bf",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -4.781261
+            }
+          ]
+        }
+      }
+    },
+    "Q04": {
+      "query_text": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "gold_document_ids": [
+        "sc-efbf193a24e75f12"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.2,
+            "first_passage_hit_rank": 5
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "score": 0.032522
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-5e7bae237bd1fda1",
+              "document_id": "sc-efbf193a24e75f12",
+              "score": 0.032002
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-af9ca4f2964b67b9",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "score": 0.031778
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "score": 0.03125
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-47171c43ce4d7aca",
+              "document_id": "sc-efbf193a24e75f12",
+              "score": 0.03031
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 0.5,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.5,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 4.336051,
+              "original_hybrid_rank": 4
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 4.268286,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-0a2eb54d2d1680fe",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 3.137898,
+              "original_hybrid_rank": 6
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-9f28f0f6a2c61ce9",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.752704,
+              "original_hybrid_rank": 7
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-b41fe2683655747b",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.085263,
+              "original_hybrid_rank": 8
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 4.336051
+            },
+            {
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 4.268286
+            },
+            {
+              "chunk_id": "rc-0a2eb54d2d1680fe",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 3.137898
+            },
+            {
+              "chunk_id": "rc-9f28f0f6a2c61ce9",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.752704
+            },
+            {
+              "chunk_id": "rc-b41fe2683655747b",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.085263
+            },
+            {
+              "chunk_id": "rc-af9ca4f2964b67b9",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 1.852811
+            },
+            {
+              "chunk_id": "rc-5e7bae237bd1fda1",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 1.160856
+            },
+            {
+              "chunk_id": "rc-47171c43ce4d7aca",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 1.0848
+            },
+            {
+              "chunk_id": "rc-02df2f34b32813e8",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 0.862213
+            },
+            {
+              "chunk_id": "rc-30cae6bcdcd030b3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 0.418671
+            },
+            {
+              "chunk_id": "rc-41b3a4a5309b4e06",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.01544
+            },
+            {
+              "chunk_id": "rc-9cb3712b50a05244",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -0.05696
+            },
+            {
+              "chunk_id": "rc-d31874a76a587e45",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.650758
+            },
+            {
+              "chunk_id": "rc-c1dc761b7f94386f",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -0.761656
+            },
+            {
+              "chunk_id": "rc-611dfbbbfd695ee2",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.215329
+            },
+            {
+              "chunk_id": "rc-f5f63a0b924070e5",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.856378
+            },
+            {
+              "chunk_id": "rc-16937dc9a9a1b9e0",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -2.352494
+            },
+            {
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -3.696568
+            },
+            {
+              "chunk_id": "rc-6ea6bc10fd1aa756",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -3.716379
+            },
+            {
+              "chunk_id": "rc-40bd03ec4e322c54",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -4.569666
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 0.5,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.5,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 4.225618,
+              "original_hybrid_rank": 4
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 4.213275,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-0a2eb54d2d1680fe",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 2.754168,
+              "original_hybrid_rank": 6
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-9f28f0f6a2c61ce9",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.716373,
+              "original_hybrid_rank": 7
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-b41fe2683655747b",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.000179,
+              "original_hybrid_rank": 8
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 4.225618
+            },
+            {
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 4.213275
+            },
+            {
+              "chunk_id": "rc-0a2eb54d2d1680fe",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 2.754168
+            },
+            {
+              "chunk_id": "rc-9f28f0f6a2c61ce9",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.716373
+            },
+            {
+              "chunk_id": "rc-b41fe2683655747b",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 2.000179
+            },
+            {
+              "chunk_id": "rc-af9ca4f2964b67b9",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 1.752513
+            },
+            {
+              "chunk_id": "rc-47171c43ce4d7aca",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 1.288729
+            },
+            {
+              "chunk_id": "rc-5e7bae237bd1fda1",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 0.77163
+            },
+            {
+              "chunk_id": "rc-02df2f34b32813e8",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": 0.408087
+            },
+            {
+              "chunk_id": "rc-41b3a4a5309b4e06",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.218279
+            },
+            {
+              "chunk_id": "rc-30cae6bcdcd030b3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.195034
+            },
+            {
+              "chunk_id": "rc-9cb3712b50a05244",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -0.294372
+            },
+            {
+              "chunk_id": "rc-d31874a76a587e45",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.671036
+            },
+            {
+              "chunk_id": "rc-c1dc761b7f94386f",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -1.232623
+            },
+            {
+              "chunk_id": "rc-611dfbbbfd695ee2",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.42895
+            },
+            {
+              "chunk_id": "rc-f5f63a0b924070e5",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.314669
+            },
+            {
+              "chunk_id": "rc-16937dc9a9a1b9e0",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -2.597127
+            },
+            {
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -3.446425
+            },
+            {
+              "chunk_id": "rc-40bd03ec4e322c54",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -3.696673
+            },
+            {
+              "chunk_id": "rc-6ea6bc10fd1aa756",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -3.7746
+            }
+          ]
+        }
+      }
+    },
+    "Q05": {
+      "query_text": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "gold_document_ids": [
+        "sc-4c4284c9c3e39208"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 0.5,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.5,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.5,
+            "first_passage_hit_rank": 2
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "score": 0.032522
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-53c69a57a003b8c5",
+              "document_id": "sc-4c4284c9c3e39208",
+              "score": 0.032522
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-0f072b5896dba027",
+              "document_id": "sc-4c4284c9c3e39208",
+              "score": 0.030798
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "score": 0.030798
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-86a3ed54ff380a2c",
+              "document_id": "sc-4c4284c9c3e39208",
+              "score": 0.030777
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-53c69a57a003b8c5",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 5.601126,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 2.277957,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-0f072b5896dba027",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 1.496186,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-86a3ed54ff380a2c",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -0.590062,
+              "original_hybrid_rank": 5
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-57446bc709e463ad",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.952109,
+              "original_hybrid_rank": 7
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-53c69a57a003b8c5",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 5.601126
+            },
+            {
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 2.277957
+            },
+            {
+              "chunk_id": "rc-0f072b5896dba027",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 1.496186
+            },
+            {
+              "chunk_id": "rc-86a3ed54ff380a2c",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -0.590062
+            },
+            {
+              "chunk_id": "rc-57446bc709e463ad",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.952109
+            },
+            {
+              "chunk_id": "rc-0f920e03ff35fcf9",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.969249
+            },
+            {
+              "chunk_id": "rc-a77b4c53957876e3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.187853
+            },
+            {
+              "chunk_id": "rc-9e76bfe95a9f4720",
+              "document_id": "sc-71a194b827fe7b96",
+              "reranker_score": -2.613133
+            },
+            {
+              "chunk_id": "rc-bb2a4705af8a38be",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -2.978797
+            },
+            {
+              "chunk_id": "rc-bef03d9fae79a693",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.984058
+            },
+            {
+              "chunk_id": "rc-68b53d74342de8e9",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.006322
+            },
+            {
+              "chunk_id": "rc-fb028392989a7c34",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -3.153438
+            },
+            {
+              "chunk_id": "rc-08d3d4f998441e23",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -3.294993
+            },
+            {
+              "chunk_id": "rc-30cae6bcdcd030b3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -3.319
+            },
+            {
+              "chunk_id": "rc-40dd7f4e7b42b69b",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -3.601103
+            },
+            {
+              "chunk_id": "rc-edcc0d0d9ddcec0e",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -3.829004
+            },
+            {
+              "chunk_id": "rc-3c823e9084b0b305",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -3.862918
+            },
+            {
+              "chunk_id": "rc-15ba389c14389b8c",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -3.887268
+            },
+            {
+              "chunk_id": "rc-81e92a59cca4c194",
+              "document_id": "sc-136cc12d6adecfe4",
+              "reranker_score": -4.655653
+            },
+            {
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -5.770052
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-53c69a57a003b8c5",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 5.29829,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 1.900659,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-0f072b5896dba027",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 0.809069,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-86a3ed54ff380a2c",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -0.976123,
+              "original_hybrid_rank": 5
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-0f920e03ff35fcf9",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.979495,
+              "original_hybrid_rank": 8
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-53c69a57a003b8c5",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 5.29829
+            },
+            {
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 1.900659
+            },
+            {
+              "chunk_id": "rc-0f072b5896dba027",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": 0.809069
+            },
+            {
+              "chunk_id": "rc-86a3ed54ff380a2c",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -0.976123
+            },
+            {
+              "chunk_id": "rc-0f920e03ff35fcf9",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.979495
+            },
+            {
+              "chunk_id": "rc-57446bc709e463ad",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.69869
+            },
+            {
+              "chunk_id": "rc-a77b4c53957876e3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.964082
+            },
+            {
+              "chunk_id": "rc-bb2a4705af8a38be",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -3.248433
+            },
+            {
+              "chunk_id": "rc-9e76bfe95a9f4720",
+              "document_id": "sc-71a194b827fe7b96",
+              "reranker_score": -3.384812
+            },
+            {
+              "chunk_id": "rc-bef03d9fae79a693",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -3.437644
+            },
+            {
+              "chunk_id": "rc-68b53d74342de8e9",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.596026
+            },
+            {
+              "chunk_id": "rc-08d3d4f998441e23",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -3.744668
+            },
+            {
+              "chunk_id": "rc-fb028392989a7c34",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -3.890917
+            },
+            {
+              "chunk_id": "rc-30cae6bcdcd030b3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -4.033216
+            },
+            {
+              "chunk_id": "rc-40dd7f4e7b42b69b",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -4.141848
+            },
+            {
+              "chunk_id": "rc-edcc0d0d9ddcec0e",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -4.268981
+            },
+            {
+              "chunk_id": "rc-15ba389c14389b8c",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -4.443667
+            },
+            {
+              "chunk_id": "rc-3c823e9084b0b305",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -4.681479
+            },
+            {
+              "chunk_id": "rc-81e92a59cca4c194",
+              "document_id": "sc-136cc12d6adecfe4",
+              "reranker_score": -4.951165
+            },
+            {
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -6.067283
+            }
+          ]
+        }
+      }
+    },
+    "Q06": {
+      "query_text": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "gold_document_ids": [
+        "sc-abaf0e20b5b849c1"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-ee873bdffbd8e2b9",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "score": 0.031099
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-910137f0177c222b",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "score": 0.030777
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-f05c9ca465e0c6bd",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "score": 0.03031
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-0d1aa97aaa7051a3",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "score": 0.028442
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-a3ad29fd697af214",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "score": 0.026511
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-ee873bdffbd8e2b9",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 3.31987,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-a3ad29fd697af214",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.940638,
+              "original_hybrid_rank": 5
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-53c8d06d128d7079",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.455719,
+              "original_hybrid_rank": 7
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-3ef4b0d711d1e438",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.816719,
+              "original_hybrid_rank": 12
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-f05c9ca465e0c6bd",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.813904,
+              "original_hybrid_rank": 3
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-ee873bdffbd8e2b9",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 3.31987
+            },
+            {
+              "chunk_id": "rc-a3ad29fd697af214",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.940638
+            },
+            {
+              "chunk_id": "rc-53c8d06d128d7079",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.455719
+            },
+            {
+              "chunk_id": "rc-3ef4b0d711d1e438",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.816719
+            },
+            {
+              "chunk_id": "rc-f05c9ca465e0c6bd",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.813904
+            },
+            {
+              "chunk_id": "rc-4503232dac5f50a3",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.016172
+            },
+            {
+              "chunk_id": "rc-4cbc4da5f789a78e",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -0.522375
+            },
+            {
+              "chunk_id": "rc-910137f0177c222b",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -0.604615
+            },
+            {
+              "chunk_id": "rc-b5d66cee51804f6f",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -0.653405
+            },
+            {
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.734351
+            },
+            {
+              "chunk_id": "rc-0d1aa97aaa7051a3",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -1.97546
+            },
+            {
+              "chunk_id": "rc-6bf6fed495772bba",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -2.933295
+            },
+            {
+              "chunk_id": "rc-d8c9a7b86eb1a62b",
+              "document_id": "sc-2a0201a6338e4e2f",
+              "reranker_score": -3.978588
+            },
+            {
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -5.577123
+            },
+            {
+              "chunk_id": "rc-f6d0e76a93037ccf",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -5.697476
+            },
+            {
+              "chunk_id": "rc-1838df126489e9b6",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -5.757116
+            },
+            {
+              "chunk_id": "rc-1f627d69df447be5",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -7.443744
+            },
+            {
+              "chunk_id": "rc-57446bc709e463ad",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -7.575294
+            },
+            {
+              "chunk_id": "rc-9a79b5c7f3bac6c2",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -7.633806
+            },
+            {
+              "chunk_id": "rc-8f9d77a5934f3085",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -7.971261
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-ee873bdffbd8e2b9",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 3.1533,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-a3ad29fd697af214",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.53705,
+              "original_hybrid_rank": 5
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-53c8d06d128d7079",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.203084,
+              "original_hybrid_rank": 7
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-f05c9ca465e0c6bd",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 1.045017,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-3ef4b0d711d1e438",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.092464,
+              "original_hybrid_rank": 12
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-ee873bdffbd8e2b9",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 3.1533
+            },
+            {
+              "chunk_id": "rc-a3ad29fd697af214",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.53705
+            },
+            {
+              "chunk_id": "rc-53c8d06d128d7079",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.203084
+            },
+            {
+              "chunk_id": "rc-f05c9ca465e0c6bd",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 1.045017
+            },
+            {
+              "chunk_id": "rc-3ef4b0d711d1e438",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 0.092464
+            },
+            {
+              "chunk_id": "rc-4503232dac5f50a3",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -0.665229
+            },
+            {
+              "chunk_id": "rc-910137f0177c222b",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -0.719201
+            },
+            {
+              "chunk_id": "rc-b5d66cee51804f6f",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -0.812532
+            },
+            {
+              "chunk_id": "rc-4cbc4da5f789a78e",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -1.141798
+            },
+            {
+              "chunk_id": "rc-0d1aa97aaa7051a3",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -2.090696
+            },
+            {
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.468236
+            },
+            {
+              "chunk_id": "rc-6bf6fed495772bba",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -3.756347
+            },
+            {
+              "chunk_id": "rc-d8c9a7b86eb1a62b",
+              "document_id": "sc-2a0201a6338e4e2f",
+              "reranker_score": -4.156285
+            },
+            {
+              "chunk_id": "rc-1838df126489e9b6",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": -5.747931
+            },
+            {
+              "chunk_id": "rc-f6d0e76a93037ccf",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -6.043133
+            },
+            {
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -6.087108
+            },
+            {
+              "chunk_id": "rc-1f627d69df447be5",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -7.723566
+            },
+            {
+              "chunk_id": "rc-57446bc709e463ad",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -7.891569
+            },
+            {
+              "chunk_id": "rc-9a79b5c7f3bac6c2",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -7.961906
+            },
+            {
+              "chunk_id": "rc-8f9d77a5934f3085",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -8.032134
+            }
+          ]
+        }
+      }
+    },
+    "Q07": {
+      "query_text": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "gold_document_ids": [
+        "sc-8fcec41b4f558d04"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-be7908f56cf54ac8",
+              "document_id": "sc-8fcec41b4f558d04",
+              "score": 0.032522
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c8b80450e6d2160d",
+              "document_id": "sc-8fcec41b4f558d04",
+              "score": 0.031754
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-91433dd10fdb2fd4",
+              "document_id": "sc-8fcec41b4f558d04",
+              "score": 0.031025
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-fd3d146760acf125",
+              "document_id": "sc-8fcec41b4f558d04",
+              "score": 0.029469
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-90a98c4a4aa5a894",
+              "document_id": "sc-8fcec41b4f558d04",
+              "score": 0.028405
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.3333333333333333,
+            "first_passage_hit_rank": 3
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-91433dd10fdb2fd4",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 5.593569,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c8b80450e6d2160d",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 4.818398,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-be7908f56cf54ac8",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 2.005287,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-3e96514f282fde35",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -0.496344,
+              "original_hybrid_rank": 14
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-90a98c4a4aa5a894",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -0.878275,
+              "original_hybrid_rank": 5
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-91433dd10fdb2fd4",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 5.593569
+            },
+            {
+              "chunk_id": "rc-c8b80450e6d2160d",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 4.818398
+            },
+            {
+              "chunk_id": "rc-be7908f56cf54ac8",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 2.005287
+            },
+            {
+              "chunk_id": "rc-3e96514f282fde35",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -0.496344
+            },
+            {
+              "chunk_id": "rc-90a98c4a4aa5a894",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -0.878275
+            },
+            {
+              "chunk_id": "rc-5fbf2ad46c5f6285",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -1.129581
+            },
+            {
+              "chunk_id": "rc-ba23a5be15ae9c38",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -1.770195
+            },
+            {
+              "chunk_id": "rc-2e949333abb4f776",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -2.703173
+            },
+            {
+              "chunk_id": "rc-92cc6501f13d5328",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -3.372738
+            },
+            {
+              "chunk_id": "rc-a756e78b89ac024a",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -3.393066
+            },
+            {
+              "chunk_id": "rc-8846dd1d8ac34706",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -3.682806
+            },
+            {
+              "chunk_id": "rc-74387808287cc212",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -3.734268
+            },
+            {
+              "chunk_id": "rc-054761c1b953bfb2",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -4.416711
+            },
+            {
+              "chunk_id": "rc-cb1b78427dd32c73",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -5.440673
+            },
+            {
+              "chunk_id": "rc-b242e62e79b5335f",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -6.166102
+            },
+            {
+              "chunk_id": "rc-0bfe1c2924055223",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -7.472353
+            },
+            {
+              "chunk_id": "rc-514b3b4fdeae0e37",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -8.36388
+            },
+            {
+              "chunk_id": "rc-2a737eb1fd3d2fd6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -9.1355
+            },
+            {
+              "chunk_id": "rc-fd3d146760acf125",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -10.293606
+            },
+            {
+              "chunk_id": "rc-e5a8edc99437111b",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -10.535877
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.3333333333333333,
+            "first_passage_hit_rank": 3
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-91433dd10fdb2fd4",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 5.25989,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-c8b80450e6d2160d",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 4.409289,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-be7908f56cf54ac8",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 1.620144,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-3e96514f282fde35",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -0.813713,
+              "original_hybrid_rank": 14
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-90a98c4a4aa5a894",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -1.45995,
+              "original_hybrid_rank": 5
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-91433dd10fdb2fd4",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 5.25989
+            },
+            {
+              "chunk_id": "rc-c8b80450e6d2160d",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 4.409289
+            },
+            {
+              "chunk_id": "rc-be7908f56cf54ac8",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": 1.620144
+            },
+            {
+              "chunk_id": "rc-3e96514f282fde35",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -0.813713
+            },
+            {
+              "chunk_id": "rc-90a98c4a4aa5a894",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -1.45995
+            },
+            {
+              "chunk_id": "rc-5fbf2ad46c5f6285",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -1.748173
+            },
+            {
+              "chunk_id": "rc-ba23a5be15ae9c38",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -2.494586
+            },
+            {
+              "chunk_id": "rc-2e949333abb4f776",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -3.204275
+            },
+            {
+              "chunk_id": "rc-92cc6501f13d5328",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -3.85679
+            },
+            {
+              "chunk_id": "rc-a756e78b89ac024a",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -3.897933
+            },
+            {
+              "chunk_id": "rc-8846dd1d8ac34706",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -4.037737
+            },
+            {
+              "chunk_id": "rc-74387808287cc212",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -4.323105
+            },
+            {
+              "chunk_id": "rc-054761c1b953bfb2",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -4.842609
+            },
+            {
+              "chunk_id": "rc-cb1b78427dd32c73",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -5.864835
+            },
+            {
+              "chunk_id": "rc-b242e62e79b5335f",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -6.432652
+            },
+            {
+              "chunk_id": "rc-0bfe1c2924055223",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -7.306342
+            },
+            {
+              "chunk_id": "rc-514b3b4fdeae0e37",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -7.511605
+            },
+            {
+              "chunk_id": "rc-2a737eb1fd3d2fd6",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -9.211103
+            },
+            {
+              "chunk_id": "rc-fd3d146760acf125",
+              "document_id": "sc-8fcec41b4f558d04",
+              "reranker_score": -9.91209
+            },
+            {
+              "chunk_id": "rc-e5a8edc99437111b",
+              "document_id": "sc-03d72be4fab2889e",
+              "reranker_score": -10.238347
+            }
+          ]
+        }
+      }
+    },
+    "Q08": {
+      "query_text": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "gold_document_ids": [
+        "sc-cda23a965265eca6"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.3333333333333333,
+            "first_passage_hit_rank": 3
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-b5a53fe8c6363c3a",
+              "document_id": "sc-cda23a965265eca6",
+              "score": 0.032787
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-7a341b44a5317ab2",
+              "document_id": "sc-cda23a965265eca6",
+              "score": 0.032258
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-ec4165c4c5514fa3",
+              "document_id": "sc-cda23a965265eca6",
+              "score": 0.030798
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-33847fdc3c33d991",
+              "document_id": "sc-cda23a965265eca6",
+              "score": 0.02971
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-b5dd0dfac54e1740",
+              "document_id": "sc-cda23a965265eca6",
+              "score": 0.029031
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.5,
+            "first_passage_hit_rank": 2
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-b5a53fe8c6363c3a",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 4.171933,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-ec4165c4c5514fa3",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 0.835209,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-7a341b44a5317ab2",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 0.509741,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-a5d7856de76cf49f",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -1.442156,
+              "original_hybrid_rank": 17
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-30d2e43becf625f7",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -1.842861,
+              "original_hybrid_rank": 7
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-b5a53fe8c6363c3a",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 4.171933
+            },
+            {
+              "chunk_id": "rc-ec4165c4c5514fa3",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 0.835209
+            },
+            {
+              "chunk_id": "rc-7a341b44a5317ab2",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 0.509741
+            },
+            {
+              "chunk_id": "rc-a5d7856de76cf49f",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -1.442156
+            },
+            {
+              "chunk_id": "rc-30d2e43becf625f7",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -1.842861
+            },
+            {
+              "chunk_id": "rc-33847fdc3c33d991",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.012739
+            },
+            {
+              "chunk_id": "rc-68b53d74342de8e9",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.761122
+            },
+            {
+              "chunk_id": "rc-2c39cac79b113145",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.872581
+            },
+            {
+              "chunk_id": "rc-29fa6551c10f084e",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.992258
+            },
+            {
+              "chunk_id": "rc-f99cd6885a756b61",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -4.039021
+            },
+            {
+              "chunk_id": "rc-c4c9018948a9d993",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -4.613277
+            },
+            {
+              "chunk_id": "rc-d6bdf52427f4988a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -4.957553
+            },
+            {
+              "chunk_id": "rc-bb2a4705af8a38be",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -5.208102
+            },
+            {
+              "chunk_id": "rc-047a6eec52a08d5b",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -5.217406
+            },
+            {
+              "chunk_id": "rc-8f9d77a5934f3085",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -5.404567
+            },
+            {
+              "chunk_id": "rc-b5dd0dfac54e1740",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -6.016427
+            },
+            {
+              "chunk_id": "rc-69d333541c16afa8",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -6.132959
+            },
+            {
+              "chunk_id": "rc-e9b204ce8cfb37f2",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -7.460262
+            },
+            {
+              "chunk_id": "rc-b6eb3856a04de11a",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -7.824473
+            },
+            {
+              "chunk_id": "rc-e26980fab538cf89",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -7.886515
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 0.3333333333333333,
+            "first_passage_hit_rank": 3
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-b5a53fe8c6363c3a",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 3.865662,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-7a341b44a5317ab2",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 0.03885,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-ec4165c4c5514fa3",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -0.097005,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-a5d7856de76cf49f",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -2.051061,
+              "original_hybrid_rank": 17
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-30d2e43becf625f7",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -2.701476,
+              "original_hybrid_rank": 7
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-b5a53fe8c6363c3a",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 3.865662
+            },
+            {
+              "chunk_id": "rc-7a341b44a5317ab2",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": 0.03885
+            },
+            {
+              "chunk_id": "rc-ec4165c4c5514fa3",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -0.097005
+            },
+            {
+              "chunk_id": "rc-a5d7856de76cf49f",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -2.051061
+            },
+            {
+              "chunk_id": "rc-30d2e43becf625f7",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -2.701476
+            },
+            {
+              "chunk_id": "rc-33847fdc3c33d991",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -3.085413
+            },
+            {
+              "chunk_id": "rc-29fa6551c10f084e",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -4.311063
+            },
+            {
+              "chunk_id": "rc-68b53d74342de8e9",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -4.544059
+            },
+            {
+              "chunk_id": "rc-2c39cac79b113145",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -4.720539
+            },
+            {
+              "chunk_id": "rc-f99cd6885a756b61",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -4.948214
+            },
+            {
+              "chunk_id": "rc-c4c9018948a9d993",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -5.439147
+            },
+            {
+              "chunk_id": "rc-d6bdf52427f4988a",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -5.477696
+            },
+            {
+              "chunk_id": "rc-bb2a4705af8a38be",
+              "document_id": "sc-4c4284c9c3e39208",
+              "reranker_score": -5.948829
+            },
+            {
+              "chunk_id": "rc-047a6eec52a08d5b",
+              "document_id": "sc-2438a5933b0f5db1",
+              "reranker_score": -5.999081
+            },
+            {
+              "chunk_id": "rc-8f9d77a5934f3085",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -6.040038
+            },
+            {
+              "chunk_id": "rc-b5dd0dfac54e1740",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -6.58752
+            },
+            {
+              "chunk_id": "rc-69d333541c16afa8",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -6.955807
+            },
+            {
+              "chunk_id": "rc-e26980fab538cf89",
+              "document_id": "sc-cda23a965265eca6",
+              "reranker_score": -7.637254
+            },
+            {
+              "chunk_id": "rc-e9b204ce8cfb37f2",
+              "document_id": "sc-f779aac6b4d00d4a",
+              "reranker_score": -8.076479
+            },
+            {
+              "chunk_id": "rc-b6eb3856a04de11a",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -8.253782
+            }
+          ]
+        }
+      }
+    },
+    "Q09": {
+      "query_text": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "gold_document_ids": [
+        "statute-contract-extract"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-38ed83f07ab843b4",
+              "document_id": "statute-contract-extract",
+              "score": 0.032266
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-e1fc7df2ce20dd92",
+              "document_id": "statute-contract-extract",
+              "score": 0.032258
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-3fd85dbf4099a371",
+              "document_id": "statute-contract-extract",
+              "score": 0.031319
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-c8a5fd7d672ff832",
+              "document_id": "statute-contract-extract",
+              "score": 0.03125
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-a09aa3f5772432b1",
+              "document_id": "statute-contract-extract",
+              "score": 0.029877
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-e1fc7df2ce20dd92",
+              "document_id": "statute-contract-extract",
+              "reranker_score": 2.383499,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-3fd85dbf4099a371",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -0.429443,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-e4a72d2488073358",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.218199,
+              "original_hybrid_rank": 13
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-270d467b1077e971",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.524649,
+              "original_hybrid_rank": 10
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-c8a5fd7d672ff832",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.659505,
+              "original_hybrid_rank": 4
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-e1fc7df2ce20dd92",
+              "document_id": "statute-contract-extract",
+              "reranker_score": 2.383499
+            },
+            {
+              "chunk_id": "rc-3fd85dbf4099a371",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -0.429443
+            },
+            {
+              "chunk_id": "rc-e4a72d2488073358",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.218199
+            },
+            {
+              "chunk_id": "rc-270d467b1077e971",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.524649
+            },
+            {
+              "chunk_id": "rc-c8a5fd7d672ff832",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.659505
+            },
+            {
+              "chunk_id": "rc-c6fcc89a37dad511",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -3.503762
+            },
+            {
+              "chunk_id": "rc-a09aa3f5772432b1",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -3.983282
+            },
+            {
+              "chunk_id": "rc-3daf225b5adb2390",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -4.013871
+            },
+            {
+              "chunk_id": "rc-c910115ecb4c113d",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -4.738168
+            },
+            {
+              "chunk_id": "rc-0d34335d7ff19311",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -5.021585
+            },
+            {
+              "chunk_id": "rc-2a689b5274c06eb9",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -5.861328
+            },
+            {
+              "chunk_id": "rc-38ed83f07ab843b4",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -5.92689
+            },
+            {
+              "chunk_id": "rc-257c52116a785d18",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.0423
+            },
+            {
+              "chunk_id": "rc-93109c72cc54c03b",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.814107
+            },
+            {
+              "chunk_id": "rc-a29ee9ee48d614b7",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -7.277461
+            },
+            {
+              "chunk_id": "rc-585a34132c69e9d7",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -7.592801
+            },
+            {
+              "chunk_id": "rc-7a7a6a3244ed178d",
+              "document_id": "statute-limitation-extract",
+              "reranker_score": -8.853859
+            },
+            {
+              "chunk_id": "rc-287a303f2364c7f0",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -9.30056
+            },
+            {
+              "chunk_id": "rc-85b01c064b910dbb",
+              "document_id": "statute-arbitration-extract",
+              "reranker_score": -9.486084
+            },
+            {
+              "chunk_id": "rc-75c576b0e04097bf",
+              "document_id": "statute-limitation-extract",
+              "reranker_score": -9.786062
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 1.0,
+            "passage_mrr_at_5": 1.0,
+            "first_passage_hit_rank": 1
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-e1fc7df2ce20dd92",
+              "document_id": "statute-contract-extract",
+              "reranker_score": 1.952851,
+              "original_hybrid_rank": 2
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-3fd85dbf4099a371",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -0.872058,
+              "original_hybrid_rank": 3
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-e4a72d2488073358",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.390097,
+              "original_hybrid_rank": 13
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-270d467b1077e971",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.515284,
+              "original_hybrid_rank": 10
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-c8a5fd7d672ff832",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.802647,
+              "original_hybrid_rank": 4
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-e1fc7df2ce20dd92",
+              "document_id": "statute-contract-extract",
+              "reranker_score": 1.952851
+            },
+            {
+              "chunk_id": "rc-3fd85dbf4099a371",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -0.872058
+            },
+            {
+              "chunk_id": "rc-e4a72d2488073358",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.390097
+            },
+            {
+              "chunk_id": "rc-270d467b1077e971",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.515284
+            },
+            {
+              "chunk_id": "rc-c8a5fd7d672ff832",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -2.802647
+            },
+            {
+              "chunk_id": "rc-c6fcc89a37dad511",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -3.468899
+            },
+            {
+              "chunk_id": "rc-3daf225b5adb2390",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -4.046967
+            },
+            {
+              "chunk_id": "rc-a09aa3f5772432b1",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -4.272631
+            },
+            {
+              "chunk_id": "rc-c910115ecb4c113d",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -4.783166
+            },
+            {
+              "chunk_id": "rc-0d34335d7ff19311",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -5.355221
+            },
+            {
+              "chunk_id": "rc-38ed83f07ab843b4",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.008557
+            },
+            {
+              "chunk_id": "rc-2a689b5274c06eb9",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.038265
+            },
+            {
+              "chunk_id": "rc-93109c72cc54c03b",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.051834
+            },
+            {
+              "chunk_id": "rc-257c52116a785d18",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.401004
+            },
+            {
+              "chunk_id": "rc-a29ee9ee48d614b7",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -6.860365
+            },
+            {
+              "chunk_id": "rc-585a34132c69e9d7",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -7.763165
+            },
+            {
+              "chunk_id": "rc-7a7a6a3244ed178d",
+              "document_id": "statute-limitation-extract",
+              "reranker_score": -8.229412
+            },
+            {
+              "chunk_id": "rc-287a303f2364c7f0",
+              "document_id": "statute-contract-extract",
+              "reranker_score": -8.925568
+            },
+            {
+              "chunk_id": "rc-85b01c064b910dbb",
+              "document_id": "statute-arbitration-extract",
+              "reranker_score": -9.009855
+            },
+            {
+              "chunk_id": "rc-75c576b0e04097bf",
+              "document_id": "statute-limitation-extract",
+              "reranker_score": -9.421211
+            }
+          ]
+        }
+      }
+    },
+    "Q10": {
+      "query_text": "Under Indian law, whether a disputed no-dues certificate prevents further payment claims or arbitration. Include material supporting and limiting further claims after a disputed full-and-final settlement.",
+      "gold_document_ids": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ],
+      "models": {
+        "hybrid_baseline": {
+          "scores": {
+            "strict_doc_recall_at_5": 1.0,
+            "strict_doc_mrr_at_5": 1.0,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 1.0,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "score": 0.031778
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "score": 0.029762
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "score": 0.028219
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-a957946af63f8276",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "score": 0.02781
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-fbbe10c3c976848d",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "score": 0.027757
+            }
+          ]
+        },
+        "pretrained_zero_shot": {
+          "scores": {
+            "strict_doc_recall_at_5": 0.5,
+            "strict_doc_mrr_at_5": 0.5,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.5,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-a7a4ffde6763c604",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.022618,
+              "original_hybrid_rank": 15
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-ae34a7d2bdfbefa2",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.647565,
+              "original_hybrid_rank": 12
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 0.019952,
+              "original_hybrid_rank": 17
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.051659,
+              "original_hybrid_rank": 1
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-41b3a4a5309b4e06",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.141074,
+              "original_hybrid_rank": 11
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-a7a4ffde6763c604",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 2.022618
+            },
+            {
+              "chunk_id": "rc-ae34a7d2bdfbefa2",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.647565
+            },
+            {
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 0.019952
+            },
+            {
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.051659
+            },
+            {
+              "chunk_id": "rc-41b3a4a5309b4e06",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.141074
+            },
+            {
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -0.859988
+            },
+            {
+              "chunk_id": "rc-fbbe10c3c976848d",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.861649
+            },
+            {
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -0.970245
+            },
+            {
+              "chunk_id": "rc-5e7bae237bd1fda1",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -1.029673
+            },
+            {
+              "chunk_id": "rc-af9ca4f2964b67b9",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -1.096544
+            },
+            {
+              "chunk_id": "rc-30cae6bcdcd030b3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.690603
+            },
+            {
+              "chunk_id": "rc-c72375a7e59ad0ca",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -2.214005
+            },
+            {
+              "chunk_id": "rc-40bd03ec4e322c54",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.572391
+            },
+            {
+              "chunk_id": "rc-0f920e03ff35fcf9",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.702776
+            },
+            {
+              "chunk_id": "rc-a957946af63f8276",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -2.927005
+            },
+            {
+              "chunk_id": "rc-0a2eb54d2d1680fe",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -3.419686
+            },
+            {
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -4.309371
+            },
+            {
+              "chunk_id": "rc-67cc25ba4545ca65",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -4.440259
+            },
+            {
+              "chunk_id": "rc-c56c39daa70c01ce",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -5.055068
+            },
+            {
+              "chunk_id": "rc-5e21525d87ce43d6",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -5.390296
+            }
+          ]
+        },
+        "frozen_v3_config_a_pairwise_full49": {
+          "scores": {
+            "strict_doc_recall_at_5": 0.5,
+            "strict_doc_mrr_at_5": 0.5,
+            "dedup_doc_recall_at_5": 1.0,
+            "dedup_doc_mrr_at_5": 0.5,
+            "passage_recall_at_5": 0.0,
+            "passage_mrr_at_5": 0.0,
+            "first_passage_hit_rank": null
+          },
+          "top_5_chunks": [
+            {
+              "rank": 1,
+              "chunk_id": "rc-a7a4ffde6763c604",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 1.791566,
+              "original_hybrid_rank": 15
+            },
+            {
+              "rank": 2,
+              "chunk_id": "rc-ae34a7d2bdfbefa2",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.367052,
+              "original_hybrid_rank": 12
+            },
+            {
+              "rank": 3,
+              "chunk_id": "rc-41b3a4a5309b4e06",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.285734,
+              "original_hybrid_rank": 11
+            },
+            {
+              "rank": 4,
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 0.002729,
+              "original_hybrid_rank": 17
+            },
+            {
+              "rank": 5,
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.155981,
+              "original_hybrid_rank": 1
+            }
+          ],
+          "all_scores": [
+            {
+              "chunk_id": "rc-a7a4ffde6763c604",
+              "document_id": "sc-abaf0e20b5b849c1",
+              "reranker_score": 1.791566
+            },
+            {
+              "chunk_id": "rc-ae34a7d2bdfbefa2",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.367052
+            },
+            {
+              "chunk_id": "rc-41b3a4a5309b4e06",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": 0.285734
+            },
+            {
+              "chunk_id": "rc-23490f53fcf152e1",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": 0.002729
+            },
+            {
+              "chunk_id": "rc-1fff2e15b1e845e5",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.155981
+            },
+            {
+              "chunk_id": "rc-fbbe10c3c976848d",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -0.725712
+            },
+            {
+              "chunk_id": "rc-f041c5cd5153ef01",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -0.880431
+            },
+            {
+              "chunk_id": "rc-af9ca4f2964b67b9",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -1.029212
+            },
+            {
+              "chunk_id": "rc-379f7ddefbd379b8",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.177624
+            },
+            {
+              "chunk_id": "rc-5e7bae237bd1fda1",
+              "document_id": "sc-efbf193a24e75f12",
+              "reranker_score": -1.382219
+            },
+            {
+              "chunk_id": "rc-30cae6bcdcd030b3",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -1.902208
+            },
+            {
+              "chunk_id": "rc-c72375a7e59ad0ca",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -1.949356
+            },
+            {
+              "chunk_id": "rc-0f920e03ff35fcf9",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.394269
+            },
+            {
+              "chunk_id": "rc-40bd03ec4e322c54",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -2.455458
+            },
+            {
+              "chunk_id": "rc-a957946af63f8276",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -2.7832
+            },
+            {
+              "chunk_id": "rc-0a2eb54d2d1680fe",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -3.475429
+            },
+            {
+              "chunk_id": "rc-414bfefd10024e8e",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -4.288679
+            },
+            {
+              "chunk_id": "rc-67cc25ba4545ca65",
+              "document_id": "sc-d49d61fc4803b680",
+              "reranker_score": -4.364332
+            },
+            {
+              "chunk_id": "rc-c56c39daa70c01ce",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -4.568439
+            },
+            {
+              "chunk_id": "rc-5e21525d87ce43d6",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "reranker_score": -5.165845
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evaluation_metadata": {
+    "evaluated_utc": "2026-12-20T14:26:58.841951+00:00",
+    "pools_path": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage03\\hybrid_candidate_pools_q01_q10.jsonl",
+    "pools_sha256": "44386a4badd103c143a585a9e3d47b54c849dd7021752c6e842eb69e04ab3c77",
+    "selected_model_name": "config_a_pairwise_full49",
+    "dataset_version": "v3_human_reviewed",
+    "human_confirmed_active_pairs": 65,
+    "tuned_on_public_eval": false,
+    "total_pipeline_elapsed_seconds": 336.22
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "generated_at_utc": "2026-12-20T08:41:47.073939+00:00",
+  "environment": {
+    "tesseract_available": true,
+    "executable": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "version": "tesseract v5.5.3.20260724",
+    "languages": [
+      "eng",
+      "hin",
+      "osd"
+    ],
+    "missing_languages": []
+  },
+  "summary": {
+    "pages_attempted": 3,
+    "pages_completed": 3,
+    "pages_failed": 0,
+    "pages_blocked": 0,
+    "native_extraction_preserved": true,
+    "overall_cer": {
+      "evaluated_pages": 2,
+      "not_evaluated_pages": 1,
+      "raw_micro_cer": 0.01594896331738437,
+      "raw_micro_cer_pct": 1.5949,
+      "raw_macro_cer": 0.016065830721003135,
+      "raw_macro_cer_pct": 1.6066,
+      "raw_total_edit_distance": 10,
+      "raw_total_reference_chars": 627,
+      "normalized_micro_cer": 0.0064,
+      "normalized_micro_cer_pct": 0.64,
+      "normalized_macro_cer": 0.006514657980456026,
+      "normalized_macro_cer_pct": 0.6515,
+      "normalized_total_edit_distance": 4,
+      "normalized_total_reference_chars": 625
+    }
+  },
+  "pages": [
+    {
+      "document_id": "controlled-ocr-en",
+      "version": "v1",
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "page_number": 1,
+      "language": "eng",
+      "engine": "tesseract",
+      "tesseract_version": "tesseract v5.5.3.20260724",
+      "dpi": 300,
+      "status": "COMPLETED",
+      "mean_confidence": 95.56,
+      "char_count": 321,
+      "stripped_char_count": 320,
+      "word_count": 50,
+      "ocr_text_sha256": "267de915cc25039a578952997efbec5871d2be72015067d0f34d502ec7df6af4",
+      "ocr_text": "SYNTHETIC OCR EXERCISE\n\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\n\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage.\n",
+      "error_message": null,
+      "provenance": {
+        "source_pdf": "C:\\Users\\mohen\\.gemini\\antigravity\\brain\\b5403a30-2527-473e-8ca6-63e2d4f915c2\\scratch\\pack\\Applied_AI_Student_Pack\\data\\raw_pdfs\\controlled_ocr_en_scan.pdf",
+        "physical_page": 1,
+        "requested_language": "en",
+        "tesseract_language": "eng",
+        "trigger_reason": "empty_native_text,scanned_image_only,policy_force_ocr",
+        "preprocessing": "PyMuPDF rasterization at 300 DPI (no image filters)",
+        "tesseract_available": true,
+        "tesseract_executable": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+        "tesseract_version": "tesseract v5.5.3.20260724",
+        "ocr_word_count_with_conf": 50
+      },
+      "critical_token_checks": {
+        "OCR-2026-004": true,
+        "480,000": true,
+        "80,000": true,
+        "NOT": true,
+        "not": true
+      },
+      "cer": {
+        "status": "EVALUATED",
+        "ground_truth_source": "data/references/ocr_ground_truth.jsonl",
+        "normalization_raw": "None (exact Unicode code points, exact newlines & spaces)",
+        "normalization_norm": "Unicode NFC + collapse all whitespace runs to single space",
+        "raw": {
+          "cer": 0.009404388714733543,
+          "cer_pct": 0.9404,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 2,
+          "edit_distance": 3,
+          "reference_chars": 319,
+          "hypothesis_chars": 321
+        },
+        "normalized": {
+          "cer": 0.0,
+          "cer_pct": 0.0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "edit_distance": 0,
+          "reference_chars": 318,
+          "hypothesis_chars": 318
+        }
+      }
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "version": "v1",
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "page_number": 1,
+      "language": "hin",
+      "engine": "tesseract",
+      "tesseract_version": "tesseract v5.5.3.20260724",
+      "dpi": 300,
+      "status": "COMPLETED",
+      "mean_confidence": 93.61,
+      "char_count": 312,
+      "stripped_char_count": 311,
+      "word_count": 56,
+      "ocr_text_sha256": "a893b0312fa6c47002a9e46c9e88e38fbafe61075be0769ab7eb03bb0d67fc6b",
+      "ocr_text": "कृत्रिम ओसीआर अभ्यास\n\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।\nचालान संख्या: 000२-2026-004। कुल चालान राशि: 4,80,000 रुपये।\n\nप्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।\n\nभुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।\n",
+      "error_message": null,
+      "provenance": {
+        "source_pdf": "C:\\Users\\mohen\\.gemini\\antigravity\\brain\\b5403a30-2527-473e-8ca6-63e2d4f915c2\\scratch\\pack\\Applied_AI_Student_Pack\\data\\raw_pdfs\\controlled_ocr_hi_scan.pdf",
+        "physical_page": 1,
+        "requested_language": "hi",
+        "tesseract_language": "hin",
+        "trigger_reason": "empty_native_text,scanned_image_only,policy_force_ocr",
+        "preprocessing": "PyMuPDF rasterization at 300 DPI (no image filters)",
+        "tesseract_available": true,
+        "tesseract_executable": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+        "tesseract_version": "tesseract v5.5.3.20260724",
+        "ocr_word_count_with_conf": 56
+      },
+      "critical_token_checks": {
+        "OCR-2026-004": false,
+        "4,80,000": true,
+        "80,000": true,
+        "नहीं": true
+      },
+      "cer": {
+        "status": "EVALUATED",
+        "ground_truth_source": "data/references/ocr_ground_truth.jsonl",
+        "normalization_raw": "None (exact Unicode code points, exact newlines & spaces)",
+        "normalization_norm": "Unicode NFC + collapse all whitespace runs to single space",
+        "raw": {
+          "cer": 0.022727272727272728,
+          "cer_pct": 2.2727,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 4,
+          "edit_distance": 7,
+          "reference_chars": 308,
+          "hypothesis_chars": 312
+        },
+        "normalized": {
+          "cer": 0.013029315960912053,
+          "cer_pct": 1.3029,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "edit_distance": 4,
+          "reference_chars": 307,
+          "hypothesis_chars": 308
+        }
+      }
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "version": "download-snapshot",
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "page_number": 2,
+      "language": "hin",
+      "engine": "tesseract",
+      "tesseract_version": "tesseract v5.5.3.20260724",
+      "dpi": 300,
+      "status": "COMPLETED",
+      "mean_confidence": 92.67,
+      "char_count": 2819,
+      "stripped_char_count": 2818,
+      "word_count": 531,
+      "ocr_text_sha256": "6bcba174855af476f0a67aa9dd40393683f00f9648815cb7c0823ecb6178fa52",
+      "ocr_text": "(छ) वह करार जो विधित: प्रवर्तनीय न हो, शून्य कहलाता है;\n(ज) वह करार, जो विधित: प्रवर्तनीय हो, संविदा है;\n\n(झ) वह करार, जो उसके पक्षकारों में से एक या अधिक के विकल्प पर तो विधि द्वारा प्रवर्तनीय हो, किंतु अन्य\nपक्षकार या पक्षकारों के विकल्प पर नहीं, शून्यकरणीय संविदा है;\n\n(ज) जो संविदा विधित: प्रवर्तनीय नहीं रह जाती वह तब शून्य हो जाती है जब वह प्रवर्तनीय नहीं रह जाती ।\nअध्याय ।\nप्रस्थापनाओं की संसूचना, प्रतिग्रहण और प्रतिसंहरण के विषय में\n\n3. प्रस्थापनाओं की संसूचना, प्रतिग्रहण और प्रतिसंहरण--प्रस्थापनाओं की संसूचना, प्रस्थापनाओं का प्रतिग्रहण और\nप्रस्थापनाओं तथा प्रतिग्रहणों का प्रतिसंहरण क्रमश: प्रस्थापना करने वाले, प्रतिग्रहण करने वाले या प्रतिसंहरण करने वाले पक्षकार के\nकिसी ऐसे कार्य या लोप से हुआ समझा जाता है, जिसके द्वारा वह ऐसी प्रस्थापना, प्रतिग्रहण या प्रतिसंहरण को संसूचित करने का\nआशय रखता हो, या जो उसे संसूचित करने का प्रयास रखता हो ।\n\n4. संसूचना कब संपूर्ण हो जाती है--प्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब प्रस्थापना उस व्यक्ति के ज्ञान में आ\nजाती है जिसे वह की गई है।\n\nप्रतिग्रहण की संसूचना--\n\nप्रस्थापक के विरुद्ध तब संपूर्ण हो जाती है जब वह उसके प्रति इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि\nवह प्रतिगृहीता की शक्ति के बाहर हो जाए;\n\nप्रतिगृहीता के विरुद्ध तब संपूर्ण हो जाती है जब वह प्रस्थापक के ज्ञान में आती है।\nप्रतिसंहरण की संसूचना--\n\nउसे करने वाले व्यक्ति के विरुद्ध तब संपूर्ण हो जाती है, जब वह उस व्यक्ति के प्रति, जिससे प्रतिसंहरण किया गया\nहो, इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि वह उस व्यक्ति की शक्ति के बाहर हो जाए, जो उसे करता है।\n\nउस व्यक्ति के विरुद्ध, जिससे प्रतिसंहरण किया गया है, तब संपूर्ण हो जाती है, जब वह उसके ज्ञान में आती है।\nदृष्टांत\n(क) अमुक कीमत पर ख को गृह बेचने की पत्र द्वारा प्रस्थापना करता है।\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख को पत्र प्राप्त होता है।\n(ख) क की प्रस्थापना का ख डाक से भेजे गए पत्र को प्रतिग्रहण करता है।\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख से पत्र प्राप्त होता है।\nप्रतिग्रहण की संसूचना--\nक के विरुद्ध तब संपूर्ण हो जाती है जब पत्र डाक में डाल दिया जाता है;\nख के विरुद्ध तब संपूर्ण हो जाती है जब क को पत्र प्राप्त होता है।\n(ग) क अपनी प्रस्थापना का प्रतिसंहरण तार द्वारा करता है।\n\nक के विरुद्ध प्रतिसंहरण तब संपूर्ण हो जाता है जब तार प्रेषित किया जाता है। ख के विरुद्ध प्रतिसंहरण तब संपूर्ण\nहो जाता है जब ख को तार प्राप्त होता है।\n\nख अपने प्रतिग्रहण का प्रतिसंहरण तार द्वारा करता है । ख का प्रतिसंहरण ख के विरुद्ध तब संपूर्ण हो जाता है जब\nतार प्रेषित किया जाता है और क के विरुद्ध तब, जब तार उसके पास पहुंचता है।\n\n5. प्रस्थापनाओं और प्रतिग्रहणों का प्रतिसंहरण--कोई भी प्रस्थापना उसके प्रतिग्रहण की संसूचना प्रस्थापक के विरुद्ध संपूर्ण\nहो जाने से पूर्व किसी भी समय प्रतिसंह्ृत की जा सकेगी, किन्तु उसके पश्चात्‌ नहीं ।\n\nकोई भी प्रतिग्रहण उस प्रतिग्रहण की संसूचना, प्रतिगृहीता के विरुद्ध संपूर्ण हो जाने से पूर्व किसी भी समय प्रतिसंह्त किया\nजा सकेगा, किन्तु उसके पश्चात्‌ नहीं ।\n\nदृष्टांत\n",
+      "error_message": null,
+      "provenance": {
+        "source_pdf": "C:\\Users\\mohen\\.gemini\\antigravity\\brain\\b5403a30-2527-473e-8ca6-63e2d4f915c2\\scratch\\pack\\Applied_AI_Student_Pack\\data\\raw_pdfs\\statute_contract_source_hi.pdf",
+        "physical_page": 2,
+        "requested_language": "hi",
+        "tesseract_language": "hin",
+        "trigger_reason": "corrupted_devanagari_cmap_leading_i_matra:39/594",
+        "preprocessing": "PyMuPDF rasterization at 300 DPI (no image filters)",
+        "tesseract_available": true,
+        "tesseract_executable": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+        "tesseract_version": "tesseract v5.5.3.20260724",
+        "ocr_word_count_with_conf": 531
+      },
+      "critical_token_checks": {},
+      "cer": {
+        "status": "NOT EVALUATED",
+        "reason": "No ground-truth reference supplied for original statute PDF page."
+      }
+    }
+  ]
+}

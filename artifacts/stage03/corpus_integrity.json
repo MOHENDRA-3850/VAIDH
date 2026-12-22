@@ -1,0 +1,39 @@
+{
+  "source_file": "data/clean_corpus/documents.jsonl",
+  "splits_file": "data/clean_corpus/splits.jsonl",
+  "word_count_rule": "len(document['text'].split())",
+  "record_count": 244,
+  "expected_record_count": 244,
+  "total_words": 1000000,
+  "expected_total_words": 1000000,
+  "counts_by_type": {
+    "judgment": 241,
+    "statutory_extract": 3
+  },
+  "words_by_type": {
+    "judgment": 995065,
+    "statutory_extract": 4935
+  },
+  "counts_by_split": {
+    "dev": 30,
+    "public_eval": 10,
+    "shared_public_reference": 3,
+    "train": 201
+  },
+  "unique_case_families": 241,
+  "duplicate_ids": [],
+  "empty_documents": [],
+  "missing_splits": [],
+  "extra_ids_in_splits": [],
+  "case_family_mismatches": [],
+  "sha256_mismatches": [],
+  "word_count_mismatches": [],
+  "private_records_present": [],
+  "null_court_count": 3,
+  "null_decision_date_count": 3,
+  "date_range": {
+    "min": "1951-12-14",
+    "max": "2025-05-30"
+  },
+  "integrity_passed": true
+}

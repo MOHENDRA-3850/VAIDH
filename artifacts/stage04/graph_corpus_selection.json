@@ -1,0 +1,173 @@
+{
+  "selected_count": 13,
+  "allowed_range": [
+    10,
+    15
+  ],
+  "judgment_count": 10,
+  "statutory_extract_count": 3,
+  "private_client_documents_included": 0,
+  "graph_eval_queries": [
+    "Q01",
+    "Q02",
+    "Q09"
+  ],
+  "documents": [
+    {
+      "document_id": "statute-contract-extract",
+      "case_family_id": "statute-contract-extract",
+      "document_type": "statutory_extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "court": null,
+      "decision_date": null,
+      "split": "shared_public_reference",
+      "word_count": 3166,
+      "scope": "public_corpus",
+      "selection_reason": "Q09 gold statutory source; Indian Contract Act, 1872 pp.29-32 (Sections 73, 74, 75)."
+    },
+    {
+      "document_id": "statute-arbitration-extract",
+      "case_family_id": "statute-arbitration-extract",
+      "document_type": "statutory_extract",
+      "title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+      "court": null,
+      "decision_date": null,
+      "split": "shared_public_reference",
+      "word_count": 1105,
+      "scope": "public_corpus",
+      "selection_reason": "Public statutory extract; Arbitration and Conciliation Act, 1996 pp.9-10."
+    },
+    {
+      "document_id": "statute-limitation-extract",
+      "case_family_id": "statute-limitation-extract",
+      "document_type": "statutory_extract",
+      "title": "Limitation Act, 1963 - supplied page 10",
+      "court": null,
+      "decision_date": null,
+      "split": "shared_public_reference",
+      "word_count": 664,
+      "scope": "public_corpus",
+      "selection_reason": "Public statutory extract; Limitation Act, 1963 p.10."
+    },
+    {
+      "document_id": "sc-796c056cd27c4167",
+      "case_family_id": "family-48d44e95f30ff85b",
+      "document_type": "judgment",
+      "title": "Fateh Chand vs Balkishan Das",
+      "court": "Supreme Court of India",
+      "decision_date": "1963-01-15",
+      "split": "public_eval",
+      "word_count": 6590,
+      "scope": "public_corpus",
+      "selection_reason": "Q01 gold judgment; Fateh Chand vs Balkishan Das (1963) — leading Section 74 penalty precedent."
+    },
+    {
+      "document_id": "sc-7e4e483983b04ca5",
+      "case_family_id": "family-0c1ed13a09bc2452",
+      "document_type": "judgment",
+      "title": "Maula Bux vs Union Of India",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19",
+      "split": "public_eval",
+      "word_count": 3538,
+      "scope": "public_corpus",
+      "selection_reason": "Q02 gold judgment; Maula Bux vs Union of India (1969) — cites Fateh Chand, applies Section 74."
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "case_family_id": "family-9eae361f9632a3ef",
+      "document_type": "judgment",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2003-04-17",
+      "split": "public_eval",
+      "word_count": 16418,
+      "scope": "public_corpus",
+      "selection_reason": "Q03 gold judgment; ONGC vs Saw Pipes Ltd (2003) — cites Fateh Chand & Maula Bux, applies Sections 73/74/56."
+    },
+    {
+      "document_id": "sc-a2ed0c333c005b26",
+      "case_family_id": "family-a330c08ff684ecce",
+      "document_type": "judgment",
+      "title": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+      "court": "Supreme Court of India",
+      "decision_date": "2015-01-09",
+      "split": "train",
+      "word_count": 10204,
+      "scope": "public_corpus",
+      "selection_reason": "Public Supreme Court judgment; Kailash Nath Associates vs DDA (2015) — cites Fateh Chand, Maula Bux & Saw Pipes, applies Sections 73/74. (Blacklisted from Task 3 reranker training; public-graph valid.)"
+    },
+    {
+      "document_id": "sc-8fcec41b4f558d04",
+      "case_family_id": "family-bf43129ed0d3f62b",
+      "document_type": "judgment",
+      "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "court": "Supreme Court of India",
+      "decision_date": "1953-11-16",
+      "split": "public_eval",
+      "word_count": 7395,
+      "scope": "public_corpus",
+      "selection_reason": "Q07 gold judgment; Satyabrata Ghose vs Mugneeram Bangur (1953) — Section 56 impossibility."
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "case_family_id": "family-43b8968773581a1b",
+      "document_type": "judgment",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2008-09-18",
+      "split": "public_eval",
+      "word_count": 11098,
+      "scope": "public_corpus",
+      "selection_reason": "Q10 gold judgment; National Insurance vs Boghara Polyfab (2008) — no-dues certificate & Section 11."
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "case_family_id": "family-b8beb9d864ac80cb",
+      "document_type": "judgment",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "court": "Supreme Court of India",
+      "decision_date": "2011-01-14",
+      "split": "public_eval",
+      "word_count": 3275,
+      "scope": "public_corpus",
+      "selection_reason": "Q04/Q10 gold judgment; R.L. Kalathia & Co vs State of Gujarat (2011) — cites Boghara Polyfab on no-dues."
+    },
+    {
+      "document_id": "sc-4c4284c9c3e39208",
+      "case_family_id": "family-fe403131206b33ed",
+      "document_type": "judgment",
+      "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+      "court": "Supreme Court of India",
+      "decision_date": "1988-03-24",
+      "split": "public_eval",
+      "word_count": 1575,
+      "scope": "public_corpus",
+      "selection_reason": "Q05 gold judgment; Inder Singh Rekhi vs DDA (1988) — when arbitration dispute arises."
+    },
+    {
+      "document_id": "sc-abaf0e20b5b849c1",
+      "case_family_id": "family-b1735b60abed020d",
+      "document_type": "judgment",
+      "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+      "court": "Supreme Court of India",
+      "decision_date": "2021-03-10",
+      "split": "public_eval",
+      "word_count": 9285,
+      "scope": "public_corpus",
+      "selection_reason": "Q06 gold judgment; BSNL vs Nortel Networks (2021) — cites Boghara Polyfab & Inder Singh Rekhi; limitation/Section 11."
+    },
+    {
+      "document_id": "sc-74f1b1c23655d62b",
+      "case_family_id": "family-4f8ab34353377c78",
+      "document_type": "judgment",
+      "title": "The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...",
+      "court": "Supreme Court of India",
+      "decision_date": "2023-04-17",
+      "split": "train",
+      "word_count": 9241,
+      "scope": "public_corpus",
+      "selection_reason": "Entity disambiguation case; State of Gujarat vs M/S. Saw Pipes Ltd (2023) — distinct case sharing 'Saw Pipes' name with ONGC (2003)."
+    }
+  ]
+}

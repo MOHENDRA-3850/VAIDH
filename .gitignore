@@ -1,0 +1,72 @@
+# ============================================================================
+# VAIDH — .gitignore (Production GitHub + Render + Netlify Preparation)
+# ============================================================================
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+logs/
+*.log
+
+# Node & frontend build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment variables & secrets (NEVER commit real secrets or keys)
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+
+# Large ML model checkpoints & orphan model folders (86 MB+ each — store on Render Persistent Disk / S3, NOT Git!)
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+artifacts/stage05/models/
+artifacts/stage05/v2_ai_assisted/models/
+artifacts/stage05/v3_human_reviewed/models/
+artifacts/stage07/models/
+
+# Ephemeral runtime databases, uploaded PDFs & diagnostics
+artifacts/stage09/workspace_vaidh.db
+artifacts/stage09/uploads/
+artifacts/stage09/runtime_diagnostics.jsonl
+
+# Old frontend backup & bulky local QA screenshot archives
+artifacts/stage09/backup_frontend_v2/
+artifacts/stage09/backup_prev_VAIDH_Code_Submission.zip
+artifacts/stage09/screenshots/
+artifacts/stage09/mobile_screenshots/
+artifacts/stage09/redesign_screenshots/
+artifacts/stage09/refinement_screenshots/
+artifacts/stage09/particle_corrections/
+artifacts/stage09/cinematic_scroll/screenshots/
+artifacts/stage09/landing_enhanced/screenshots/
+artifacts/stage09/rotation_integrity/screenshots/
+artifacts/stage09/ui_ux_audit/screenshots/
+
+# Generated submission archives
+*.zip
+
+# Keep required frontend static binary asset tracked!
+!frontend/public/assets/data/ashoka_2d_points.bin
+
+# Sensitive / raw original assessment data (supply via VAIDH_DATA_ROOT or private storage)
+Applied_AI_Student_Pack/
+data/Applied_AI_Student_Pack/
+data/matters/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

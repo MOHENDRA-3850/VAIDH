@@ -1,0 +1,32 @@
+# VAIDH — Production Backend Dependencies for Render (Linux, Python 3.12, CPU-only)
+# Excludes training/dev-only libraries (streamlit, datasets, accelerate, pytest)
+# and forces CPU-only PyTorch wheels to avoid multi-GB CUDA downloads.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# API server & multipart uploads (REQUIRED by FastAPI UploadFile)
+fastapi>=0.111,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.7,<3.0
+python-multipart>=0.0.9
+
+# Core scientific / ML (CPU-only torch)
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+torch>=2.2,<3.0
+transformers>=4.42,<5.0
+
+# Retrieval, embeddings & knowledge graph
+rank-bm25>=0.2.2
+faiss-cpu>=1.8,<2.0
+sentence-transformers>=3.0,<4.0
+networkx>=3.2,<4.0
+
+# Document processing & OCR (optional: install tesseract-ocr OS package if OCR needed on Render)
+PyMuPDF>=1.24,<2.0
+Pillow>=10.0,<12.0
+pytesseract>=0.3.10
+
+# Storage & monitoring
+sqlalchemy>=2.0,<3.0
+psutil>=5.9,<7.0

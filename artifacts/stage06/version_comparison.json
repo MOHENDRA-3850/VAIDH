@@ -1,0 +1,83 @@
+{
+  "document_id": "matter-a-response",
+  "old_version": "v1",
+  "old_active_status": 1,
+  "old_sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+  "new_version": "v2",
+  "new_active_status": 0,
+  "new_revision_of": "v1",
+  "new_sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+  "authoritative_version_note": "Per SQLite registry, v1 is currently ACTIVE (active_status=1) and v2 is INACTIVE (active_status=0, revision_of=v1). Do not treat inactive v2 as authoritative unless explicitly activated.",
+  "unchanged_block_labels": [
+    "R1",
+    "R3",
+    "R4"
+  ],
+  "block_changes": [
+    {
+      "block_label": "R2",
+      "change_type": "MODIFIED",
+      "old_version": "v1",
+      "new_version": "v2",
+      "old_offsets": [
+        252,
+        412
+      ],
+      "old_text": "R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.",
+      "new_offsets": [
+        252,
+        412
+      ],
+      "new_text": "R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17."
+    },
+    {
+      "block_label": "R5",
+      "change_type": "MODIFIED",
+      "old_version": "v1",
+      "new_version": "v2",
+      "old_offsets": [
+        755,
+        855
+      ],
+      "old_text": "R5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.",
+      "new_offsets": [
+        755,
+        969
+      ],
+      "new_text": "R5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred."
+    }
+  ],
+  "structured_field_changes": [
+    {
+      "field": "payment_date",
+      "old_value": "2026-03-28",
+      "new_value": "2026-03-30",
+      "old_evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+        "passage_sha256": "89bc9f2da90a0703c14f89386e19813a0d6058c522334798052087595cfba6ef",
+        "extraction_method": "native_text",
+        "active_status": 1,
+        "source_filename": "response_v1.pdf"
+      },
+      "new_evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "passage_sha256": "53a33639d9f2151d07d814d430013db6b983d107a4a53de2799a870c7fd19639",
+        "extraction_method": "native_text",
+        "active_status": 0,
+        "source_filename": "response_v2.pdf"
+      }
+    }
+  ]
+}

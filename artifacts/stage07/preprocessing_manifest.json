@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-20T14:55:16.763212+00:00",
+  "prev_window_chars": 120,
+  "next_window_chars": 100,
+  "max_length": 96,
+  "input_template": "[speaker] <prev_context> [TARGET] <exact_span> [/TARGET] <next_context>",
+  "excluded_fields": [
+    "label",
+    "origin",
+    "original_turn_id",
+    "split",
+    "references"
+  ],
+  "split_span_counts": {
+    "train": 3893,
+    "dev": 316,
+    "public_eval": 337
+  },
+  "meeting_overlap": {
+    "train_dev": [],
+    "train_public_eval": [],
+    "dev_public_eval": []
+  },
+  "sample_input_train_0": "[Dev] meeting.\nMeeting date: 4 May 2026. Speakers: Dev (lawyer), Isha (researcher), Tara (client representative).\n\n[M01] Dev: [TARGET] We are reviewing a shop lease. [/TARGET] The documents before us are the landlord's draft and the tenant's comments. The question for prepar"
+}

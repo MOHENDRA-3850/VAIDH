@@ -1,0 +1,167 @@
+{
+  "timestamp_utc": "2026-12-20T15:27:35.523935+00:00",
+  "environment": {
+    "os": "Windows 11 (10.0.26300)",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cpu_logical_cores": 12,
+    "cpu_physical_cores": 6,
+    "total_ram_gib": 15.35,
+    "available_ram_start_gib": 3.09,
+    "python_version": "3.12.1",
+    "torch_version": "2.16.0+cpu",
+    "cuda_available": false,
+    "rss_start_mib": 323.07
+  },
+  "overall_peak_rss_mib": 740.54,
+  "models_retrained": false,
+  "protected_artifacts_modified": false,
+  "benchmarks": {
+    "full_corpus_loading": {
+      "docs_count": 244,
+      "total_words": 1000000,
+      "cold_ms": 145.65,
+      "warm_stats": {
+        "n": 2,
+        "min_ms": 142.43,
+        "max_ms": 145.82,
+        "mean_ms": 144.13,
+        "median_ms": 144.13,
+        "p95_ms": null
+      },
+      "peak_rss_mib": 339.94
+    },
+    "chunk_jsonl_loading": {
+      "chunks_count": 6219,
+      "cold_ms": 385.28,
+      "warm_stats": {
+        "n": 2,
+        "min_ms": 216.04,
+        "max_ms": 222.8,
+        "mean_ms": 219.42,
+        "median_ms": 219.42,
+        "p95_ms": null
+      },
+      "peak_rss_mib": 364.94
+    },
+    "bm25_search": {
+      "index_load_cold_ms": 221.32,
+      "queries_evaluated": 10,
+      "top_k": 20,
+      "pass1_stats": {
+        "n": 10,
+        "min_ms": 31.92,
+        "max_ms": 74.72,
+        "mean_ms": 46.59,
+        "median_ms": 44.77,
+        "p95_ms": 64.88
+      },
+      "warm_stats": {
+        "n": 30,
+        "min_ms": 30.29,
+        "max_ms": 75.33,
+        "mean_ms": 44.57,
+        "median_ms": 44.4,
+        "p95_ms": 72.95
+      },
+      "rss_after_mib": 416.67
+    },
+    "dense_search": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "vectors_indexed": 6219,
+      "index_and_model_load_cold_ms": 11455.09,
+      "pass1_stats": {
+        "n": 10,
+        "min_ms": 33.37,
+        "max_ms": 62.29,
+        "mean_ms": 40.43,
+        "median_ms": 38.83,
+        "p95_ms": 54.23
+      },
+      "warm_stats": {
+        "n": 20,
+        "min_ms": 29.6,
+        "max_ms": 41.55,
+        "mean_ms": 35.14,
+        "median_ms": 35.16,
+        "p95_ms": 41.47
+      },
+      "rss_with_model_mib": 739.88
+    },
+    "hybrid_rrf_search": {
+      "rrf_k": 60,
+      "top_k": 20,
+      "warm_stats": {
+        "n": 20,
+        "min_ms": 66.85,
+        "max_ms": 143.42,
+        "mean_ms": 85.88,
+        "median_ms": 80.0,
+        "p95_ms": 121.74
+      },
+      "rss_after_mib": 740.01
+    },
+    "graphrag_q09_query": {
+      "graph_nodes": 80,
+      "graph_edges": 108,
+      "graph_status": "graph_evidence_found",
+      "traversed_edges": 9,
+      "cold_ms": 99.87,
+      "warm_stats": {
+        "n": 5,
+        "min_ms": 98.45,
+        "max_ms": 128.93,
+        "mean_ms": 114.04,
+        "median_ms": 119.63,
+        "p95_ms": 127.26
+      },
+      "rss_after_mib": 740.54
+    },
+    "reranker_inference_20pool": {
+      "model_path": "artifacts/stage05/v3_human_reviewed/models/config_a_pairwise_full49",
+      "batch_size": 8,
+      "max_length": 256,
+      "model_load_cold_ms": 434.44,
+      "per_query_stats": {
+        "n": 10,
+        "min_ms": 1090.71,
+        "max_ms": 1289.68,
+        "mean_ms": 1138.44,
+        "median_ms": 1104.76,
+        "p95_ms": 1254.13
+      },
+      "total_10q_ms": 11384.41,
+      "rss_with_model_mib": 670.14
+    },
+    "legal_claim_verification_c01_c09": {
+      "claims_per_suite": 9,
+      "suite_stats_ms": {
+        "n": 5,
+        "min_ms": 108.98,
+        "max_ms": 124.4,
+        "mean_ms": 114.34,
+        "median_ms": 112.36,
+        "p95_ms": 122.5
+      },
+      "mean_per_claim_ms": 12.7
+    },
+    "meeting_role_inference": {
+      "model_path": "artifacts/stage07/models/finetuned_contextual",
+      "batch_size": 32,
+      "max_length": 96,
+      "model_load_cold_ms": 267.07,
+      "public_eval_337_spans_ms": 6246.37,
+      "public_eval_ms_per_span": 18.54,
+      "client_a_spans_count": 45,
+      "client_a_stats_ms": {
+        "n": 5,
+        "min_ms": 828.94,
+        "max_ms": 864.61,
+        "mean_ms": 846.03,
+        "median_ms": 844.58,
+        "p95_ms": 862.44
+      },
+      "rss_with_model_mib": 734.04
+    }
+  }
+}

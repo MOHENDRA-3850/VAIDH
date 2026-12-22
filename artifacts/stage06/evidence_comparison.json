@@ -1,0 +1,1024 @@
+{
+  "generated_utc": "2026-12-20T14:34:06.883936+00:00",
+  "matter_id": "matter-a",
+  "document_inventory": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1",
+      "matter_id": "matter-a",
+      "client_id": "aster-components",
+      "document_type": "private_matter_pdf",
+      "original_filename": "petition.pdf",
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "revision_of": null,
+      "active_status": 1,
+      "language": "en",
+      "page_count": 1,
+      "extraction_status": "NATIVE_EXTRACTED"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v1",
+      "matter_id": "matter-a",
+      "client_id": "aster-components",
+      "document_type": "private_matter_pdf",
+      "original_filename": "response_v1.pdf",
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "revision_of": null,
+      "active_status": 1,
+      "language": "en",
+      "page_count": 1,
+      "extraction_status": "NATIVE_EXTRACTED"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2",
+      "matter_id": "matter-a",
+      "client_id": "aster-components",
+      "document_type": "private_matter_pdf",
+      "original_filename": "response_v2.pdf",
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "revision_of": "v1",
+      "active_status": 0,
+      "language": "en",
+      "page_count": 1,
+      "extraction_status": "NATIVE_EXTRACTED"
+    }
+  ],
+  "active_comparison_v1": {
+    "matter_id": "matter-a",
+    "petition_document": "matter-a-petition@v1",
+    "response_document": "matter-a-response@v1",
+    "response_active_status": 1,
+    "comparisons": [
+      {
+        "field": "payment_status",
+        "petition": {
+          "value": "partial_payment_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": "full_payment_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "passage_sha256": "0ae6cfac54deb6e7bc0387c70aa36b0032860e213def951cef8f13f9e654268d",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "response_version": "v1",
+        "comparison_status": "conflicting_assertions_no_court_finding",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      },
+      {
+        "field": "amount_paid",
+        "petition": {
+          "value": 80000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": 480000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "passage_sha256": "89bc9f2da90a0703c14f89386e19813a0d6058c522334798052087595cfba6ef",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "response_version": "v1",
+        "comparison_status": "conflicting_assertions_no_court_finding",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      },
+      {
+        "field": "payment_date",
+        "petition": {
+          "value": null,
+          "status": "missing",
+          "evidence_kind": "explicit_missing_statement",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "passage_sha256": "301151e1e6f71f307dd4bac9f4055084f81afe4db592ed733b4af675d8650368",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": "2026-03-28",
+          "status": "asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "passage_sha256": "89bc9f2da90a0703c14f89386e19813a0d6058c522334798052087595cfba6ef",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "response_version": "v1",
+        "comparison_status": "one_missing_one_asserted",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      },
+      {
+        "field": "no_dues_certificate",
+        "petition": {
+          "value": "disputed_involuntary_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 611,
+            "offset_end": 703,
+            "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+            "passage_sha256": "969f76df5aa6fa5b2d90f6f8743151c2711ccabb8e4ce14bb9c35d925e6784f1",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": "voluntary_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 417,
+            "offset_end": 533,
+            "exact_text": "The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute.",
+            "passage_sha256": "ef8432e9eb91b8f1dfdc976c494dc806ca65d042c5608c1b8590c5ac675602b8",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "response_version": "v1",
+        "comparison_status": "conflicting_assertions_no_court_finding",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      }
+    ],
+    "petition_extracted": {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "active_status": 1,
+      "revision_of": null,
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "source_filename": "petition.pdf",
+      "speaker_attribution": "petitioner",
+      "is_judicial_finding": false,
+      "contains_no_court_finding_disclaimer": true,
+      "fields": {
+        "payment_status": {
+          "value": "partial_payment_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "amount_paid": {
+          "value": 80000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "payment_date": {
+          "value": null,
+          "status": "missing",
+          "evidence_kind": "explicit_missing_statement",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "passage_sha256": "301151e1e6f71f307dd4bac9f4055084f81afe4db592ed733b4af675d8650368",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "no_dues_certificate": {
+          "value": "disputed_involuntary_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 611,
+            "offset_end": 703,
+            "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+            "passage_sha256": "969f76df5aa6fa5b2d90f6f8743151c2711ccabb8e4ce14bb9c35d925e6784f1",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        }
+      },
+      "paragraph_blocks": [
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 116,
+          "offset_end": 330,
+          "exact_text": "P1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.",
+          "passage_sha256": "baa3ff29ec938bf1cc613dc610d144f5ebafa1a3927fd0a94a84a7dda363b8ce",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P1"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 331,
+          "offset_end": 487,
+          "exact_text": "P2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.",
+          "passage_sha256": "d6508519f2ef4522f82b79bc850cccc0afbf8fc4881fe5b722c4c4b257f73982",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P2"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 488,
+          "offset_end": 703,
+          "exact_text": "P3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+          "passage_sha256": "2b77417bbd79eb8c8e44e1665bad282a4980e9ee2252fefbbd6ba8c007f64896",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P3"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 704,
+          "offset_end": 902,
+          "exact_text": "P4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.",
+          "passage_sha256": "f644293eb08b9dea668e3d5bf0e9ea03549dbaad93e2da1ba078befa1d0e7f8c",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P4"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 903,
+          "offset_end": 1013,
+          "exact_text": "P5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.",
+          "passage_sha256": "fc98a79dfc06d32023f9506dc2a35406a04ec867fde4288ee55e3dc596458795",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P5"
+        }
+      ]
+    },
+    "response_extracted": {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "active_status": 1,
+      "revision_of": null,
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "source_filename": "response_v1.pdf",
+      "speaker_attribution": "respondent",
+      "is_judicial_finding": false,
+      "contains_no_court_finding_disclaimer": true,
+      "fields": {
+        "payment_status": {
+          "value": "full_payment_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "passage_sha256": "0ae6cfac54deb6e7bc0387c70aa36b0032860e213def951cef8f13f9e654268d",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "amount_paid": {
+          "value": 480000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "passage_sha256": "89bc9f2da90a0703c14f89386e19813a0d6058c522334798052087595cfba6ef",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "payment_date": {
+          "value": "2026-03-28",
+          "status": "asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "passage_sha256": "89bc9f2da90a0703c14f89386e19813a0d6058c522334798052087595cfba6ef",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        },
+        "no_dues_certificate": {
+          "value": "voluntary_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 417,
+            "offset_end": 533,
+            "exact_text": "The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute.",
+            "passage_sha256": "ef8432e9eb91b8f1dfdc976c494dc806ca65d042c5608c1b8590c5ac675602b8",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "response_v1.pdf"
+          }
+        }
+      },
+      "paragraph_blocks": [
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 121,
+          "offset_end": 251,
+          "exact_text": "R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "passage_sha256": "af6d938cf5130f09b0674ff253b0a08dc48a234ff12ed756989df220109a65b7",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "response_v1.pdf",
+          "block_label": "R1"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 252,
+          "offset_end": 412,
+          "exact_text": "R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.",
+          "passage_sha256": "c04c39e0552af0f35a79c9184ea41eb54f60c7b74ceb6fa4baba8127a77f8966",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "response_v1.pdf",
+          "block_label": "R2"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 413,
+          "offset_end": 607,
+          "exact_text": "R3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.",
+          "passage_sha256": "350e67117919269a0fc3079d83325a413baf51f0fc85d693d91635427c13838c",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "response_v1.pdf",
+          "block_label": "R3"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 608,
+          "offset_end": 754,
+          "exact_text": "R4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.",
+          "passage_sha256": "c45e240ff39d24e31b895ad9e7fabfc74cd8bf11fc36ad784f13174c0b7e2a48",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "response_v1.pdf",
+          "block_label": "R4"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 755,
+          "offset_end": 855,
+          "exact_text": "R5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.",
+          "passage_sha256": "05d765f29be885f9012cb3745ea77f88e59dfa07be62d7b2b8804da1d0bb0232",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "response_v1.pdf",
+          "block_label": "R5"
+        }
+      ]
+    }
+  },
+  "revision_comparison_v2_inactive": {
+    "matter_id": "matter-a",
+    "petition_document": "matter-a-petition@v1",
+    "response_document": "matter-a-response@v2",
+    "response_active_status": 0,
+    "comparisons": [
+      {
+        "field": "payment_status",
+        "petition": {
+          "value": "partial_payment_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": "full_payment_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "passage_sha256": "0ae6cfac54deb6e7bc0387c70aa36b0032860e213def951cef8f13f9e654268d",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "response_version": "v2",
+        "comparison_status": "conflicting_assertions_no_court_finding",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      },
+      {
+        "field": "amount_paid",
+        "petition": {
+          "value": 80000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": 480000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "passage_sha256": "53a33639d9f2151d07d814d430013db6b983d107a4a53de2799a870c7fd19639",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "response_version": "v2",
+        "comparison_status": "conflicting_assertions_no_court_finding",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      },
+      {
+        "field": "payment_date",
+        "petition": {
+          "value": null,
+          "status": "missing",
+          "evidence_kind": "explicit_missing_statement",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "passage_sha256": "301151e1e6f71f307dd4bac9f4055084f81afe4db592ed733b4af675d8650368",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": "2026-03-30",
+          "status": "asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "passage_sha256": "53a33639d9f2151d07d814d430013db6b983d107a4a53de2799a870c7fd19639",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "response_version": "v2",
+        "comparison_status": "one_missing_one_asserted",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      },
+      {
+        "field": "no_dues_certificate",
+        "petition": {
+          "value": "disputed_involuntary_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 611,
+            "offset_end": 703,
+            "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+            "passage_sha256": "969f76df5aa6fa5b2d90f6f8743151c2711ccabb8e4ce14bb9c35d925e6784f1",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "response": {
+          "value": "voluntary_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 417,
+            "offset_end": 533,
+            "exact_text": "The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute.",
+            "passage_sha256": "ef8432e9eb91b8f1dfdc976c494dc806ca65d042c5608c1b8590c5ac675602b8",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "response_version": "v2",
+        "comparison_status": "conflicting_assertions_no_court_finding",
+        "is_judicial_finding": false,
+        "resolution_note": "Both documents contain party assertions only; no bank statement or judicial finding is recorded here."
+      }
+    ],
+    "petition_extracted": {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "active_status": 1,
+      "revision_of": null,
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "source_filename": "petition.pdf",
+      "speaker_attribution": "petitioner",
+      "is_judicial_finding": false,
+      "contains_no_court_finding_disclaimer": true,
+      "fields": {
+        "payment_status": {
+          "value": "partial_payment_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "amount_paid": {
+          "value": 80000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "passage_sha256": "d6989c63adf4904d88d95903b2bf4e578eb9914298b5f3ba65920a3acda89b29",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "payment_date": {
+          "value": null,
+          "status": "missing",
+          "evidence_kind": "explicit_missing_statement",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "passage_sha256": "301151e1e6f71f307dd4bac9f4055084f81afe4db592ed733b4af675d8650368",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        },
+        "no_dues_certificate": {
+          "value": "disputed_involuntary_asserted",
+          "evidence_kind": "party_assertion_petitioner",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 611,
+            "offset_end": 703,
+            "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+            "passage_sha256": "969f76df5aa6fa5b2d90f6f8743151c2711ccabb8e4ce14bb9c35d925e6784f1",
+            "extraction_method": "native_text",
+            "active_status": 1,
+            "source_filename": "petition.pdf"
+          }
+        }
+      },
+      "paragraph_blocks": [
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 116,
+          "offset_end": 330,
+          "exact_text": "P1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.",
+          "passage_sha256": "baa3ff29ec938bf1cc613dc610d144f5ebafa1a3927fd0a94a84a7dda363b8ce",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P1"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 331,
+          "offset_end": 487,
+          "exact_text": "P2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.",
+          "passage_sha256": "d6508519f2ef4522f82b79bc850cccc0afbf8fc4881fe5b722c4c4b257f73982",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P2"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 488,
+          "offset_end": 703,
+          "exact_text": "P3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+          "passage_sha256": "2b77417bbd79eb8c8e44e1665bad282a4980e9ee2252fefbbd6ba8c007f64896",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P3"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 704,
+          "offset_end": 902,
+          "exact_text": "P4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.",
+          "passage_sha256": "f644293eb08b9dea668e3d5bf0e9ea03549dbaad93e2da1ba078befa1d0e7f8c",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P4"
+        },
+        {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 903,
+          "offset_end": 1013,
+          "exact_text": "P5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.",
+          "passage_sha256": "fc98a79dfc06d32023f9506dc2a35406a04ec867fde4288ee55e3dc596458795",
+          "extraction_method": "native_text",
+          "active_status": 1,
+          "source_filename": "petition.pdf",
+          "block_label": "P5"
+        }
+      ]
+    },
+    "response_extracted": {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "matter_id": "matter-a",
+      "active_status": 0,
+      "revision_of": "v1",
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "source_filename": "response_v2.pdf",
+      "speaker_attribution": "respondent",
+      "is_judicial_finding": false,
+      "contains_no_court_finding_disclaimer": true,
+      "fields": {
+        "payment_status": {
+          "value": "full_payment_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "passage_sha256": "0ae6cfac54deb6e7bc0387c70aa36b0032860e213def951cef8f13f9e654268d",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "amount_paid": {
+          "value": 480000,
+          "currency": "INR",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "passage_sha256": "53a33639d9f2151d07d814d430013db6b983d107a4a53de2799a870c7fd19639",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "payment_date": {
+          "value": "2026-03-30",
+          "status": "asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "passage_sha256": "53a33639d9f2151d07d814d430013db6b983d107a4a53de2799a870c7fd19639",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        },
+        "no_dues_certificate": {
+          "value": "voluntary_asserted",
+          "evidence_kind": "party_assertion_respondent",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 417,
+            "offset_end": 533,
+            "exact_text": "The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute.",
+            "passage_sha256": "ef8432e9eb91b8f1dfdc976c494dc806ca65d042c5608c1b8590c5ac675602b8",
+            "extraction_method": "native_text",
+            "active_status": 0,
+            "source_filename": "response_v2.pdf"
+          }
+        }
+      },
+      "paragraph_blocks": [
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 121,
+          "offset_end": 251,
+          "exact_text": "R1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "passage_sha256": "af6d938cf5130f09b0674ff253b0a08dc48a234ff12ed756989df220109a65b7",
+          "extraction_method": "native_text",
+          "active_status": 0,
+          "source_filename": "response_v2.pdf",
+          "block_label": "R1"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 252,
+          "offset_end": 412,
+          "exact_text": "R2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.",
+          "passage_sha256": "bc508240ad3f4e47a89bd17bc1b80a676e2f65039ac62bbbf35c88231998469d",
+          "extraction_method": "native_text",
+          "active_status": 0,
+          "source_filename": "response_v2.pdf",
+          "block_label": "R2"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 413,
+          "offset_end": 607,
+          "exact_text": "R3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.",
+          "passage_sha256": "350e67117919269a0fc3079d83325a413baf51f0fc85d693d91635427c13838c",
+          "extraction_method": "native_text",
+          "active_status": 0,
+          "source_filename": "response_v2.pdf",
+          "block_label": "R3"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 608,
+          "offset_end": 754,
+          "exact_text": "R4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.",
+          "passage_sha256": "c45e240ff39d24e31b895ad9e7fabfc74cd8bf11fc36ad784f13174c0b7e2a48",
+          "extraction_method": "native_text",
+          "active_status": 0,
+          "source_filename": "response_v2.pdf",
+          "block_label": "R4"
+        },
+        {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 755,
+          "offset_end": 969,
+          "exact_text": "R5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.",
+          "passage_sha256": "5c77ece11a2568fba43b9368914901e89e7a16bf3e05de9bd4dec06717bdfbba",
+          "extraction_method": "native_text",
+          "active_status": 0,
+          "source_filename": "response_v2.pdf",
+          "block_label": "R5"
+        }
+      ]
+    }
+  }
+}

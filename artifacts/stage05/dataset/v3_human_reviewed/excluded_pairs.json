@@ -1,0 +1,85 @@
+{
+  "count": 5,
+  "by_category": {
+    "NEAR_DUPLICATE": 1,
+    "TRAIN_VAL_FAMILY_LEAKAGE_PREVENTION": 4
+  },
+  "pairs": [
+    {
+      "row_id": "RR-007",
+      "question_id": "TQ02",
+      "split_role": "train",
+      "document_id": "sc-2a0201a6338e4e2f",
+      "case_family_id": "family-8d7e404719b57e7b",
+      "offset_start": 4260,
+      "offset_end": 5757,
+      "passage_sha256": "69073d45492eac8048565bcdb7d6cb0778f567a6d71ab9cc0d8221c6b261335e",
+      "human_decision": "RELEVANT",
+      "human_label": 1,
+      "human_confirmed": true,
+      "exclusion_category": "NEAR_DUPLICATE",
+      "exclusion_reason": "100% of RR-007 (1,497/1,497 chars; offsets 4260-5757) is contained inside RR-006 (offsets 4206-5757, 54-char shift). Excluded to prevent duplicate weighting in TQ02.",
+      "related_row_id": "RR-006"
+    },
+    {
+      "row_id": "RR-055",
+      "question_id": "VQ01",
+      "split_role": "val",
+      "document_id": "sc-fe54c077efe58bec",
+      "case_family_id": "family-190a6e673f57dd04",
+      "offset_start": 7653,
+      "offset_end": 8668,
+      "passage_sha256": "3c97c42bf95a20ef80ba78e5bb58406082096eb4f0ce84866c1d09501e6085f8",
+      "human_decision": "NOT_RELEVANT",
+      "human_label": 0,
+      "human_confirmed": true,
+      "exclusion_category": "TRAIN_VAL_FAMILY_LEAKAGE_PREVENTION",
+      "exclusion_reason": "Excluded from val split because sc-fe54c077efe58bec (family-190a6e673f57dd04) also appears in train easy negatives (RR-005..RR-050). Dropping the 4 val copies (rather than 10 train or all 14) achieves STRICT zero train/val case-family and exact-passage overlap while retaining 65 (>=60) genuinely human-confirmed binary pairs and making val harder/cleaner."
+    },
+    {
+      "row_id": "RR-060",
+      "question_id": "VQ02",
+      "split_role": "val",
+      "document_id": "sc-fe54c077efe58bec",
+      "case_family_id": "family-190a6e673f57dd04",
+      "offset_start": 7653,
+      "offset_end": 8668,
+      "passage_sha256": "3c97c42bf95a20ef80ba78e5bb58406082096eb4f0ce84866c1d09501e6085f8",
+      "human_decision": "NOT_RELEVANT",
+      "human_label": 0,
+      "human_confirmed": true,
+      "exclusion_category": "TRAIN_VAL_FAMILY_LEAKAGE_PREVENTION",
+      "exclusion_reason": "Excluded from val split because sc-fe54c077efe58bec (family-190a6e673f57dd04) also appears in train easy negatives (RR-005..RR-050). Dropping the 4 val copies (rather than 10 train or all 14) achieves STRICT zero train/val case-family and exact-passage overlap while retaining 65 (>=60) genuinely human-confirmed binary pairs and making val harder/cleaner."
+    },
+    {
+      "row_id": "RR-065",
+      "question_id": "VQ03",
+      "split_role": "val",
+      "document_id": "sc-fe54c077efe58bec",
+      "case_family_id": "family-190a6e673f57dd04",
+      "offset_start": 7653,
+      "offset_end": 8668,
+      "passage_sha256": "3c97c42bf95a20ef80ba78e5bb58406082096eb4f0ce84866c1d09501e6085f8",
+      "human_decision": "NOT_RELEVANT",
+      "human_label": 0,
+      "human_confirmed": true,
+      "exclusion_category": "TRAIN_VAL_FAMILY_LEAKAGE_PREVENTION",
+      "exclusion_reason": "Excluded from val split because sc-fe54c077efe58bec (family-190a6e673f57dd04) also appears in train easy negatives (RR-005..RR-050). Dropping the 4 val copies (rather than 10 train or all 14) achieves STRICT zero train/val case-family and exact-passage overlap while retaining 65 (>=60) genuinely human-confirmed binary pairs and making val harder/cleaner."
+    },
+    {
+      "row_id": "RR-070",
+      "question_id": "VQ04",
+      "split_role": "val",
+      "document_id": "sc-fe54c077efe58bec",
+      "case_family_id": "family-190a6e673f57dd04",
+      "offset_start": 7653,
+      "offset_end": 8668,
+      "passage_sha256": "3c97c42bf95a20ef80ba78e5bb58406082096eb4f0ce84866c1d09501e6085f8",
+      "human_decision": "NOT_RELEVANT",
+      "human_label": 0,
+      "human_confirmed": true,
+      "exclusion_category": "TRAIN_VAL_FAMILY_LEAKAGE_PREVENTION",
+      "exclusion_reason": "Excluded from val split because sc-fe54c077efe58bec (family-190a6e673f57dd04) also appears in train easy negatives (RR-005..RR-050). Dropping the 4 val copies (rather than 10 train or all 14) achieves STRICT zero train/val case-family and exact-passage overlap while retaining 65 (>=60) genuinely human-confirmed binary pairs and making val harder/cleaner."
+    }
+  ]
+}

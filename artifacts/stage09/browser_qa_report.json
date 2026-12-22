@@ -1,0 +1,82 @@
+{
+  "timestamp_utc": "2026-12-20T21:10:18.399Z",
+  "base_url": "http://127.0.0.1:8000",
+  "total_checks": 17,
+  "passed_checks": 17,
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+  ],
+  "page_errors": [],
+  "checks": [
+    {
+      "test": "landing_page_rendered",
+      "passed": true
+    },
+    {
+      "test": "webgl_canvas_active",
+      "passed": true,
+      "canvasExists": 1,
+      "webglFallbackVisible": 0
+    },
+    {
+      "test": "ashoka_to_court_scroll",
+      "passed": true
+    },
+    {
+      "test": "court_to_lady_scroll",
+      "passed": true
+    },
+    {
+      "test": "lady_to_vaidh_scroll",
+      "passed": true
+    },
+    {
+      "test": "pause_play_motion_control",
+      "passed": true
+    },
+    {
+      "test": "workspace_overview_real_data",
+      "passed": true
+    },
+    {
+      "test": "documents_registry_loaded",
+      "passed": true
+    },
+    {
+      "test": "legal_search_real_results",
+      "passed": true
+    },
+    {
+      "test": "graphrag_explorer_rendered",
+      "passed": true
+    },
+    {
+      "test": "document_comparison_loaded",
+      "passed": true
+    },
+    {
+      "test": "claim_verification_c01_c09_loaded",
+      "passed": true
+    },
+    {
+      "test": "meeting_analysis_client_a_loaded",
+      "passed": true
+    },
+    {
+      "test": "client_b_isolation_enforced_in_ui",
+      "passed": true
+    },
+    {
+      "test": "system_monitor_and_live_fault_trace",
+      "passed": true
+    },
+    {
+      "test": "reduced_motion_renders_cleanly",
+      "passed": true
+    },
+    {
+      "test": "mobile_viewport_renders_cleanly",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+  "timestamp": "2026-12-20T23:16:38.322Z",
+  "baseUrl": "http://127.0.0.1:8000",
+  "captures": [
+    {
+      "file": "trans_01_ashoka_initial.png",
+      "scrollY": 0,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "1.0000",
+          "coverP": "0.0000"
+        },
+        "court": {
+          "top": 900,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "lady": {
+          "top": 1800,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 2700,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_02_court_entering_early.png",
+      "scrollY": 380,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.3804",
+          "coverP": "0.4589"
+        },
+        "court": {
+          "top": 520,
+          "enterP": "0.4589",
+          "coverP": "0.0000"
+        },
+        "lady": {
+          "top": 1420,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 2320,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "0.79",
+        "rl3": "0.42",
+        "rl4": "0.05",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_03_court_entering_mid.png",
+      "scrollY": 620,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "0.7488"
+        },
+        "court": {
+          "top": 280,
+          "enterP": "0.7488",
+          "coverP": "0.0000"
+        },
+        "lady": {
+          "top": 1180,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 2080,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "1.00",
+        "rl4": "0.81",
+        "ref": "0.69"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_04_court_complete.png",
+      "scrollY": 900,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "1.0000",
+          "coverP": "0.0000"
+        },
+        "lady": {
+          "top": 900,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 1800,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "1.00",
+        "rl4": "1.00",
+        "ref": "1.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_05_lady_entering_mid.png",
+      "scrollY": 1440,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "0.1196",
+          "coverP": "0.6522"
+        },
+        "lady": {
+          "top": 360,
+          "enterP": "0.6522",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 1260,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.21",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "0.93",
+        "rl4": "0.56",
+        "ref": "0.46"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_06_lady_complete.png",
+      "scrollY": 1800,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "lady": {
+          "top": 0,
+          "enterP": "1.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 900,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "1.00",
+        "rl4": "1.00",
+        "ref": "1.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_07_vaidh_entering_mid.png",
+      "scrollY": 2320,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "lady": {
+          "top": 0,
+          "enterP": "0.1136",
+          "coverP": "0.6566"
+        },
+        "vaidh": {
+          "top": 380,
+          "enterP": "0.6566",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.19",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "0.94",
+        "rl4": "0.57"
+      }
+    },
+    {
+      "file": "trans_08_vaidh_complete.png",
+      "scrollY": 2700,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "lady": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "vaidh": {
+          "top": 0,
+          "enterP": "1.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "1.00",
+        "rl4": "1.00"
+      }
+    },
+    {
+      "file": "trans_09a_scroll_up_to_lady.png",
+      "scrollY": 2240,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "lady": {
+          "top": 0,
+          "enterP": "0.2500",
+          "coverP": "0.5556"
+        },
+        "vaidh": {
+          "top": 460,
+          "enterP": "0.5556",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.55",
+        "rl2": "0.24",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "0.67",
+        "rl4": "0.30"
+      }
+    },
+    {
+      "file": "trans_09b_scroll_up_to_court.png",
+      "scrollY": 1340,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "0.0000",
+          "coverP": "1.0000"
+        },
+        "court": {
+          "top": 0,
+          "enterP": "0.2826",
+          "coverP": "0.5314"
+        },
+        "lady": {
+          "top": 460,
+          "enterP": "0.5314",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 1360,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.64",
+        "rl2": "0.32",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "0.98",
+        "rl3": "0.61",
+        "rl4": "0.24",
+        "ref": "0.17"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_09c_scroll_up_ashoka.png",
+      "scrollY": 0,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": 0,
+          "enterP": "1.0000",
+          "coverP": "0.0000"
+        },
+        "court": {
+          "top": 900,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "lady": {
+          "top": 1800,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 2700,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    },
+    {
+      "file": "trans_10_mobile_court_mid.png",
+      "scrollY": 697,
+      "overflowPx": 0,
+      "chambers": {
+        "ashoka": {
+          "top": -697,
+          "enterP": "0.1577",
+          "coverP": "0.6239"
+        },
+        "court": {
+          "top": 360,
+          "enterP": "0.6239",
+          "coverP": "0.0000"
+        },
+        "lady": {
+          "top": 1562,
+          "enterP": "0.0000",
+          "coverP": "0.0000"
+        },
+        "vaidh": {
+          "top": 2693,
+          "enterP": "0.0000",
+          "coverP": "0"
+        }
+      },
+      "courtLinesOpacity": {
+        "rl1": "1.00",
+        "rl2": "1.00",
+        "rl3": "0.85",
+        "rl4": "0.48",
+        "ref": "0.39"
+      },
+      "ladyLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00",
+        "ref": "0.00"
+      },
+      "vaidhLinesOpacity": {
+        "rl1": "0.00",
+        "rl2": "0.00",
+        "rl3": "0.00",
+        "rl4": "0.00"
+      }
+    }
+  ],
+  "reducedMotionCheck": {
+    "ashokaVisible": true,
+    "courtHeadlineOpacity": "1.00",
+    "courtRefOpacity": "1.00"
+  },
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+  ],
+  "pageErrors": []
+}

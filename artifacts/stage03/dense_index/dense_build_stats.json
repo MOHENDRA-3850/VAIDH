@@ -1,0 +1,11 @@
+{
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "dimension": 384,
+  "vectors_indexed": 6219,
+  "batch_size": 8,
+  "ram_start_mib": 338.76,
+  "ram_peak_mib": 829.13,
+  "ram_end_mib": 615.52,
+  "query_instruction": "Represent this sentence for searching relevant passages: ",
+  "elapsed_sec": 1186.45
+}

@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-22T16:19:37.972Z",
+  "baseUrl": "http://127.0.0.1:8000",
+  "screenshots": [
+    "01_overview_desktop.png",
+    "02_documents_reader_desktop.png",
+    "03_search_evidence_desktop.png",
+    "04_evidence_answer_desktop.png",
+    "05_graph_explorer_desktop.png",
+    "06_comparison_desktop.png",
+    "07_claims_matrix_desktop.png",
+    "08_meetings_desktop.png",
+    "09_monitor_desktop.png",
+    "10_netlify_404_graceful_state.png",
+    "11_mobile_overview_390.png",
+    "12_mobile_documents_390.png",
+    "13_landing_smoke_desktop.png"
+  ],
+  "routeReloadChecks": [
+    {
+      "route": "/workspace/overview",
+      "ok": true,
+      "path": "/workspace/overview"
+    },
+    {
+      "route": "/workspace/graph",
+      "ok": true,
+      "path": "/workspace/graph"
+    },
+    {
+      "route": "/workspace/monitor",
+      "ok": true,
+      "path": "/workspace/monitor"
+    }
+  ],
+  "overflowAudits": [
+    {
+      "label": "overview-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "documents-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "search-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "graph-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "comparison-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "claims-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "meetings-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "monitor-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "overview-tablet-768",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "overview-mobile-390",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "documents-mobile-390",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "label": "landing-desktop",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    }
+  ],
+  "netlifyHtmlLeakTest": {
+    "leakedRawHtml": false,
+    "friendlyFallbackVisible": true,
+    "monitorViewGraceful": true
+  },
+  "brokenImages": 0,
+  "pageErrors": [],
+  "appConsoleErrors": [],
+  "offlineFontErrors": 15
+}

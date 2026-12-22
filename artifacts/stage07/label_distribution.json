@@ -1,0 +1,44 @@
+{
+  "train": {
+    "OTHER": 650,
+    "FACT": 212,
+    "LEGAL_REFERENCE": 121,
+    "LEGAL_INTERPRETATION": 129,
+    "DOCUMENT_STATUS": 324,
+    "ACTION_ITEM": 727,
+    "DECISION": 414,
+    "RECOMMENDATION": 519,
+    "OPEN_QUESTION": 264,
+    "RISK": 129,
+    "SCHEDULED_EVENT": 122,
+    "DEADLINE": 282
+  },
+  "dev": {
+    "OTHER": 21,
+    "FACT": 33,
+    "LEGAL_REFERENCE": 17,
+    "LEGAL_INTERPRETATION": 17,
+    "DOCUMENT_STATUS": 16,
+    "ACTION_ITEM": 44,
+    "DECISION": 35,
+    "RECOMMENDATION": 36,
+    "OPEN_QUESTION": 35,
+    "RISK": 21,
+    "SCHEDULED_EVENT": 17,
+    "DEADLINE": 24
+  },
+  "public_eval": {
+    "OTHER": 34,
+    "FACT": 41,
+    "LEGAL_REFERENCE": 16,
+    "LEGAL_INTERPRETATION": 13,
+    "DOCUMENT_STATUS": 16,
+    "ACTION_ITEM": 58,
+    "DECISION": 37,
+    "RECOMMENDATION": 45,
+    "OPEN_QUESTION": 24,
+    "RISK": 14,
+    "SCHEDULED_EVENT": 16,
+    "DEADLINE": 23
+  }
+}

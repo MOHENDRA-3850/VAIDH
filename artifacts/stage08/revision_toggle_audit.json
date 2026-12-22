@@ -1,0 +1,108 @@
+{
+  "timestamp_utc": "2026-12-20T15:26:10.211491+00:00",
+  "isolated_temp_db_used": true,
+  "live_db_untouched_v1_active_v2_inactive": true,
+  "total_checks": 10,
+  "passed_checks": 10,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "initial_state_v1_active_v2_inactive",
+      "passed": true,
+      "v1_active": 1,
+      "v2_active": 0,
+      "v2_revision_of": "v1"
+    },
+    {
+      "check": "default_listing_excludes_inactive_v2",
+      "passed": true,
+      "visible_response_versions": [
+        "v1"
+      ]
+    },
+    {
+      "check": "unauthorized_client_b_toggle_blocked",
+      "passed": true,
+      "error_message": "Access denied: requested resource is not available in the active matter context."
+    },
+    {
+      "check": "authorized_toggle_v1_to_v2_and_comparison",
+      "passed": true,
+      "previous_version": "v1",
+      "new_version": "v2",
+      "historical_versions_preserved": 2,
+      "petition_date_status": "missing",
+      "active_response_date": "2026-03-30"
+    },
+    {
+      "check": "historical_v1_preserved_after_v2_activation",
+      "passed": true,
+      "v1_active_status": 0,
+      "v1_payment_date": "2026-03-28"
+    },
+    {
+      "check": "default_listing_shows_only_active_v2",
+      "passed": true,
+      "visible_response_versions": [
+        "v2"
+      ]
+    },
+    {
+      "check": "client_b_unaffected_by_client_a_toggle",
+      "passed": true
+    },
+    {
+      "check": "optimistic_version_conflict_rejected",
+      "passed": true
+    },
+    {
+      "check": "invalid_version_reference_rejected",
+      "passed": true
+    },
+    {
+      "check": "rollback_v2_to_v1_and_audit_log_complete",
+      "passed": true,
+      "audit_row_count": 3,
+      "statuses": [
+        "APPLIED",
+        "CONFLICT",
+        "APPLIED"
+      ]
+    }
+  ],
+  "revision_audit_log_sample": [
+    {
+      "revision_event_id": 1,
+      "timestamp_utc": "2026-12-20T15:26:10.091144+00:00",
+      "actor_matter_id": "matter-a",
+      "actor_client_id": "aster-components",
+      "document_id": "matter-a-response",
+      "previous_version": "v1",
+      "new_version": "v2",
+      "reason": "client_a_corrected_reply_activation",
+      "status": "APPLIED"
+    },
+    {
+      "revision_event_id": 2,
+      "timestamp_utc": "2026-12-20T15:26:10.158689+00:00",
+      "actor_matter_id": "matter-a",
+      "actor_client_id": "aster-components",
+      "document_id": "matter-a-response",
+      "previous_version": "v2",
+      "new_version": "v1",
+      "reason": "stale_expectation_test",
+      "status": "CONFLICT"
+    },
+    {
+      "revision_event_id": 3,
+      "timestamp_utc": "2026-12-20T15:26:10.193532+00:00",
+      "actor_matter_id": "matter-a",
+      "actor_client_id": "aster-components",
+      "document_id": "matter-a-response",
+      "previous_version": "v2",
+      "new_version": "v1",
+      "reason": "rollback_after_test",
+      "status": "APPLIED"
+    }
+  ]
+}

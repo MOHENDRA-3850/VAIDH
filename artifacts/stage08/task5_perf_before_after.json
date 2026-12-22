@@ -1,0 +1,61 @@
+{
+  "timestamp_utc": "2026-12-20T21:06:38.882996+00:00",
+  "optimization_change": "Added bounded client- and version-keyed LRU query-embedding cache (`ScopedQueryCache`, max_entries=256) to Hybrid RRF dense query encoding.",
+  "corpus_coverage": {
+    "documents": 244,
+    "words": 1000000,
+    "chunks": 6219
+  },
+  "hardware": {
+    "os": "Windows 11",
+    "cpu_physical_cores": 6,
+    "cpu_logical_cores": 12,
+    "total_ram_gib": 15.35,
+    "torch_version": "2.16.0+cpu",
+    "cuda_available": false
+  },
+  "protocol": {
+    "queries": "Q01-Q10 (10 official queries, identical filters & top_k=5)",
+    "runs_per_config": 5,
+    "before_total_queries": 50,
+    "after_cold_populate_queries": 10,
+    "after_warm_cached_queries": 40,
+    "units": "milliseconds (ms) and MiB RSS"
+  },
+  "before_uncached": {
+    "mean_ms": 98.39,
+    "median_ms": 93.29,
+    "p95_ms": 135.62,
+    "peak_rss_mib": 712.22
+  },
+  "after_cached": {
+    "cold_populate_mean_ms": 152.59,
+    "warm_mean_ms": 70.81,
+    "warm_median_ms": 68.94,
+    "warm_p95_ms": 106.21,
+    "peak_rss_mib": 712.5,
+    "cache_stats_before_evict": {
+      "entries": 10,
+      "max_entries": 256,
+      "warm_hit_rate": 1.0
+    }
+  },
+  "impact": {
+    "warm_speedup_factor": 1.39,
+    "warm_latency_reduction_percent": 28.03,
+    "rss_delta_mib": 0.28,
+    "decision": "KEEP",
+    "decision_reason": "Warm Hybrid RRF latency dropped 28.03% (98.39 -> 70.81 ms, 1.39x faster) with exact top-5 parity across all 10 queries, negligible RAM overhead, and verified cross-client cache isolation."
+  },
+  "quality_parity": {
+    "exact_top5_chunk_id_match_all_10_queries": true,
+    "doc_recall_at_5": 1.0,
+    "doc_mrr_at_5": 0.8167,
+    "passage_recall_at_5": 0.6,
+    "passage_mrr_at_5": 0.4033
+  },
+  "security_check": {
+    "cross_client_cache_lookup_missed": true,
+    "matter_eviction_count": 10
+  }
+}

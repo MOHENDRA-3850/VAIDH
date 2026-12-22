@@ -1,0 +1,37 @@
+{
+  "num_nodes": 80,
+  "num_edges": 108,
+  "is_directed": true,
+  "is_multigraph": true,
+  "unique_entity_types": 9,
+  "node_counts_by_type": {
+    "Court": 1,
+    "Date": 10,
+    "Judge": 23,
+    "LegalCase": 10,
+    "LegalIssue": 5,
+    "LegalPrinciple": 3,
+    "Party": 19,
+    "Statute": 3,
+    "StatutorySection": 6
+  },
+  "unique_relationship_types": 8,
+  "edge_counts_by_type": {
+    "CASE_APPLIES_SECTION": 13,
+    "CASE_CITES_CASE": 9,
+    "CASE_CONCERNS_ISSUE": 26,
+    "CASE_CONCERNS_PARTY": 20,
+    "CASE_DECIDED_BY_COURT": 10,
+    "CASE_HAS_JUDGE": 24,
+    "CASE_INTERPRETS_STATUTE": 3,
+    "STATUTE_CONTAINS_SECTION": 3
+  },
+  "edge_counts_by_verification_status": {
+    "extracted_explicit": 108
+  },
+  "provenance_verified_edges": 108,
+  "multi_edge_entity_pairs": 0,
+  "density": 0.01709,
+  "rejected_or_ambiguous_count": 10,
+  "selected_public_documents": 13
+}

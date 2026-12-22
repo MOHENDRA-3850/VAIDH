@@ -1,0 +1,35 @@
+{
+  "stage": "stage06",
+  "status": "COMPLETED",
+  "document_inventory_count": 3,
+  "metrics": {
+    "total": 9,
+    "total_supported": 3,
+    "total_unsupported": 6,
+    "tp": 3,
+    "tn": 6,
+    "fp": 0,
+    "fn": 0,
+    "needs_review": 0,
+    "accuracy": 1.0,
+    "false_acceptance_rate": 0.0,
+    "supported_accepted": 3
+  },
+  "counterfactual_c03_v1": "supported",
+  "counterfactual_c04_v2": "unsupported",
+  "version_diff_blocks_modified": [
+    "R2",
+    "R5"
+  ],
+  "version_diff_fields_changed": [
+    "payment_date"
+  ],
+  "isolation_checks": {
+    "client_a_reads_own_petition": "ALLOWED",
+    "client_a_blocked_from_b_note": "DENIED",
+    "client_b_blocked_from_a_petition": "DENIED",
+    "client_b_blocked_from_a_response_v1": "DENIED",
+    "client_b_blocked_from_a_response_v2": "DENIED"
+  },
+  "client_b_leakage_detected": false
+}

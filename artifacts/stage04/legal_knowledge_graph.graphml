@@ -1,0 +1,1808 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d13" for="edge" attr.name="note" attr.type="string" />
+  <key id="d12" for="edge" attr.name="confidence" attr.type="double" />
+  <key id="d11" for="edge" attr.name="verification_status" attr.type="string" />
+  <key id="d10" for="edge" attr.name="extraction_method" attr.type="string" />
+  <key id="d9" for="edge" attr.name="offset_end" attr.type="long" />
+  <key id="d8" for="edge" attr.name="offset_start" attr.type="long" />
+  <key id="d7" for="edge" attr.name="evidence_quote" attr.type="string" />
+  <key id="d6" for="edge" attr.name="document_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="relation_type" attr.type="string" />
+  <key id="d4" for="node" attr.name="mention_count" attr.type="long" />
+  <key id="d3" for="node" attr.name="metadata_json" attr.type="string" />
+  <key id="d2" for="node" attr.name="canonical_name" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="case:sc-2438a5933b0f5db1">
+      <data key="d0">case:sc-2438a5933b0f5db1</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">Oil &amp; Natural Gas Corporation Ltd vs Saw Pipes Ltd</data>
+      <data key="d3">{"document_id": "sc-2438a5933b0f5db1", "case_family_id": "family-9eae361f9632a3ef", "decision_date": "2003-04-17", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-4c4284c9c3e39208">
+      <data key="d0">case:sc-4c4284c9c3e39208</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority</data>
+      <data key="d3">{"document_id": "sc-4c4284c9c3e39208", "case_family_id": "family-fe403131206b33ed", "decision_date": "1988-03-24", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-74f1b1c23655d62b">
+      <data key="d0">case:sc-74f1b1c23655d62b</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...</data>
+      <data key="d3">{"document_id": "sc-74f1b1c23655d62b", "case_family_id": "family-4f8ab34353377c78", "decision_date": "2023-04-17", "court": "Supreme Court of India", "split": "train"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-796c056cd27c4167">
+      <data key="d0">case:sc-796c056cd27c4167</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">Fateh Chand vs Balkishan Das</data>
+      <data key="d3">{"document_id": "sc-796c056cd27c4167", "case_family_id": "family-48d44e95f30ff85b", "decision_date": "1963-01-15", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-7e4e483983b04ca5">
+      <data key="d0">case:sc-7e4e483983b04ca5</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">Maula Bux vs Union Of India</data>
+      <data key="d3">{"document_id": "sc-7e4e483983b04ca5", "case_family_id": "family-0c1ed13a09bc2452", "decision_date": "1969-08-19", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-8fcec41b4f558d04">
+      <data key="d0">case:sc-8fcec41b4f558d04</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">Satyabrata Ghose vs Mugneeram Bangur &amp; Co., And Another</data>
+      <data key="d3">{"document_id": "sc-8fcec41b4f558d04", "case_family_id": "family-bf43129ed0d3f62b", "decision_date": "1953-11-16", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-a2ed0c333c005b26">
+      <data key="d0">case:sc-a2ed0c333c005b26</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">M/S. Kailash Nath Associates vs Delhi Development Authority &amp; Anr</data>
+      <data key="d3">{"document_id": "sc-a2ed0c333c005b26", "case_family_id": "family-a330c08ff684ecce", "decision_date": "2015-01-09", "court": "Supreme Court of India", "split": "train"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-ab2a746e4d3deaf9">
+      <data key="d0">case:sc-ab2a746e4d3deaf9</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd</data>
+      <data key="d3">{"document_id": "sc-ab2a746e4d3deaf9", "case_family_id": "family-43b8968773581a1b", "decision_date": "2008-09-18", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-abaf0e20b5b849c1">
+      <data key="d0">case:sc-abaf0e20b5b849c1</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.</data>
+      <data key="d3">{"document_id": "sc-abaf0e20b5b849c1", "case_family_id": "family-b1735b60abed020d", "decision_date": "2021-03-10", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="case:sc-efbf193a24e75f12">
+      <data key="d0">case:sc-efbf193a24e75f12</data>
+      <data key="d1">LegalCase</data>
+      <data key="d2">R.L. Kalathia &amp; Co vs State Of Gujarat</data>
+      <data key="d3">{"document_id": "sc-efbf193a24e75f12", "case_family_id": "family-b8beb9d864ac80cb", "decision_date": "2011-01-14", "court": "Supreme Court of India", "split": "public_eval"}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="court:supreme-court-of-india">
+      <data key="d0">court:supreme-court-of-india</data>
+      <data key="d1">Court</data>
+      <data key="d2">Supreme Court of India</data>
+      <data key="d3">{}</data>
+      <data key="d4">10</data>
+    </node>
+    <node id="date:1953-11-16">
+      <data key="d0">date:1953-11-16</data>
+      <data key="d1">Date</data>
+      <data key="d2">1953-11-16</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:1963-01-15">
+      <data key="d0">date:1963-01-15</data>
+      <data key="d1">Date</data>
+      <data key="d2">1963-01-15</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:1969-08-19">
+      <data key="d0">date:1969-08-19</data>
+      <data key="d1">Date</data>
+      <data key="d2">1969-08-19</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:1988-03-24">
+      <data key="d0">date:1988-03-24</data>
+      <data key="d1">Date</data>
+      <data key="d2">1988-03-24</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:2003-04-17">
+      <data key="d0">date:2003-04-17</data>
+      <data key="d1">Date</data>
+      <data key="d2">2003-04-17</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:2008-09-18">
+      <data key="d0">date:2008-09-18</data>
+      <data key="d1">Date</data>
+      <data key="d2">2008-09-18</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:2011-01-14">
+      <data key="d0">date:2011-01-14</data>
+      <data key="d1">Date</data>
+      <data key="d2">2011-01-14</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:2015-01-09">
+      <data key="d0">date:2015-01-09</data>
+      <data key="d1">Date</data>
+      <data key="d2">2015-01-09</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:2021-03-10">
+      <data key="d0">date:2021-03-10</data>
+      <data key="d1">Date</data>
+      <data key="d2">2021-03-10</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="date:2023-04-17">
+      <data key="d0">date:2023-04-17</data>
+      <data key="d1">Date</data>
+      <data key="d2">2023-04-17</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="issue:arbitration-dispute-existence">
+      <data key="d0">issue:arbitration-dispute-existence</data>
+      <data key="d1">LegalIssue</data>
+      <data key="d2">Existence of Arbitrable Dispute</data>
+      <data key="d3">{}</data>
+      <data key="d4">10</data>
+    </node>
+    <node id="issue:impossibility-frustration">
+      <data key="d0">issue:impossibility-frustration</data>
+      <data key="d1">LegalIssue</data>
+      <data key="d2">Impossibility / Frustration of Contract</data>
+      <data key="d3">{}</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="issue:no-dues-full-settlement">
+      <data key="d0">issue:no-dues-full-settlement</data>
+      <data key="d1">LegalIssue</data>
+      <data key="d2">Disputed No-Dues / Full &amp; Final Settlement</data>
+      <data key="d3">{}</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="issue:penalty-liquidated-damages">
+      <data key="d0">issue:penalty-liquidated-damages</data>
+      <data key="d1">LegalIssue</data>
+      <data key="d2">Penalty &amp; Liquidated Damages</data>
+      <data key="d3">{}</data>
+      <data key="d4">16</data>
+    </node>
+    <node id="issue:time-barred-limitation">
+      <data key="d0">issue:time-barred-limitation</data>
+      <data key="d1">LegalIssue</data>
+      <data key="d2">Time-Barred Claims &amp; Limitation</data>
+      <data key="d3">{}</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="judge:a-n-grover">
+      <data key="d0">judge:a-n-grover</data>
+      <data key="d1">Judge</data>
+      <data key="d2">A.N. Grover</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:ajay-rastogi">
+      <data key="d0">judge:ajay-rastogi</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Ajay Rastogi</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:arun-kumar">
+      <data key="d0">judge:arun-kumar</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Arun Kumar</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:b-k-mukherjea">
+      <data key="d0">judge:b-k-mukherjea</data>
+      <data key="d1">Judge</data>
+      <data key="d2">B.K. Mukherjea</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:b-s-chauhan">
+      <data key="d0">judge:b-s-chauhan</data>
+      <data key="d1">Judge</data>
+      <data key="d2">B.S. Chauhan</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:b-v-nagarathna">
+      <data key="d0">judge:b-v-nagarathna</data>
+      <data key="d1">Judge</data>
+      <data key="d2">B.V. Nagarathna</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:bhuvneshwar-p-sinha">
+      <data key="d0">judge:bhuvneshwar-p-sinha</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Bhuvneshwar P. Sinha</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:indu-malhotra">
+      <data key="d0">judge:indu-malhotra</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Indu Malhotra</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:j-c-shah">
+      <data key="d0">judge:j-c-shah</data>
+      <data key="d1">Judge</data>
+      <data key="d2">J.C. Shah</data>
+      <data key="d3">{}</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="judge:k-c-das-gupta">
+      <data key="d0">judge:k-c-das-gupta</data>
+      <data key="d1">Judge</data>
+      <data key="d2">K.C. Das Gupta</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:k-n-wanchoo">
+      <data key="d0">judge:k-n-wanchoo</data>
+      <data key="d1">Judge</data>
+      <data key="d2">K.N. Wanchoo</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:lokeshwar-singh-panta">
+      <data key="d0">judge:lokeshwar-singh-panta</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Lokeshwar Singh Panta</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:m-b-shah">
+      <data key="d0">judge:m-b-shah</data>
+      <data key="d1">Judge</data>
+      <data key="d2">M.B. Shah</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:m-r-shah">
+      <data key="d0">judge:m-r-shah</data>
+      <data key="d1">Judge</data>
+      <data key="d2">M.R. Shah</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:natwarlal-h-bhagwati">
+      <data key="d0">judge:natwarlal-h-bhagwati</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Natwarlal H. Bhagwati</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:p-b-gajendragadkar">
+      <data key="d0">judge:p-b-gajendragadkar</data>
+      <data key="d1">Judge</data>
+      <data key="d2">P.B. Gajendragadkar</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:p-sathasivam">
+      <data key="d0">judge:p-sathasivam</data>
+      <data key="d1">Judge</data>
+      <data key="d2">P. Sathasivam</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:r-f-nariman">
+      <data key="d0">judge:r-f-nariman</data>
+      <data key="d1">Judge</data>
+      <data key="d2">R.F. Nariman</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:r-v-raveendran">
+      <data key="d0">judge:r-v-raveendran</data>
+      <data key="d1">Judge</data>
+      <data key="d2">R V Raveendran</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:ranjan-gogoi">
+      <data key="d0">judge:ranjan-gogoi</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Ranjan Gogoi</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:sabyasachi-mukharji">
+      <data key="d0">judge:sabyasachi-mukharji</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Sabyasachi Mukharji</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:v-ramaswami">
+      <data key="d0">judge:v-ramaswami</data>
+      <data key="d1">Judge</data>
+      <data key="d2">V. Ramaswami</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="judge:vivian-bose">
+      <data key="d0">judge:vivian-bose</data>
+      <data key="d1">Judge</data>
+      <data key="d2">Vivian Bose</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:balkishan-das">
+      <data key="d0">party:balkishan-das</data>
+      <data key="d1">Party</data>
+      <data key="d2">Balkishan Das</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:bharat-sanchar-nigam-limited">
+      <data key="d0">party:bharat-sanchar-nigam-limited</data>
+      <data key="d1">Party</data>
+      <data key="d2">Bharat Sanchar Nigam Limited</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:boghara-polyfab-pvt-ltd">
+      <data key="d0">party:boghara-polyfab-pvt-ltd</data>
+      <data key="d1">Party</data>
+      <data key="d2">Boghara Polyfab Pvt.Ltd</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:delhi-development-authority">
+      <data key="d0">party:delhi-development-authority</data>
+      <data key="d1">Party</data>
+      <data key="d2">Delhi Development Authority</data>
+      <data key="d3">{}</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="party:fateh-chand">
+      <data key="d0">party:fateh-chand</data>
+      <data key="d1">Party</data>
+      <data key="d2">Fateh Chand</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:kailash-nath-associates">
+      <data key="d0">party:kailash-nath-associates</data>
+      <data key="d1">Party</data>
+      <data key="d2">Kailash Nath Associates</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:major-retd-inder-singh-rekhi">
+      <data key="d0">party:major-retd-inder-singh-rekhi</data>
+      <data key="d1">Party</data>
+      <data key="d2">Major (Retd.) Inder Singh Rekhi</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:maula-bux">
+      <data key="d0">party:maula-bux</data>
+      <data key="d1">Party</data>
+      <data key="d2">Maula Bux</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:mugneeram-bangur-co-and-another">
+      <data key="d0">party:mugneeram-bangur-co-and-another</data>
+      <data key="d1">Party</data>
+      <data key="d2">Mugneeram Bangur &amp; Co., And Another</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:national-insurance-co-ltd">
+      <data key="d0">party:national-insurance-co-ltd</data>
+      <data key="d1">Party</data>
+      <data key="d2">National Insurance Co. Ltd</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:nortel-networks-india-pvt-ltd">
+      <data key="d0">party:nortel-networks-india-pvt-ltd</data>
+      <data key="d1">Party</data>
+      <data key="d2">Nortel Networks India Pvt. Ltd</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:oil-natural-gas-corporation-ltd">
+      <data key="d0">party:oil-natural-gas-corporation-ltd</data>
+      <data key="d1">Party</data>
+      <data key="d2">Oil &amp; Natural Gas Corporation Ltd</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:r-l-kalathia-co">
+      <data key="d0">party:r-l-kalathia-co</data>
+      <data key="d1">Party</data>
+      <data key="d2">R.L. Kalathia &amp; Co</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:satyabrata-ghose">
+      <data key="d0">party:satyabrata-ghose</data>
+      <data key="d1">Party</data>
+      <data key="d2">Satyabrata Ghose</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:saw-pipes-ltd">
+      <data key="d0">party:saw-pipes-ltd</data>
+      <data key="d1">Party</data>
+      <data key="d2">Saw Pipes Ltd</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:saw-pipes-ltd-known-as-jindal-saw">
+      <data key="d0">party:saw-pipes-ltd-known-as-jindal-saw</data>
+      <data key="d1">Party</data>
+      <data key="d2">Saw Pipes Ltd. (Known As Jindal Saw</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:state-of-gujarat">
+      <data key="d0">party:state-of-gujarat</data>
+      <data key="d1">Party</data>
+      <data key="d2">State Of Gujarat</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:the-state-of-gujarat-and-anr">
+      <data key="d0">party:the-state-of-gujarat-and-anr</data>
+      <data key="d1">Party</data>
+      <data key="d2">The State Of Gujarat And Anr</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="party:union-of-india">
+      <data key="d0">party:union-of-india</data>
+      <data key="d1">Party</data>
+      <data key="d2">Union Of India</data>
+      <data key="d3">{}</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="principle:duress-coercion">
+      <data key="d0">principle:duress-coercion</data>
+      <data key="d1">LegalPrinciple</data>
+      <data key="d2">Coercion / Undue Influence in Release</data>
+      <data key="d3">{}</data>
+      <data key="d4">13</data>
+    </node>
+    <node id="principle:proof-of-actual-loss">
+      <data key="d0">principle:proof-of-actual-loss</data>
+      <data key="d1">LegalPrinciple</data>
+      <data key="d2">Proof of Actual Loss</data>
+      <data key="d3">{}</data>
+      <data key="d4">10</data>
+    </node>
+    <node id="principle:reasonable-compensation">
+      <data key="d0">principle:reasonable-compensation</data>
+      <data key="d1">LegalPrinciple</data>
+      <data key="d2">Reasonable Compensation Principle</data>
+      <data key="d3">{}</data>
+      <data key="d4">14</data>
+    </node>
+    <node id="section:ACA-1996-S11">
+      <data key="d0">section:ACA-1996-S11</data>
+      <data key="d1">StatutorySection</data>
+      <data key="d2">Section 11 (Arbitration Act)</data>
+      <data key="d3">{"statute_id": "statute:arbitration-act-1996"}</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="section:ICA-1872-S56">
+      <data key="d0">section:ICA-1872-S56</data>
+      <data key="d1">StatutorySection</data>
+      <data key="d2">Section 56 (Contract Act)</data>
+      <data key="d3">{"statute_id": "statute:contract-act-1872"}</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="section:ICA-1872-S73">
+      <data key="d0">section:ICA-1872-S73</data>
+      <data key="d1">StatutorySection</data>
+      <data key="d2">Section 73 (Contract Act)</data>
+      <data key="d3">{"statute_id": "statute:contract-act-1872", "document_id": "statute-contract-extract"}</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="section:ICA-1872-S74">
+      <data key="d0">section:ICA-1872-S74</data>
+      <data key="d1">StatutorySection</data>
+      <data key="d2">Section 74 (Contract Act)</data>
+      <data key="d3">{"statute_id": "statute:contract-act-1872", "document_id": "statute-contract-extract"}</data>
+      <data key="d4">11</data>
+    </node>
+    <node id="section:ICA-1872-S75">
+      <data key="d0">section:ICA-1872-S75</data>
+      <data key="d1">StatutorySection</data>
+      <data key="d2">Section 75 (Contract Act)</data>
+      <data key="d3">{"statute_id": "statute:contract-act-1872", "document_id": "statute-contract-extract"}</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="section:LA-1963-ART137">
+      <data key="d0">section:LA-1963-ART137</data>
+      <data key="d1">StatutorySection</data>
+      <data key="d2">Article 137 (Limitation Act)</data>
+      <data key="d3">{"statute_id": "statute:limitation-act-1963"}</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="statute:arbitration-act-1996">
+      <data key="d0">statute:arbitration-act-1996</data>
+      <data key="d1">Statute</data>
+      <data key="d2">Arbitration and Conciliation Act, 1996 - supplied pages 9-10</data>
+      <data key="d3">{"document_id": "statute-arbitration-extract", "page_map": [{"page": 9, "offset_start": 0, "offset_end": 3201}, {"page": 10, "offset_start": 3203, "offset_end": 6760}], "decision_date": null, "court": null}</data>
+      <data key="d4">13</data>
+    </node>
+    <node id="statute:contract-act-1872">
+      <data key="d0">statute:contract-act-1872</data>
+      <data key="d1">Statute</data>
+      <data key="d2">Indian Contract Act, 1872 - supplied pages 29-32</data>
+      <data key="d3">{"document_id": "statute-contract-extract", "page_map": [{"page": 29, "offset_start": 0, "offset_end": 3407}, {"page": 30, "offset_start": 3409, "offset_end": 9484}, {"page": 31, "offset_start": 9486, "offset_end": 14157}, {"page": 32, "offset_start": 14159, "offset_end": 17618}], "decision_date": null, "court": null}</data>
+      <data key="d4">16</data>
+    </node>
+    <node id="statute:limitation-act-1963">
+      <data key="d0">statute:limitation-act-1963</data>
+      <data key="d1">Statute</data>
+      <data key="d2">Limitation Act, 1963 - supplied page 10</data>
+      <data key="d3">{"document_id": "statute-limitation-extract", "page_map": [{"page": 10, "offset_start": 0, "offset_end": 3801}], "decision_date": null, "court": null}</data>
+      <data key="d4">8</data>
+    </node>
+    <edge source="case:sc-2438a5933b0f5db1" target="section:ICA-1872-S56" id="CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:0">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">n the award can be set aside if it demonstrated to be erroneous on the face of it. The Court, in that case, considering Section 56 of the Indian Contract Act held that the Indian Contract Act does not enable a party to a contract to ignore the expres</data>
+      <data key="d8">70856</data>
+      <data key="d9">71106</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="section:ICA-1872-S73" id="CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:1">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">of serious irregularity affecting the tribunal, the proceedings or the award. A party may lose the right to object (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and (3).
+
+(2) Serious irregularity means an i</data>
+      <data key="d8">33697</data>
+      <data key="d9">33947</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="section:ICA-1872-S74" id="CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:2">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered becaus</data>
+      <data key="d8">48447</data>
+      <data key="d9">48697</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="section:ICA-1872-S75" id="CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:3">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81." For our purpose, it is not necessary to refer to the scope of self explanatory Clauses (i) to (iv) of s</data>
+      <data key="d8">3818</data>
+      <data key="d9">4068</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="case:sc-796c056cd27c4167" id="CASE_CITES_CASE:sc-2438a5933b0f5db1:4">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7"> V. Mehta &amp; Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Ram</data>
+      <data key="d8">56392</data>
+      <data key="d9">56620</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="case:sc-7e4e483983b04ca5" id="CASE_CITES_CASE:sc-2438a5933b0f5db1:5">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">uring Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649]</data>
+      <data key="d8">56450</data>
+      <data key="d9">56677</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="issue:penalty-liquidated-damages" id="CASE_CONCERNS_ISSUE:sc-2438a5933b0f5db1:6">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">the pipes was extended with a specific statement inter alia that the amount equivalent to liquidated damages for delay in supply of pipes would be recovered from the respondent. It is the contention</data>
+      <data key="d8">44929</data>
+      <data key="d9">45127</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="principle:proof-of-actual-loss" id="CASE_CONCERNS_ISSUE:sc-2438a5933b0f5db1:7">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">s is proved to have been caused by the breach. Thereby it merely dispenses with proof of "actual loss or damages"; it does not justify the award of compensation when in consequence of the bre</data>
+      <data key="d8">60940</data>
+      <data key="d9">61131</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="principle:reasonable-compensation" id="CASE_CONCERNS_ISSUE:sc-2438a5933b0f5db1:8">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for. Exp</data>
+      <data key="d8">57705</data>
+      <data key="d9">57908</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="party:oil-natural-gas-corporation-ltd" id="CASE_CONCERNS_PARTY:sc-2438a5933b0f5db1:9">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">Oil &amp; Natural Gas Corporation Ltd vs Saw Pipes Ltd</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="party:saw-pipes-ltd" id="CASE_CONCERNS_PARTY:sc-2438a5933b0f5db1:10">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">Oil &amp; Natural Gas Corporation Ltd vs Saw Pipes Ltd</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-2438a5933b0f5db1:11">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="judge:arun-kumar" id="CASE_HAS_JUDGE:sc-2438a5933b0f5db1:12">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">bench=M.B. Shah , Arun Kumar</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="judge:m-b-shah" id="CASE_HAS_JUDGE:sc-2438a5933b0f5db1:13">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">bench=M.B. Shah , Arun Kumar</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-2438a5933b0f5db1" target="statute:arbitration-act-1996" id="CASE_INTERPRETS_STATUTE:sc-2438a5933b0f5db1:14">
+      <data key="d5">CASE_INTERPRETS_STATUTE</data>
+      <data key="d6">sc-2438a5933b0f5db1</data>
+      <data key="d7">HAH &amp; ARUN KUMAR.
+
+JUDGMENT:
+
+J U D G M E N T Shah, J. COURT'S JURISDICTION UNDER SECTION 34 OF THE ARBITRATION AND CONCILIATION ACT, 1966 Before dealing with the issues involved in this appeal, we would first decide the main point </data>
+      <data key="d8">162</data>
+      <data key="d9">394</data>
+      <data key="d10">statute_plus_interpretive_cue_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Judgment explicitly references this statute alongside interpretive/section wording.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="section:LA-1963-ART137" id="CASE_APPLIES_SECTION:sc-4c4284c9c3e39208:15">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7">utes a dispute-Whether a dispute has arisen or not- Depends on facts and circumstances of a case. Limitation Act, 1963: Article 137-Petition/application filed in a civil court-Applicability to-Application under s. 20 of the Arbitration Act-Period of l</data>
+      <data key="d8">460</data>
+      <data key="d9">711</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:limitation-act-1963.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="issue:arbitration-dispute-existence" id="CASE_CONCERNS_ISSUE:sc-4c4284c9c3e39208:16">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7"> of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore</data>
+      <data key="d8">6793</data>
+      <data key="d9">6986</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="issue:time-barred-limitation" id="CASE_CONCERNS_ISSUE:sc-4c4284c9c3e39208:17">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7">on filed in a civil court-Applicability to-Application under s. 20 of the Arbitration Act-Period of limitation-What is- Accrual of cause of action-When arises.
+
+HEADNOTE:% The appellant undertook cons</data>
+      <data key="d8">610</data>
+      <data key="d9">810</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="party:delhi-development-authority" id="CASE_CONCERNS_PARTY:sc-4c4284c9c3e39208:18">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7">Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="party:major-retd-inder-singh-rekhi" id="CASE_CONCERNS_PARTY:sc-4c4284c9c3e39208:19">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7">Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-4c4284c9c3e39208:20">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-4c4284c9c3e39208" target="judge:sabyasachi-mukharji" id="CASE_HAS_JUDGE:sc-4c4284c9c3e39208:21">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-4c4284c9c3e39208</data>
+      <data key="d7">bench=Sabyasachi Mukharji</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-74f1b1c23655d62b" target="party:saw-pipes-ltd-known-as-jindal-saw" id="CASE_CONCERNS_PARTY:sc-74f1b1c23655d62b:22">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-74f1b1c23655d62b</data>
+      <data key="d7">The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-74f1b1c23655d62b" target="party:the-state-of-gujarat-and-anr" id="CASE_CONCERNS_PARTY:sc-74f1b1c23655d62b:23">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-74f1b1c23655d62b</data>
+      <data key="d7">The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-74f1b1c23655d62b" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-74f1b1c23655d62b:24">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-74f1b1c23655d62b</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-74f1b1c23655d62b" target="judge:b-v-nagarathna" id="CASE_HAS_JUDGE:sc-74f1b1c23655d62b:25">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-74f1b1c23655d62b</data>
+      <data key="d7">bench=B.V. Nagarathna , M.R. Shah</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-74f1b1c23655d62b" target="judge:m-r-shah" id="CASE_HAS_JUDGE:sc-74f1b1c23655d62b:26">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-74f1b1c23655d62b</data>
+      <data key="d7">bench=B.V. Nagarathna , M.R. Shah</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="section:ICA-1872-S74" id="CASE_APPLIES_SECTION:sc-796c056cd27c4167:27">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">t shall be deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum</data>
+      <data key="d8">22967</data>
+      <data key="d9">23217</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="issue:penalty-liquidated-damages" id="CASE_CONCERNS_ISSUE:sc-796c056cd27c4167:28">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">tion for breach of contract where penalty stipulated for-"the contract contains any other stipulation by way of penalty", if applicable, to all stipulation by way of penalty-Indian Contract Act, 1872 (Act IX o</data>
+      <data key="d8">342</data>
+      <data key="d9">551</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="principle:proof-of-actual-loss" id="CASE_CONCERNS_ISSUE:sc-796c056cd27c4167:29">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">s is proved to have been caused by the breach. Thereby it merely dispenses with proof of "actual loss or damages"; t does not justify the award of compensation when in consequence of the brea</data>
+      <data key="d8">24272</data>
+      <data key="d9">24463</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="principle:reasonable-compensation" id="CASE_CONCERNS_ISSUE:sc-796c056cd27c4167:30">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">ther property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, the</data>
+      <data key="d8">2731</data>
+      <data key="d9">2934</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="party:balkishan-das" id="CASE_CONCERNS_PARTY:sc-796c056cd27c4167:31">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">Fateh Chand vs Balkishan Das</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="party:fateh-chand" id="CASE_CONCERNS_PARTY:sc-796c056cd27c4167:32">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">Fateh Chand vs Balkishan Das</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-796c056cd27c4167:33">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="judge:bhuvneshwar-p-sinha" id="CASE_HAS_JUDGE:sc-796c056cd27c4167:34">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">bench=J.C. Shah , Bhuvneshwar P. Sinha , P.B. Gajendragadkar , K.N. Wanchoo , K.C. Das Gupta</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="judge:j-c-shah" id="CASE_HAS_JUDGE:sc-796c056cd27c4167:35">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">bench=J.C. Shah , Bhuvneshwar P. Sinha , P.B. Gajendragadkar , K.N. Wanchoo , K.C. Das Gupta</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="judge:k-c-das-gupta" id="CASE_HAS_JUDGE:sc-796c056cd27c4167:36">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">bench=J.C. Shah , Bhuvneshwar P. Sinha , P.B. Gajendragadkar , K.N. Wanchoo , K.C. Das Gupta</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="judge:k-n-wanchoo" id="CASE_HAS_JUDGE:sc-796c056cd27c4167:37">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">bench=J.C. Shah , Bhuvneshwar P. Sinha , P.B. Gajendragadkar , K.N. Wanchoo , K.C. Das Gupta</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-796c056cd27c4167" target="judge:p-b-gajendragadkar" id="CASE_HAS_JUDGE:sc-796c056cd27c4167:38">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-796c056cd27c4167</data>
+      <data key="d7">bench=J.C. Shah , Bhuvneshwar P. Sinha , P.B. Gajendragadkar , K.N. Wanchoo , K.C. Das Gupta</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="section:ICA-1872-S74" id="CASE_APPLIES_SECTION:sc-7e4e483983b04ca5:39">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">laimed as security for guaranteeing due performance of the contracts.Such deposits cannot be regarded as earnest money. Section 74 of the Contract Act provides: "When a contract has been broken, if a sum is named in the contract as the amount to be p</data>
+      <data key="d8">10176</data>
+      <data key="d9">10426</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="case:sc-796c056cd27c4167" id="CASE_CITES_CASE:sc-7e4e483983b04ca5:40">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">h of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayach</data>
+      <data key="d8">2447</data>
+      <data key="d9">2658</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="issue:penalty-liquidated-damages" id="CASE_CONCERNS_ISSUE:sc-7e4e483983b04ca5:41">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">ndian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not ex</data>
+      <data key="d8">7481</data>
+      <data key="d9">7690</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="principle:proof-of-actual-loss" id="CASE_CONCERNS_ISSUE:sc-7e4e483983b04ca5:42">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">ue performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--"Whether or not actual damage or loss is prove</data>
+      <data key="d8">353</data>
+      <data key="d9">546</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="principle:reasonable-compensation" id="CASE_CONCERNS_ISSUE:sc-7e4e483983b04ca5:43">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">t be regarded as a genuine preestimate, may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. [934 A-C] In the present case it</data>
+      <data key="d8">3318</data>
+      <data key="d9">3521</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="party:maula-bux" id="CASE_CONCERNS_PARTY:sc-7e4e483983b04ca5:44">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">Maula Bux vs Union Of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="party:union-of-india" id="CASE_CONCERNS_PARTY:sc-7e4e483983b04ca5:45">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">Maula Bux vs Union Of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-7e4e483983b04ca5:46">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="judge:a-n-grover" id="CASE_HAS_JUDGE:sc-7e4e483983b04ca5:47">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">bench=J.C. Shah , V. Ramaswami , A.N. Grover</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="judge:j-c-shah" id="CASE_HAS_JUDGE:sc-7e4e483983b04ca5:48">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">bench=J.C. Shah , V. Ramaswami , A.N. Grover</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-7e4e483983b04ca5" target="judge:v-ramaswami" id="CASE_HAS_JUDGE:sc-7e4e483983b04ca5:49">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-7e4e483983b04ca5</data>
+      <data key="d7">bench=J.C. Shah , V. Ramaswami , A.N. Grover</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="section:ICA-1872-S56" id="CASE_APPLIES_SECTION:sc-8fcec41b4f558d04:50">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7"> only a persuasive value, and are only helpful in showing how English courts decided cases under similar circumstances. Section 56 of the Indian Contract Act lays down a rule of positive law and does not leave the matter to be determined according to</data>
+      <data key="d8">1144</data>
+      <data key="d9">1394</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="issue:impossibility-frustration" id="CASE_CONCERNS_ISSUE:sc-8fcec41b4f558d04:51">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7"> A 1980 SC1717 (26)
+
+ACT: Indian Contract Act (IX of 1872), s. 56- Agreement to sell land-Doctrine of frustration- Applicability-Doctrine whether applicable in India- Scope of s. 56 Impossible meaning of</data>
+      <data key="d8">380</data>
+      <data key="d9">583</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="party:mugneeram-bangur-co-and-another" id="CASE_CONCERNS_PARTY:sc-8fcec41b4f558d04:52">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7">Satyabrata Ghose vs Mugneeram Bangur &amp; Co., And Another</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="party:satyabrata-ghose" id="CASE_CONCERNS_PARTY:sc-8fcec41b4f558d04:53">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7">Satyabrata Ghose vs Mugneeram Bangur &amp; Co., And Another</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-8fcec41b4f558d04:54">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="judge:b-k-mukherjea" id="CASE_HAS_JUDGE:sc-8fcec41b4f558d04:55">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7">bench=B.K. Mukherjea , Vivian Bose , Natwarlal H. Bhagwati</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="judge:natwarlal-h-bhagwati" id="CASE_HAS_JUDGE:sc-8fcec41b4f558d04:56">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7">bench=B.K. Mukherjea , Vivian Bose , Natwarlal H. Bhagwati</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-8fcec41b4f558d04" target="judge:vivian-bose" id="CASE_HAS_JUDGE:sc-8fcec41b4f558d04:57">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-8fcec41b4f558d04</data>
+      <data key="d7">bench=B.K. Mukherjea , Vivian Bose , Natwarlal H. Bhagwati</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="section:ICA-1872-S73" id="CASE_APPLIES_SECTION:sc-a2ed0c333c005b26:58">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7"> of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss</data>
+      <data key="d8">47058</data>
+      <data key="d9">47308</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="section:ICA-1872-S74" id="CASE_APPLIES_SECTION:sc-a2ed0c333c005b26:59">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">d the finding of the Division Bench on this aspect is hereby reversed.
+
+30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: "38. The learned Single Judge has held that the property was ultimately a</data>
+      <data key="d8">32977</data>
+      <data key="d9">33227</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:contract-act-1872.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="case:sc-2438a5933b0f5db1" id="CASE_CITES_CASE:sc-a2ed0c333c005b26:60">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">espondents would have had an opportunity of meeting such a claim."(At page 142)
+
+37. And finally in ONGC Ltd. v. Saw Pipes Ltd., (2003) 5 SCC 705, it was held: "64. It is apparent from the aforesaid reasoning recorded by t</data>
+      <data key="d8">46557</data>
+      <data key="d9">46779</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="case:sc-796c056cd27c4167" id="CASE_CITES_CASE:sc-a2ed0c333c005b26:61">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">for breach of contract under Section 74 only where damage or loss is caused by such breach.
+
+34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: "The section is clearly an attempt to eliminate the somewhat el</data>
+      <data key="d8">36370</data>
+      <data key="d9">36598</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="case:sc-7e4e483983b04ca5" id="CASE_CITES_CASE:sc-a2ed0c333c005b26:62">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">aving regard to the conditions existing on the date of the breach."(At page 530)
+
+35. Similarly, in Maula Bux v. Union of India (UOI), 1970 (1) SCR 928, it was held: "Forfeiture of earnest money under a contract for sale of pro</data>
+      <data key="d8">40298</data>
+      <data key="d9">40525</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="issue:penalty-liquidated-damages" id="CASE_CONCERNS_ISSUE:sc-a2ed0c333c005b26:63">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">ct as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is</data>
+      <data key="d8">34758</data>
+      <data key="d9">34967</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="principle:proof-of-actual-loss" id="CASE_CONCERNS_ISSUE:sc-a2ed0c333c005b26:64">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">ies would entitle him to forfeit earnest money on breach without any necessity of proving actual loss.
+
+15. Having heard learned counsel for the parties, it is important at the very outset to</data>
+      <data key="d8">15756</data>
+      <data key="d9">15947</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="principle:reasonable-compensation" id="CASE_CONCERNS_ISSUE:sc-a2ed0c333c005b26:65">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named."
+
+32. By an amendment made in 1899, the Section was am</data>
+      <data key="d8">34404</data>
+      <data key="d9">34607</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="party:delhi-development-authority" id="CASE_CONCERNS_PARTY:sc-a2ed0c333c005b26:66">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">M/S. Kailash Nath Associates vs Delhi Development Authority &amp; Anr</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="party:kailash-nath-associates" id="CASE_CONCERNS_PARTY:sc-a2ed0c333c005b26:67">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">M/S. Kailash Nath Associates vs Delhi Development Authority &amp; Anr</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-a2ed0c333c005b26:68">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="judge:r-f-nariman" id="CASE_HAS_JUDGE:sc-a2ed0c333c005b26:69">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">bench=R.F. Nariman , Ranjan Gogoi</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="judge:ranjan-gogoi" id="CASE_HAS_JUDGE:sc-a2ed0c333c005b26:70">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">bench=R.F. Nariman , Ranjan Gogoi</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-a2ed0c333c005b26" target="statute:contract-act-1872" id="CASE_INTERPRETS_STATUTE:sc-a2ed0c333c005b26:71">
+      <data key="d5">CASE_INTERPRETS_STATUTE</data>
+      <data key="d6">sc-a2ed0c333c005b26</data>
+      <data key="d7">tter of 1.12.1987 had been issued under a mistake of fact, it would be void under Section 20 of the Contract Act and the said letter should, therefore, be ignored. If it is ignored, then the termination of the co</data>
+      <data key="d8">15268</data>
+      <data key="d9">15480</data>
+      <data key="d10">statute_plus_interpretive_cue_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Judgment explicitly references this statute alongside interpretive/section wording.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="section:ACA-1996-S11" id="CASE_APPLIES_SECTION:sc-ab2a746e4d3deaf9:72">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">n did not arise.
+
+7. In view of appellant's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration &amp; Conciliation Act, 1996 (Act' for short) in the Bombay High Court. The said petition was resisted b</data>
+      <data key="d8">8705</data>
+      <data key="d9">8955</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:arbitration-act-1996.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="issue:arbitration-dispute-existence" id="CASE_CONCERNS_ISSUE:sc-ab2a746e4d3deaf9:73">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">udge Bench; and
+
+therefore the principle laid down in Nathani Steels that there can be no reference to arbitration wherever there is a full and final settlement, resulting in the discharge of the contract</data>
+      <data key="d8">14119</data>
+      <data key="d9">14323</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="issue:no-dues-full-settlement" id="CASE_CONCERNS_ISSUE:sc-ab2a746e4d3deaf9:74">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent t</data>
+      <data key="d8">3507</data>
+      <data key="d9">3712</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="principle:duress-coercion" id="CASE_CONCERNS_ISSUE:sc-ab2a746e4d3deaf9:75">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the </data>
+      <data key="d8">3829</data>
+      <data key="d9">4017</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="party:boghara-polyfab-pvt-ltd" id="CASE_CONCERNS_PARTY:sc-ab2a746e4d3deaf9:76">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="party:national-insurance-co-ltd" id="CASE_CONCERNS_PARTY:sc-ab2a746e4d3deaf9:77">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-ab2a746e4d3deaf9:78">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="judge:lokeshwar-singh-panta" id="CASE_HAS_JUDGE:sc-ab2a746e4d3deaf9:79">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">bench=Lokeshwar Singh Panta , R V Raveendran</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-ab2a746e4d3deaf9" target="judge:r-v-raveendran" id="CASE_HAS_JUDGE:sc-ab2a746e4d3deaf9:80">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-ab2a746e4d3deaf9</data>
+      <data key="d7">bench=Lokeshwar Singh Panta , R V Raveendran</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="section:ACA-1996-S11" id="CASE_APPLIES_SECTION:sc-abaf0e20b5b849c1:81">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7"> Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the refer</data>
+      <data key="d8">314</data>
+      <data key="d9">564</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:arbitration-act-1996.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="section:LA-1963-ART137" id="CASE_APPLIES_SECTION:sc-abaf0e20b5b849c1:82">
+      <data key="d5">CASE_APPLIES_SECTION</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">r invoking arbitration, and seeking appointment of an arbitrator is at par with a civil action, and would be covered by Article 137 of the Schedule to the Limitation Act, 1963. An action taken by a claimant must necessarily fall within the statutory p</data>
+      <data key="d8">3997</data>
+      <data key="d9">4248</data>
+      <data key="d10">section_regex_with_domain_guard</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Grounded section reference linked to statute:limitation-act-1963.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="case:sc-4c4284c9c3e39208" id="CASE_CITES_CASE:sc-abaf0e20b5b849c1:83">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">sed with the period of limitation for making a claim. The decisions of this Court in Major (Retd.) [Inder Singh Rekhi v. DDA] [([1988) 2 SCC 338], Panchu Gopal Bose v. Board of Trustees] for [Port of Calcutta [(1993) </data>
+      <data key="d8">14426</data>
+      <data key="d9">14643</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="case:sc-ab2a746e4d3deaf9" id="CASE_CITES_CASE:sc-abaf0e20b5b849c1:84">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">ications of the arbitrator or arbitrators.” 13
+
+21. Subsequently, in National Insurance Co. Ltd. v. Boghara Polyfab Pvt. Ltd.,12 the Court classified the preliminary issues to be decided by the Chief Justice of Indi</data>
+      <data key="d8">28375</data>
+      <data key="d9">28590</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="issue:arbitration-dispute-existence" id="CASE_CONCERNS_ISSUE:sc-abaf0e20b5b849c1:85">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">. explains and holds that Sections 8 and 11 are complementary in nature as both relate to reference to arbitration. Section 8 applies when judicial proceeding is pending and an application is filed for st</data>
+      <data key="d8">46921</data>
+      <data key="d9">47125</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="issue:no-dues-full-settlement" id="CASE_CONCERNS_ISSUE:sc-abaf0e20b5b849c1:86">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">dment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is dif</data>
+      <data key="d8">35387</data>
+      <data key="d9">35590</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="issue:penalty-liquidated-damages" id="CASE_CONCERNS_ISSUE:sc-abaf0e20b5b849c1:87">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7"> under
+
+the purchase order, BSNL deducted / withheld an amount of Rs.99,70,93,031 towards liquidated damages and other levies. (b) Nortel vide communication dated 13.05.2014 raised a claim for payme</data>
+      <data key="d8">1307</data>
+      <data key="d9">1505</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="issue:time-barred-limitation" id="CASE_CONCERNS_ISSUE:sc-abaf0e20b5b849c1:88">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">ranted.
+
+1. The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 </data>
+      <data key="d8">291</data>
+      <data key="d9">491</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="principle:duress-coercion" id="CASE_CONCERNS_ISSUE:sc-abaf0e20b5b849c1:89">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">ge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Sectio</data>
+      <data key="d8">29762</data>
+      <data key="d9">29950</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="party:bharat-sanchar-nigam-limited" id="CASE_CONCERNS_PARTY:sc-abaf0e20b5b849c1:90">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="party:nortel-networks-india-pvt-ltd" id="CASE_CONCERNS_PARTY:sc-abaf0e20b5b849c1:91">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-abaf0e20b5b849c1:92">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="judge:ajay-rastogi" id="CASE_HAS_JUDGE:sc-abaf0e20b5b849c1:93">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">bench=Ajay Rastogi , Indu Malhotra</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="judge:indu-malhotra" id="CASE_HAS_JUDGE:sc-abaf0e20b5b849c1:94">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">bench=Ajay Rastogi , Indu Malhotra</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-abaf0e20b5b849c1" target="statute:arbitration-act-1996" id="CASE_INTERPRETS_STATUTE:sc-abaf0e20b5b849c1:95">
+      <data key="d5">CASE_INTERPRETS_STATUTE</data>
+      <data key="d6">sc-abaf0e20b5b849c1</data>
+      <data key="d7">r our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 11 wher</data>
+      <data key="d8">352</data>
+      <data key="d9">590</data>
+      <data key="d10">statute_plus_interpretive_cue_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.9</data>
+      <data key="d13">Judgment explicitly references this statute alongside interpretive/section wording.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="case:sc-ab2a746e4d3deaf9" id="CASE_CITES_CASE:sc-efbf193a24e75f12:96">
+      <data key="d5">CASE_CITES_CASE</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">e other than the counsel of the respondent Railways." 8) In [National Insurance Company Limited vs. Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, </data>
+      <data key="d8">13309</data>
+      <data key="d9">13524</data>
+      <data key="d10">disambiguated_case_citation_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Citation records mention only — does NOT imply the cited case was followed or approved.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="issue:arbitration-dispute-existence" id="CASE_CONCERNS_ISSUE:sc-efbf193a24e75f12:97">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7"> Due Certificate' by the contractor, can
+
+any party to the contract raise any dispute for reference to arbitration? While answering the said issue this Court held:- "27. Even when rights and obligations o</data>
+      <data key="d8">9474</data>
+      <data key="d9">9678</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="issue:no-dues-full-settlement" id="CASE_CONCERNS_ISSUE:sc-efbf193a24e75f12:98">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">ica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of "No-claim Certificate" by the contractor. The following conclusions are relevant which read as under:- "16. Sin</data>
+      <data key="d8">10692</data>
+      <data key="d9">10892</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="principle:duress-coercion" id="CASE_CONCERNS_ISSUE:sc-efbf193a24e75f12:99">
+      <data key="d5">CASE_CONCERNS_ISSUE</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7"> had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time</data>
+      <data key="d8">12171</data>
+      <data key="d9">12359</data>
+      <data key="d10">issue_phrase_regex</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.85</data>
+      <data key="d13">Verbatim issue/principle phrase matched inside judgment text.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="party:r-l-kalathia-co" id="CASE_CONCERNS_PARTY:sc-efbf193a24e75f12:100">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">R.L. Kalathia &amp; Co vs State Of Gujarat</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="party:state-of-gujarat" id="CASE_CONCERNS_PARTY:sc-efbf193a24e75f12:101">
+      <data key="d5">CASE_CONCERNS_PARTY</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">R.L. Kalathia &amp; Co vs State Of Gujarat</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">title_party_split</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">0.95</data>
+      <data key="d13">Parsed from judgment title 'A vs B'.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="court:supreme-court-of-india" id="CASE_DECIDED_BY_COURT:sc-efbf193a24e75f12:102">
+      <data key="d5">CASE_DECIDED_BY_COURT</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">court=Supreme Court of India</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact court metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="judge:b-s-chauhan" id="CASE_HAS_JUDGE:sc-efbf193a24e75f12:103">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">bench=B.S. Chauhan , P. Sathasivam</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="case:sc-efbf193a24e75f12" target="judge:p-sathasivam" id="CASE_HAS_JUDGE:sc-efbf193a24e75f12:104">
+      <data key="d5">CASE_HAS_JUDGE</data>
+      <data key="d6">sc-efbf193a24e75f12</data>
+      <data key="d7">bench=B.S. Chauhan , P. Sathasivam</data>
+      <data key="d8">-1</data>
+      <data key="d9">-1</data>
+      <data key="d10">corpus_metadata</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Exact bench metadata field from supplied documents.jsonl.</data>
+    </edge>
+    <edge source="statute:contract-act-1872" target="section:ICA-1872-S73" id="STATUTE_CONTAINS_SECTION:statute-contract-extract:105">
+      <data key="d5">STATUTE_CONTAINS_SECTION</data>
+      <data key="d6">statute-contract-extract</data>
+      <data key="d7">73.Compensation for loss or damage caused by breach of contract.—When a contract has been 
+broken, the party who suffers by such breach is entitled to receive, from the party who has broken the 
+contract, compensation for any loss</data>
+      <data key="d8">1996</data>
+      <data key="d9">2226</data>
+      <data key="d10">regex_section_heading</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Verified directly against Indian Contract Act statutory extract heading.</data>
+    </edge>
+    <edge source="statute:contract-act-1872" target="section:ICA-1872-S74" id="STATUTE_CONTAINS_SECTION:statute-contract-extract:106">
+      <data key="d5">STATUTE_CONTAINS_SECTION</data>
+      <data key="d6">statute-contract-extract</data>
+      <data key="d7">74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has 
+been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the 
+contract contains any other stip</data>
+      <data key="d8">11960</data>
+      <data key="d9">12192</data>
+      <data key="d10">regex_section_heading</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Verified directly against Indian Contract Act statutory extract heading.</data>
+    </edge>
+    <edge source="statute:contract-act-1872" target="section:ICA-1872-S75" id="STATUTE_CONTAINS_SECTION:statute-contract-extract:107">
+      <data key="d5">STATUTE_CONTAINS_SECTION</data>
+      <data key="d6">statute-contract-extract</data>
+      <data key="d7">75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully 
+rescinds a contract is entitled to compensation for any damage which he has sustained through the  
+non-fulfilment of the contract. 
+Illust</data>
+      <data key="d8">15444</data>
+      <data key="d9">15675</data>
+      <data key="d10">regex_section_heading</data>
+      <data key="d11">extracted_explicit</data>
+      <data key="d12">1.0</data>
+      <data key="d13">Verified directly against Indian Contract Act statutory extract heading.</data>
+    </edge>
+  </graph>
+</graphml>

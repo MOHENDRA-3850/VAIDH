@@ -1,0 +1,45 @@
+# VAIDH — Render Blueprint for FastAPI Backend
+# Deploy via: Render Dashboard -> New -> Blueprint -> Connect this repository.
+#
+# STORAGE & RAM NOTE:
+# - Default Render Free plan (512 MB RAM, ephemeral disk) is NOT enough for
+#   PyTorch + SentenceTransformers + FAISS simultaneously, and wipes uploads
+#   and SQLite state on every restart.
+# - Recommended minimum for full Dense/Hybrid/Reranker/GraphRAG:
+#     Standard (2 GB RAM) + Persistent Disk mounted at /var/data/vaidh (2 GB+).
+# - Set VAIDH_CORS_ORIGINS to your EXACT Netlify site origin (no trailing slash),
+#   e.g. https://vaidh-legal.netlify.app
+
+services:
+  - type: web
+    name: vaidh-api
+    runtime: python
+    plan: standard
+    region: singapore
+    autoDeploy: true
+    buildCommand: pip install --upgrade pip && pip install -r requirements-render.txt
+    startCommand: uvicorn vaidh.api.server:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.1"
+      - key: VAIDH_CORS_ORIGINS
+        sync: false
+      - key: VAIDH_CORS_ORIGIN_REGEX
+        sync: false
+      - key: VAIDH_LOCAL_FILES_ONLY
+        value: "false"
+      - key: VAIDH_DATA_DIR
+        value: "/var/data/vaidh"
+      - key: HF_HOME
+        value: "/var/data/vaidh/hf_cache"
+      - key: TOKENIZERS_PARALLELISM
+        value: "false"
+      - key: KMP_DUPLICATE_LIB_OK
+        value: "TRUE"
+    # Uncomment on paid Render plans to persist uploaded PDFs, SQLite revisions,
+    # diagnostics logs, and cached HuggingFace models across restarts/deploys:
+    # disk:
+    #   name: vaidh-persistent-data
+    #   mountPath: /var/data/vaidh
+    #   sizeGB: 2

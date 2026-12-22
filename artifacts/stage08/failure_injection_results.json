@@ -1,0 +1,119 @@
+{
+  "timestamp_utc": "2026-12-20T15:26:24.256822+00:00",
+  "total_failures_injected": 12,
+  "safe_recovered_degraded": 5,
+  "safe_typed_failure_raised": 7,
+  "data_corruptions": 0,
+  "client_leaks": 0,
+  "diagnostics_log_path": "artifacts/stage08/diagnostics_stage08.jsonl",
+  "results": [
+    {
+      "case_id": "FI-01",
+      "failure_injected": "Missing PDF path passed to discover_pdf()",
+      "expected_behavior": "Raise FileNotFoundError without creating/corrupting files.",
+      "actual_behavior": "Raised FileNotFoundError: PDF file not found: C:\\Users\\mohen\\AppData\\Local\\Temp\\vaidh_stage08_peo9ybdx\\does_not_exist.pdf",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-02",
+      "failure_injected": "Corrupted bytes inside .pdf passed to extract_pdf_pages()",
+      "expected_behavior": "Raise structured VaidhOperationError (step=pdf_open) with no crash or fabricated text.",
+      "actual_behavior": "Raised [pdf_open:FileDataError] PDF file 'corrupt.pdf' is corrupted or unreadable.",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-03",
+      "failure_injected": "Valid 1-page blank PDF with zero text and zero images",
+      "expected_behavior": "Return ExtractedPage flagged is_empty=True, requires_ocr=True, ocr_status='PENDING' without fabricating text.",
+      "actual_behavior": "Returned page with flags=['empty_native_text'], ocr_status=PENDING.",
+      "outcome_classification": "SAFE_RECOVERED_DEGRADED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-04",
+      "failure_injected": "Tesseract executable unavailable during OCRProcessor.process_pdf_page()",
+      "expected_behavior": "Return status='BLOCKED' and ocr_text=None without fabricating OCR text.",
+      "actual_behavior": "Returned status='BLOCKED', ocr_text=None, error='Simulated missing Tesseract'.",
+      "outcome_classification": "SAFE_RECOVERED_DEGRADED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-05",
+      "failure_injected": "Unsupported .txt file passed to extract_pdf_pages()",
+      "expected_behavior": "Raise structured VaidhOperationError (UnsupportedFileType).",
+      "actual_behavior": "Raised [pdf_validate:UnsupportedFileType] Unsupported file type '.txt'; expected '.pdf'.",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-06",
+      "failure_injected": "Missing FAISS index directory and missing cross-encoder checkpoint directory",
+      "expected_behavior": "Fail cleanly without downloading or silently substituting another model.",
+      "actual_behavior": "DenseRetriever.load->RuntimeError; load_cross_encoder->OSError",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-07",
+      "failure_injected": "Register document v2 referencing nonexistent parent revision_of='v1'",
+      "expected_behavior": "Reject registration with VersionConflictError and leave DB unchanged.",
+      "actual_behavior": "Raised VersionConflictError: Cannot register orphan-doc@v2: parent revision 'v1' is not registered yet.",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-08",
+      "failure_injected": "Corrupted non-SQLite bytes opened by VaidhDatabase()",
+      "expected_behavior": "Raise structured VaidhOperationError (database_transaction/connect) with safe message.",
+      "actual_behavior": "Raised [database_transaction:DatabaseError] Database operation failed and was rolled back safely.",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-09",
+      "failure_injected": "Valid query paired with impossible court filter yielding 0 hits",
+      "expected_behavior": "Return [] and honest insufficient_evidence answer with zero fabricated statements.",
+      "actual_behavior": "Returned 0 hits; build_evidence_answer status='insufficient_evidence'.",
+      "outcome_classification": "SAFE_RECOVERED_DEGRADED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-10",
+      "failure_injected": "Malformed queries: None, '', whitespace-only, and null bytes",
+      "expected_behavior": "Return [] gracefully without crashing.",
+      "actual_behavior": "All malformed query forms returned empty lists: {'none': 0, 'empty': 0, 'spaces': 0, 'null_bytes': 0}.",
+      "outcome_classification": "SAFE_RECOVERED_DEGRADED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-11",
+      "failure_injected": "Invalid version 'v999' and out-of-range offsets (99999-100050) in check_claim()",
+      "expected_behavior": "Handle safely without crash or private leakage; return denied/needs-review JSON.",
+      "actual_behavior": "v999->status='unsupported' (wrong_matter_evidence_access_denied); bad_offsets->status='needs review' (invalid_evidence_offsets).",
+      "outcome_classification": "SAFE_RECOVERED_DEGRADED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    },
+    {
+      "case_id": "FI-12",
+      "failure_injected": "Simulated RuntimeError (OOM) inside SentenceTransformer model loading",
+      "expected_behavior": "Wrap in DenseModelUnavailableError without silently substituting another model.",
+      "actual_behavior": "Raised DenseModelUnavailableError: Failed to load embedding model 'BAAI/bge-small-en-v1.5' (local_files_only=True): Simulated OOM during load. VAIDH will not silently substitute a different model.",
+      "outcome_classification": "SAFE_TYPED_FAILURE_RAISED",
+      "data_corruption_detected": false,
+      "client_leakage_detected": false
+    }
+  ]
+}

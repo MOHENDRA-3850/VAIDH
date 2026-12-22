@@ -1,0 +1,396 @@
+{
+  "Q01": {
+    "status": "grounded_extract",
+    "query": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "summary": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [sc-26aa2adfaf277f30:7616-7778] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [sc-26aa2adfaf277f30:8669-8799] 74 reasonable compensation not exceeding the penalty stipulated for. [sc-2438a5933b0f5db1:60242-60310] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [sc-2438a5933b0f5db1:60311-60509] The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or providing for forfeiture of any property by way of penalty, the court will award to the party aggrieved only reasonable compensation not exceeding the amount named or penalty stipulated. [sc-796c056cd27c4167:29515-29862]",
+    "statements": [
+      {
+        "index": 1,
+        "quote": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+        "document_id": "sc-26aa2adfaf277f30",
+        "title": "Maula Bux vs Union Of India (Uoi)",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "1969-08-19",
+        "chunk_id": "rc-c3338e8abc4a9f30",
+        "page_numbers": [],
+        "offset_start": 7616,
+        "offset_end": 7778,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "74",
+          "compensation",
+          "penalty",
+          "section"
+        ],
+        "relevance_explanation": "Matches query terms [74, compensation, penalty, section] in judgment 'Maula Bux vs Union Of India (Uoi)' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 2,
+        "quote": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+        "document_id": "sc-26aa2adfaf277f30",
+        "title": "Maula Bux vs Union Of India (Uoi)",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "1969-08-19",
+        "chunk_id": "rc-c3338e8abc4a9f30",
+        "page_numbers": [],
+        "offset_start": 8669,
+        "offset_end": 8799,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "74",
+          "compensation",
+          "penalty",
+          "section"
+        ],
+        "relevance_explanation": "Matches query terms [74, compensation, penalty, section] in judgment 'Maula Bux vs Union Of India (Uoi)' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 3,
+        "quote": "74 reasonable compensation not exceeding the penalty stipulated for.",
+        "document_id": "sc-2438a5933b0f5db1",
+        "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2003-04-17",
+        "chunk_id": "rc-f955386d12e88e66",
+        "page_numbers": [],
+        "offset_start": 60242,
+        "offset_end": 60310,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "74",
+          "compensation",
+          "penalty"
+        ],
+        "relevance_explanation": "Matches query terms [74, compensation, penalty] in judgment 'Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 4,
+        "quote": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+        "document_id": "sc-2438a5933b0f5db1",
+        "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2003-04-17",
+        "chunk_id": "rc-f955386d12e88e66",
+        "page_numbers": [],
+        "offset_start": 60311,
+        "offset_end": 60509,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "compensation",
+          "limit",
+          "penalty"
+        ],
+        "relevance_explanation": "Matches query terms [compensation, limit, penalty] in judgment 'Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 5,
+        "quote": "The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or providing for forfeiture of any property by way of penalty, the court will award to the party aggrieved only reasonable compensation not exceeding the amount named or penalty stipulated.",
+        "document_id": "sc-796c056cd27c4167",
+        "title": "Fateh Chand vs Balkishan Das",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "1963-01-15",
+        "chunk_id": "rc-17f85d5c51025875",
+        "page_numbers": [],
+        "offset_start": 29515,
+        "offset_end": 29862,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "compensation",
+          "does",
+          "penalty",
+          "section"
+        ],
+        "relevance_explanation": "Matches query terms [compensation, does, penalty, section] in judgment 'Fateh Chand vs Balkishan Das' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      }
+    ],
+    "limiting_evidence_found": true,
+    "inference_notice": "All quoted sentences are direct source extracts (`direct_source_extract` or `party_assertion_reported_in_source`). Relevance explanations are automated lexical-overlap inferences — not independent legal advice or court holdings.",
+    "limitations": [
+      "Extractive synthesis uses no external LLM API; verify full paragraph context via offsets.",
+      "Corpus text is historical supplied source text, not certified current law."
+    ]
+  },
+  "Q09": {
+    "status": "grounded_extract",
+    "query": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "summary": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. [statute-contract-extract:11964-12510] Explanation.—A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.—When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. [statute-contract-extract:12512-13067] Explanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. [statute-contract-extract:13069-13250] CHAPTER VI \nOF THE CONSEQUENCES OF BREACH OF CONTRACT \n73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. [statute-contract-extract:1941-2433] A does \nnot deliver the piece of machinery at the time specified, and in consequence of this, B is obliged to procure another at a higher \nprice than that which he was to have paid to A, and is prevented from performing a contract which B had made with a third \nperson at the time of his contract with A (but which had not been then communicated to A), and is compelled to make \ncompensation for breach of that contract. [statute-contract-extract:7901-8321]",
+    "statements": [
+      {
+        "index": 1,
+        "quote": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for.",
+        "document_id": "statute-contract-extract",
+        "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "source_type": "statutory_extract",
+        "court": null,
+        "decision_date": null,
+        "chunk_id": "rc-38ed83f07ab843b4",
+        "page_numbers": [
+          31
+        ],
+        "offset_start": 11964,
+        "offset_end": 12510,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "breach",
+          "compensation",
+          "contract",
+          "penalty",
+          "sum",
+          "when"
+        ],
+        "relevance_explanation": "Matches query terms [breach, compensation, contract, penalty, sum, when] in statutory_extract 'Indian Contract Act, 1872 - supplied pages 29-32', PDF pp. [31]. Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 2,
+        "quote": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.—When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein.",
+        "document_id": "statute-contract-extract",
+        "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "source_type": "statutory_extract",
+        "court": null,
+        "decision_date": null,
+        "chunk_id": "rc-e1fc7df2ce20dd92",
+        "page_numbers": [
+          31
+        ],
+        "offset_start": 12512,
+        "offset_end": 13067,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "act",
+          "breach",
+          "penalty",
+          "sum",
+          "when"
+        ],
+        "relevance_explanation": "Matches query terms [act, breach, penalty, sum, when] in statutory_extract 'Indian Contract Act, 1872 - supplied pages 29-32', PDF pp. [31]. Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 3,
+        "quote": "Explanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested.",
+        "document_id": "statute-contract-extract",
+        "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "source_type": "statutory_extract",
+        "court": null,
+        "decision_date": null,
+        "chunk_id": "rc-e1fc7df2ce20dd92",
+        "page_numbers": [
+          31
+        ],
+        "offset_start": 13069,
+        "offset_end": 13250,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "act",
+          "contract",
+          "does"
+        ],
+        "relevance_explanation": "Matches query terms [act, contract, does] in statutory_extract 'Indian Contract Act, 1872 - supplied pages 29-32', PDF pp. [31]. Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 4,
+        "quote": "CHAPTER VI \nOF THE CONSEQUENCES OF BREACH OF CONTRACT \n73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it.",
+        "document_id": "statute-contract-extract",
+        "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "source_type": "statutory_extract",
+        "court": null,
+        "decision_date": null,
+        "chunk_id": "rc-3fd85dbf4099a371",
+        "page_numbers": [
+          29,
+          30
+        ],
+        "offset_start": 1941,
+        "offset_end": 2433,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": false,
+        "matched_terms": [
+          "breach",
+          "compensation",
+          "contract",
+          "when"
+        ],
+        "relevance_explanation": "Matches query terms [breach, compensation, contract, when] in statutory_extract 'Indian Contract Act, 1872 - supplied pages 29-32', PDF pp. [29, 30]."
+      },
+      {
+        "index": 5,
+        "quote": "A does \nnot deliver the piece of machinery at the time specified, and in consequence of this, B is obliged to procure another at a higher \nprice than that which he was to have paid to A, and is prevented from performing a contract which B had made with a third \nperson at the time of his contract with A (but which had not been then communicated to A), and is compelled to make \ncompensation for breach of that contract.",
+        "document_id": "statute-contract-extract",
+        "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "source_type": "statutory_extract",
+        "court": null,
+        "decision_date": null,
+        "chunk_id": "rc-c8a5fd7d672ff832",
+        "page_numbers": [
+          30
+        ],
+        "offset_start": 7901,
+        "offset_end": 8321,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": false,
+        "matched_terms": [
+          "breach",
+          "compensation",
+          "contract",
+          "does"
+        ],
+        "relevance_explanation": "Matches query terms [breach, compensation, contract, does] in statutory_extract 'Indian Contract Act, 1872 - supplied pages 29-32', PDF pp. [30]."
+      }
+    ],
+    "limiting_evidence_found": true,
+    "inference_notice": "All quoted sentences are direct source extracts (`direct_source_extract` or `party_assertion_reported_in_source`). Relevance explanations are automated lexical-overlap inferences — not independent legal advice or court holdings.",
+    "limitations": [
+      "Extractive synthesis uses no external LLM API; verify full paragraph context via offsets.",
+      "Corpus text is historical supplied source text, not certified current law."
+    ]
+  },
+  "Q10": {
+    "status": "grounded_extract",
+    "query": "Under Indian law, whether a disputed no-dues certificate prevents further payment claims or arbitration. Include material supporting and limiting further claims after a disputed full-and-final settlement.",
+    "summary": "23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof. [sc-ab2a746e4d3deaf9:48755-49158] The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. [sc-ab2a746e4d3deaf9:49531-49795] Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. [sc-efbf193a24e75f12:13409-13619] Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate. [sc-efbf193a24e75f12:12883-13127] The High Court found that the contractor had unconditionally acknowledged the final measurement and accepted the payment in full and final settlement of the contract on 19.5.1981; that thereafter he had made a fresh claim on 1.6.1981 which was rejected on 12.8.1981; and that the contractor did not take action and sought reference to arbitration only several years thereafter. [sc-ab2a746e4d3deaf9:35737-36114]",
+    "statements": [
+      {
+        "index": 1,
+        "quote": "23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof.",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2008-09-18",
+        "chunk_id": "rc-1fff2e15b1e845e5",
+        "page_numbers": [],
+        "offset_start": 48755,
+        "offset_end": 49158,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "after",
+          "arbitration",
+          "certificate",
+          "final",
+          "no"
+        ],
+        "relevance_explanation": "Matches query terms [after, arbitration, certificate, final, no] in judgment 'National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 2,
+        "quote": "The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence.",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2008-09-18",
+        "chunk_id": "rc-1fff2e15b1e845e5",
+        "page_numbers": [],
+        "offset_start": 49531,
+        "offset_end": 49795,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "after",
+          "final",
+          "full",
+          "no",
+          "settlement"
+        ],
+        "relevance_explanation": "Matches query terms [after, final, full, no, settlement] in judgment 'National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      },
+      {
+        "index": 3,
+        "quote": "Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration.",
+        "document_id": "sc-efbf193a24e75f12",
+        "title": "R.L. Kalathia & Co vs State Of Gujarat",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2011-01-14",
+        "chunk_id": "rc-f041c5cd5153ef01",
+        "page_numbers": [],
+        "offset_start": 13409,
+        "offset_end": 13619,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": false,
+        "matched_terms": [
+          "after",
+          "arbitration",
+          "final",
+          "full",
+          "whether"
+        ],
+        "relevance_explanation": "Matches query terms [after, arbitration, final, full, whether] in judgment 'R.L. Kalathia & Co vs State Of Gujarat' (text offsets only; no court PDF page map)."
+      },
+      {
+        "index": 4,
+        "quote": "Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.",
+        "document_id": "sc-efbf193a24e75f12",
+        "title": "R.L. Kalathia & Co vs State Of Gujarat",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2011-01-14",
+        "chunk_id": "rc-f041c5cd5153ef01",
+        "page_numbers": [],
+        "offset_start": 12883,
+        "offset_end": 13127,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": false,
+        "matched_terms": [
+          "after",
+          "certificate",
+          "claims",
+          "no"
+        ],
+        "relevance_explanation": "Matches query terms [after, certificate, claims, no] in judgment 'R.L. Kalathia & Co vs State Of Gujarat' (text offsets only; no court PDF page map)."
+      },
+      {
+        "index": 5,
+        "quote": "The High Court found that the contractor had unconditionally acknowledged the final measurement and accepted the payment in full and final settlement of the contract on 19.5.1981; that thereafter he had made a fresh claim on 1.6.1981 which was rejected on 12.8.1981; and that the contractor did not take action and sought reference to arbitration only several years thereafter.",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+        "source_type": "judgment",
+        "court": "Supreme Court of India",
+        "decision_date": "2008-09-18",
+        "chunk_id": "rc-414bfefd10024e8e",
+        "page_numbers": [],
+        "offset_start": 35737,
+        "offset_end": 36114,
+        "evidence_kind": "direct_source_extract",
+        "is_limiting_or_qualifying": true,
+        "matched_terms": [
+          "arbitration",
+          "final",
+          "full",
+          "payment",
+          "settlement"
+        ],
+        "relevance_explanation": "Matches query terms [arbitration, final, full, payment, settlement] in judgment 'National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd' (text offsets only; no court PDF page map). Contains limiting/qualifying language relevant to exceptions or counter-arguments."
+      }
+    ],
+    "limiting_evidence_found": true,
+    "inference_notice": "All quoted sentences are direct source extracts (`direct_source_extract` or `party_assertion_reported_in_source`). Relevance explanations are automated lexical-overlap inferences — not independent legal advice or court holdings.",
+    "limitations": [
+      "Extractive synthesis uses no external LLM API; verify full paragraph context via offsets.",
+      "Corpus text is historical supplied source text, not certified current law."
+    ]
+  },
+  "OUT_OF_SCOPE_TEST": {
+    "status": "insufficient_evidence",
+    "query": "What are the tax depreciation rates for solar power plants in Antarctica under Mars law?",
+    "summary": "Insufficient evidence in the supplied sources to answer this question reliably. The retrieved passages do not contain enough query-aligned text.",
+    "statements": [],
+    "limiting_evidence_found": false,
+    "limitations": [
+      "Top retrieved sentences fell below the minimum lexical evidence-coverage threshold (0.25)."
+    ]
+  }
+}

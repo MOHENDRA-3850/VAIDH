@@ -1,0 +1,51 @@
+# VAIDH — Netlify Production Configuration
+# Deploys the Vite React SPA from `frontend/` with clean client-side routing,
+# security headers, long-lived static asset caching, and clear API error handling.
+#
+# To connect a live hosted FastAPI backend, set the Netlify environment variable:
+#   VITE_API_BASE_URL = https://your-vaidh-api-host.example.com
+# (Leave unset for local same-origin serving via FastAPI or standalone static showcase.)
+
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Return JSON 404 for unrouted /api/* requests on static deploys instead of raw
+# HTML pages when no external backend proxy rule is configured.
+# If you deploy the FastAPI backend separately, uncomment and update this rule
+# ABOVE the SPA fallback rule:
+#
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://YOUR_FASTAPI_BACKEND_ORIGIN/api/:splat"
+#   status = 200
+#   force = true
+
+# SPA fallback: ensures direct navigation, nested routes (/workspace/search, etc.)
+# and browser refreshes resolve cleanly to index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"

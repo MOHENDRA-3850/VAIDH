@@ -1,0 +1,670 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "ai_assisted_stage05_review_package",
+  "disclosure": "AI-assisted correction proposal ONLY. NOT human review. NOT applied to any dataset.",
+  "status": "PROPOSED_NOT_APPLIED",
+  "applied_to_training_dataset": false,
+  "human_confirmed_count": 0,
+  "minimum_human_confirmed_required": 60,
+  "summary": {
+    "total_corrections_proposed": 37,
+    "by_action": {
+      "EXCLUDE_NEAR_DUPLICATE": 1,
+      "HOLD_AND_CONSIDER_REPLACING_WITH_HOLDING": 4,
+      "HOLD_FOR_HUMAN_ADJUDICATION_POSSIBLE_FALSE_NEGATIVE": 1,
+      "NOTE_CROSS_QUESTION_REUSE_OR_SWAP_HARD_NEGATIVE": 1,
+      "OPTIONAL_STRONGER_HARD_NEGATIVE": 3,
+      "REPLACE_EASY_NEGATIVE": 14,
+      "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE": 13
+    },
+    "by_priority": {
+      "HIGH": 20,
+      "LOW": 3,
+      "MEDIUM": 14
+    }
+  },
+  "corrections": [
+    {
+      "correction_id": "CORR-EN-RR-005",
+      "row_id": "RR-005",
+      "question_id": "TQ01",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-012e230ed552c956",
+        "case_family_id": "family-c571e9f6cbbf53eb",
+        "title": "State Of Punjab And Ors. vs Gamdoor Singh",
+        "offset_start": 2046,
+        "offset_end": 3102,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "States Reorganisation Act s.115(7) service conditions. Zero relevance to forward-contract arbitration."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-010",
+      "row_id": "RR-010",
+      "question_id": "TQ02",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times across BOTH train and val splits (different chunk 6424-7945 here, but same case family family-190a6e673f57dd04), creating train/val family overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "6424-7945"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-02cb57b113ddae02",
+        "case_family_id": "family-33e1f2303dc90777",
+        "title": "U.P. Sales Tax Service Association vs Taxation Bar Association, Agra & Ors",
+        "offset_start": 11046,
+        "offset_end": 12184,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED_MINOR_NOTE",
+        "ai_candidate_audit_note": "Contempt/scandalising court or tribunal (U.P. Sales Tax Service Assn). Zero relevance to Art. 227 arbitration; minor generic mention of 'judicial review' / 'quasi-judicial authority'."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-015",
+      "row_id": "RR-015",
+      "question_id": "TQ03",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-05ba6395aafad5d9",
+        "case_family_id": "family-b25b63a33569035a",
+        "title": "Sompal Singh vs Sunil Rathi & Anr",
+        "offset_start": 5576,
+        "offset_end": 6694,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Criminal bail cancellation / U.P. Gangsters Act (Sompal Singh). Zero relevance to compulsory retirement / Art. 311(2)."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-020",
+      "row_id": "RR-020",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-06e98281786c17f0",
+        "case_family_id": "family-91d96c2fa6dbc7fc",
+        "title": "The State Of Punjab vs Surja Ram",
+        "offset_start": 6959,
+        "offset_end": 8029,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Murder trial acquittal / eyewitness contradiction (State of Punjab vs Surja Ram). Zero relevance to PSU contractual/arbitration duties."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-025",
+      "row_id": "RR-025",
+      "question_id": "TQ05",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-0e410fd32f88f37a",
+        "case_family_id": "family-c81860873d9aa7cf",
+        "title": "Muthuramalingam & Ors vs State Rep.By Insp.Of Police",
+        "offset_start": 7878,
+        "offset_end": 8825,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Criminal murder & weapon recovery Exh.29 (Muthuramalingam). Zero relevance to port lease limitation."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-030",
+      "row_id": "RR-030",
+      "question_id": "TQ06",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-0ec834ea4103d039",
+        "case_family_id": "family-373b4df3a16327d6",
+        "title": "Amrit Lal Gupta vs Smt. Budhwanti",
+        "offset_start": 1220,
+        "offset_end": 2288,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Landlord-tenant residential eviction/possession (Amrit Lal Gupta). Zero relevance to stock exchange bye-laws."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-035",
+      "row_id": "RR-035",
+      "question_id": "TQ07",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-0edf5ac18a05548e",
+        "case_family_id": "family-4b871fdcad340555",
+        "title": "Binoy Kumar Mishra vs State Of Jharkhand And Anr",
+        "offset_start": 16920,
+        "offset_end": 18063,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Criminal penal-statute strict construction / s.313 Cr.P.C. (Binoy Kumar Mishra). Zero relevance to executing court going behind award decree."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-040",
+      "row_id": "RR-040",
+      "question_id": "TQ08",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-1092492e858b2ace",
+        "case_family_id": "family-477ff05ee4f654cb",
+        "title": "Surya Kant Roy vs Imamul Hai Khan",
+        "offset_start": 4795,
+        "offset_end": 5844,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Bihar & Orissa Mining Settlement Act \u2014 Mines Board of Health (Surya Kant Roy). Zero relevance to s.14 Limitation Act (note: unrelated to TQ10 as assigned to TQ08)."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-045",
+      "row_id": "RR-045",
+      "question_id": "TQ09",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-10cf092d7ab21198",
+        "case_family_id": "family-b1350036e3e1e211",
+        "title": "State Of Gujarat And Anr vs Hon'Ble High Court Of Gujarat",
+        "offset_start": 13098,
+        "offset_end": 14156,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED_MINOR_NOTE",
+        "ai_candidate_audit_note": "Prisoners' hard labour / Art. 23 forced labour & minimum wages (State of Gujarat vs HC). Zero relevance to disciplinary enquiry subsistence allowance; minor generic phrase 'remuneration' / 'labour or service'."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-050",
+      "row_id": "RR-050",
+      "question_id": "TQ10",
+      "split_role": "train",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-121050e87c0964eb",
+        "case_family_id": "family-6e808f497e685df6",
+        "title": "State Of Haryana Etc. Etc vs Shamsher Jang Bahadur Etc. Etc",
+        "offset_start": 6088,
+        "offset_end": 7072,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Clerk reversion / promotion rules under States Reorganisation Act (State of Haryana vs Shamsher Jang Bahadur). Clean substantive excerpt (offsets 6088-7072). Zero relevance to mining lease / shareholding transfer."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-055",
+      "row_id": "RR-055",
+      "question_id": "VQ01",
+      "split_role": "val",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-122e8bffe47141a6",
+        "case_family_id": "family-4190836a91a18b26",
+        "title": "Maharashtra Girni Kamgar Union vs S. Bhattacharji And Ors",
+        "offset_start": 20662,
+        "offset_end": 21676,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "BIR Act representative textile union (Maharashtra Girni Kamgar Union). Zero relevance to controlled life insurance business tribunal."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-060",
+      "row_id": "RR-060",
+      "question_id": "VQ02",
+      "split_role": "val",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-12cb93e0f0bcbd28",
+        "case_family_id": "family-1af65b5a2ce293cd",
+        "title": "United Bank Of India vs Sh. Naresh Kumar And Ors",
+        "offset_start": 4149,
+        "offset_end": 5269,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED_MINOR_NOTE",
+        "ai_candidate_audit_note": "Bank loan recovery & authority to sign plaint (United Bank of India vs Naresh Kumar). Zero relevance to Registration Act pre-emption; minor generic phrase 'execution of relevant documents' (loan docs, not sale deed)."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-065",
+      "row_id": "RR-065",
+      "question_id": "VQ03",
+      "split_role": "val",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-12cdd066553770a3",
+        "case_family_id": "family-e48976dafd3838e8",
+        "title": "Commissioner Of Sales Tax vs Northern Railway Catering Department ...",
+        "offset_start": 958,
+        "offset_end": 2066,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED",
+        "ai_candidate_audit_note": "Sales tax on railway catering/restaurant food supply (CST vs Northern Railway). Zero relevance to IPC ss.326A/326B acid-attack offences."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EN-RR-070",
+      "row_id": "RR-070",
+      "question_id": "VQ04",
+      "split_role": "val",
+      "action": "REPLACE_EASY_NEGATIVE",
+      "priority": "HIGH",
+      "reason": "Document sc-fe54c077efe58bec reused 14/14 times (13/14 use identical chunk 7653-8668) across BOTH train and val splits, creating shortcut learning and train/val passage overlap.",
+      "current": {
+        "document_id": "sc-fe54c077efe58bec",
+        "case_family_id": "family-190a6e673f57dd04",
+        "offsets": "7653-8668"
+      },
+      "proposed_replacement": {
+        "document_id": "sc-136cc12d6adecfe4",
+        "case_family_id": "family-dacf4706b6cc6916",
+        "title": "The Technological Institute Of ... vs Workmen And Ors.",
+        "offset_start": 2155,
+        "offset_end": 3270,
+        "leakage_check_status": "PASS",
+        "ai_candidate_audit_status": "SAFE_RECOMMENDED_MINOR_NOTE",
+        "ai_candidate_audit_note": "Industrial Tribunal adjournments shutting out management evidence (Technological Institute vs Workmen). Zero relevance to specific performance deposit time extension; minor generic words 'award' and 'two years'."
+      },
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-DUP-RR-007",
+      "row_id": "RR-007",
+      "question_id": "TQ02",
+      "split_role": "train",
+      "action": "EXCLUDE_NEAR_DUPLICATE",
+      "priority": "HIGH",
+      "reason": "100% of RR-007 (1,497/1,497 chars; offsets 4260-5757) is contained inside RR-006 (offsets 4206-5757).",
+      "related_row_id": "RR-006",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-AMB-RR-016",
+      "row_id": "RR-016",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "action": "HOLD_AND_CONSIDER_REPLACING_WITH_HOLDING",
+      "priority": "HIGH",
+      "current_proposed_label": 1,
+      "ai_recommended_label": "NEEDS_DISCUSSION",
+      "reason": "Pushpendra Kumar Sinha agenda note is criminal/service defense, not a rule on binding PSU correspondence.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-AMB-RR-017",
+      "row_id": "RR-017",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "action": "HOLD_AND_CONSIDER_REPLACING_WITH_HOLDING",
+      "priority": "HIGH",
+      "current_proposed_label": 1,
+      "ai_recommended_label": "NEEDS_DISCUSSION",
+      "reason": "Pure factual chronology of JSEB/RPCL correspondence without judicial holding.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-AMB-RR-018",
+      "row_id": "RR-018",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "action": "HOLD_FOR_HUMAN_ADJUDICATION_POSSIBLE_FALSE_NEGATIVE",
+      "priority": "HIGH",
+      "current_proposed_label": 0,
+      "ai_recommended_label": "NEEDS_DISCUSSION",
+      "reason": "Gujarat Electricity Board holds statutory-licence arbitration binds only parties; may partially answer TQ04.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-AMB-RR-022",
+      "row_id": "RR-022",
+      "question_id": "TQ05",
+      "split_role": "train",
+      "action": "HOLD_AND_CONSIDER_REPLACING_WITH_HOLDING",
+      "priority": "HIGH",
+      "current_proposed_label": 1,
+      "ai_recommended_label": "NEEDS_DISCUSSION",
+      "reason": "Pure factual timeline of Port of Kandla lease termination; zero limitation rule.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-AMB-RR-027",
+      "row_id": "RR-027",
+      "question_id": "TQ06",
+      "split_role": "train",
+      "action": "HOLD_AND_CONSIDER_REPLACING_WITH_HOLDING",
+      "priority": "HIGH",
+      "current_proposed_label": 1,
+      "ai_recommended_label": "NEEDS_DISCUSSION",
+      "reason": "BSE affidavit recital of pro-rata payout; zero arbitration governance rule or claim time limit.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-XREUSE-RR-034",
+      "row_id": "RR-034",
+      "question_id": "TQ07",
+      "split_role": "train",
+      "action": "NOTE_CROSS_QUESTION_REUSE_OR_SWAP_HARD_NEGATIVE",
+      "priority": "MEDIUM",
+      "related_row_id": "RR-002",
+      "reason": "Exact passage sc-f779aac6b4d00d4a:5759-7284 is positive RR-002 (TQ01) and hard_negative RR-034 (TQ07). Label 0 is valid for TQ07, but human should confirm whether to swap to reduce cross-question repetition.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-001",
+      "row_id": "RR-001",
+      "question_id": "TQ01",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "PROCEDURAL_HISTORY_AND_FACTS",
+      "reason": "Original reason overstates fact/caption recital as directly discussing Forward Contracts Act rule; add SC holding excerpt or clarify rationale.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-002",
+      "row_id": "RR-002",
+      "question_id": "TQ01",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "PROCEDURAL_HISTORY_AND_FACTS",
+      "reason": "Procedural history only; omits SC holding.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-006",
+      "row_id": "RR-006",
+      "question_id": "TQ02",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "HIGH_COURT_ORDER_AND_PARTY_SUBMISSION",
+      "reason": "Recites appealed Gujarat HC order & appellant argument, not SC holding.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-021",
+      "row_id": "RR-021",
+      "question_id": "TQ05",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "ISSUE_DISPOSITION_DECLINED",
+      "reason": "Court explicitly declares s.120 Major Ports Act 'unnecessary to examine'.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-026",
+      "row_id": "RR-026",
+      "question_id": "TQ06",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "FACTUAL_BACKGROUND_AND_RULE_SUMMARY",
+      "reason": "Explains Bye-law 316/Rule 53 governance but omits claim-filing time limits.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-031",
+      "row_id": "RR-031",
+      "question_id": "TQ07",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "PROCEDURAL_HISTORY_AND_PARTY_SUBMISSION",
+      "reason": "Party contention/remand posture only; omits SC holding.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-032",
+      "row_id": "RR-032",
+      "question_id": "TQ07",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "PARTY_SUBMISSION_BOTH_SIDES",
+      "reason": "Both sides' arguments only; omits SC holding.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-041",
+      "row_id": "RR-041",
+      "question_id": "TQ09",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "HIGH_COURT_ORDER_RECITAL",
+      "reason": "Recites appealed High Court view, NOT SC holding on prejudice requirement (polarity risk).",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-042",
+      "row_id": "RR-042",
+      "question_id": "TQ09",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "HIGH_COURT_ORDER_RECITAL",
+      "reason": "Recites appealed High Court Art. 21 rationale, NOT SC holding (polarity risk).",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-046",
+      "row_id": "RR-046",
+      "question_id": "TQ10",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "FACTUAL_BACKGROUND_AND_CHRONOLOGY",
+      "reason": "FACTS section only; omits SC corporate-veil holding.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-047",
+      "row_id": "RR-047",
+      "question_id": "TQ10",
+      "split_role": "train",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "LOWER_AUTHORITY_ORDER_AND_REPLY",
+      "reason": "Show-cause notice, party reply, and cancellation order only; omits SC ruling.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-051",
+      "row_id": "RR-051",
+      "question_id": "VQ01",
+      "split_role": "val",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "PARTY_SUBMISSION_OR_PLEADING",
+      "reason": "LIC pleading/defense only (truncated before s.41); not court ruling.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-EVTYPE-RR-052",
+      "row_id": "RR-052",
+      "question_id": "VQ01",
+      "split_role": "val",
+      "action": "UPDATE_RATIONALE_OR_SUBSTITUTE_HOLDING_PASSAGE",
+      "priority": "MEDIUM",
+      "legal_evidence_type": "PARTY_SUBMISSION_OR_PLEADING",
+      "reason": "LIC pleading/defense only; not court ruling.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-HNEG-RR-008",
+      "row_id": "RR-008",
+      "question_id": "TQ02",
+      "split_role": "train",
+      "action": "OPTIONAL_STRONGER_HARD_NEGATIVE",
+      "priority": "LOW",
+      "reason": "Cr.P.C. s.227 criminal discharge is only a lexical numeral trap; optional stronger civil Art. 227 hard negative.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-HNEG-RR-059",
+      "row_id": "RR-059",
+      "question_id": "VQ02",
+      "split_role": "val",
+      "action": "OPTIONAL_STRONGER_HARD_NEGATIVE",
+      "priority": "LOW",
+      "reason": "CCS Pension Rules has zero substantive overlap with Registration Act pre-emption; optional stronger hard negative.",
+      "applied": false,
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-HNEG-RR-064",
+      "row_id": "RR-064",
+      "question_id": "VQ03",
+      "split_role": "val",
+      "action": "OPTIONAL_STRONGER_HARD_NEGATIVE",
+      "priority": "LOW",
+      "reason": "Murder sentencing under IPC ss.302/397 is lexically broad; optional stronger IPC injury/attempt hard negative.",
+      "applied": false,
+      "requires_human_approval": true
+    }
+  ]
+}

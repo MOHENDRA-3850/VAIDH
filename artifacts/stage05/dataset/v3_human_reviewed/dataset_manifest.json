@@ -1,0 +1,323 @@
+{
+  "dataset_version": "v3_human_reviewed",
+  "created_utc": "2026-12-20T14:16:16.112876+00:00",
+  "source_working_copy_sha256": "d6f8a269c91b2e63fcac386888a9485778ad9c2893ba743a521d037b1738a40b",
+  "original_sheet_sha256": "70a5b58c1f3e452976b3c46b70f650245c0a5fb46475e41236e50069118a7f76",
+  "manual_review_requirement_met": true,
+  "minimum_human_confirmed_required": 60,
+  "total_human_confirmed_in_working_copy": 70,
+  "active_human_confirmed_in_v3": 65,
+  "excluded_count": 5,
+  "overrides_applied_count": 6,
+  "overrides_applied": [
+    {
+      "row_id": "RR-002",
+      "question_id": "TQ01",
+      "split_role": "train",
+      "pair_kind_original": "positive",
+      "v1_proposed_label": 1,
+      "human_label": 0,
+      "human_decision": "NOT_RELEVANT",
+      "reviewer_notes": "Override proposed label (1 → 0). Passage is purely procedural history of the Khardah Co. litigation (s.33 application alleging contract/award void; appeal to Division Bench). It contains no reasoning or holding on whether an arbitration clause survives illegality/voidness of the underlying contract, so it does not help answer the question. 281-char overlap with RR-001 noted; same passage is reused as hard negative RR-034 under TQ07, so labelling it positive here would be inconsistent."
+    },
+    {
+      "row_id": "RR-016",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "pair_kind_original": "positive",
+      "v1_proposed_label": 1,
+      "human_label": 0,
+      "human_decision": "NOT_RELEVANT",
+      "reviewer_notes": "Override proposed label (1 → 0). Passage is from Pushpendra Kumar Sinha: an employee's criminal/service defence concerning an agenda note seeking JSEB's instructions on arbitrator appointment, penalty waiver and extension. It does not state when correspondence or contractual obligations bind a public sector body to arbitration or payment. Topical overlap (JSEB/RPCL, arbitrator, correspondence) only; AI triage also flagged it as a questionable positive (NEEDS_DISCUSSION, low confidence)."
+    },
+    {
+      "row_id": "RR-017",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "pair_kind_original": "positive",
+      "v1_proposed_label": 1,
+      "human_label": 0,
+      "human_decision": "NOT_RELEVANT",
+      "reviewer_notes": "Override proposed label (1 → 0). Passage is a factual chronology from Pushpendra Kumar Sinha (JSEB/RPCL Board extensions, RPCL letters asserting prior arbitration invocation, agenda note prepared on instructions). It contains no judicial holding or legal test on when contractual obligations or correspondence bind a public sector body to arbitration or payment. Topical overlap only. AI triage also flagged as questionable positive (NEEDS_DISCUSSION, low confidence). Labelled consistently with the other chunk of the same document (sc-b054af6aaabcea54, offsets 14034–15359)."
+    },
+    {
+      "row_id": "RR-018",
+      "question_id": "TQ04",
+      "split_role": "train",
+      "pair_kind_original": "hard_negative",
+      "v1_proposed_label": 0,
+      "human_label": 1,
+      "human_decision": "RELEVANT",
+      "reviewer_notes": "Override proposed label (0 → 1), weak/partial relevance. Gujarat Electricity Board v. Ahmedabad Electricity Co. holds that an arbitration clause in a statutory licence binds only its parties and cannot be invoked against the non-party Board. This partly answers when arbitration duties can bind a public sector body (only where it is a party), although it does not address correspondence. Originally labelled hard negative from BM25 retrieval; AI triage flagged as borderline (NEEDS_DISCUSSION, medium confidence)."
+    },
+    {
+      "row_id": "RR-022",
+      "question_id": "TQ05",
+      "split_role": "train",
+      "pair_kind_original": "positive",
+      "v1_proposed_label": 1,
+      "human_label": 0,
+      "human_decision": "NOT_RELEVANT",
+      "reviewer_notes": "Override proposed label (1 → 0). Passage is a purely factual timeline of the port lease termination (1977/78), takeover of possession, refund request and Civil Suit No. 152 of 1980 dismissed for non-prosecution. It states no limitation rule, statutory period, or holding on when limitation bars a challenge to termination/forfeiture. Topical background only; AI triage flagged as NEEDS_DISCUSSION (low confidence)."
+    },
+    {
+      "row_id": "RR-027",
+      "question_id": "TQ06",
+      "split_role": "train",
+      "pair_kind_original": "positive",
+      "v1_proposed_label": 1,
+      "human_label": 0,
+      "human_decision": "NOT_RELEVANT",
+      "reviewer_notes": "Override proposed label (1 → 0). Passage recites Exchange affidavits on pro-rata distribution of Rs. 53,56,159/- and Customer Protection Fund payouts to creditor constituents, with a mention of existing awards at item 72. It states no bye-law, arbitration governance rule, or time limit for filing claims against a defaulting member. Topical background only; AI triage flagged as NEEDS_DISCUSSION (low confidence)."
+    }
+  ],
+  "reused_family_investigation": {
+    "case_family_id": "family-190a6e673f57dd04",
+    "document_id": "sc-fe54c077efe58bec",
+    "title": "V.N. Ratheesh vs State Of Kerala",
+    "total_occurrences_in_70": 14,
+    "by_split_before_v3": {
+      "train": 10,
+      "val": 4
+    },
+    "by_offsets_before_v3": {
+      "7653-8668": 13,
+      "6424-7945": 1
+    },
+    "resolution": "Excluded all 4 val occurrences (RR-055, RR-060, RR-065, RR-070) so train and val share ZERO case families and ZERO exact passages, while retaining 65 (>=60) strictly human-confirmed pairs. All 10 train occurrences remain flagged train_shortcut_risk_flag.",
+    "alternative_counts_rejected": {
+      "drop_10_train_keep_4_val": 59,
+      "drop_all_14_both_splits": 55
+    }
+  },
+  "train_stats": {
+    "total_rows": 49,
+    "human_positives": 15,
+    "human_negatives": 34,
+    "orig_pair_kind_counts": {
+      "easy_negative": 10,
+      "hard_negative": 20,
+      "positive": 19
+    },
+    "questions": 10,
+    "questions_with_pos_and_neg": 10,
+    "distinct_origin_case_families": 10,
+    "distinct_passage_case_families": 24,
+    "distinct_documents": 24,
+    "pairwise_triplets": 49,
+    "per_question": {
+      "TQ01": {
+        "total": 5,
+        "human_pos": 1,
+        "human_neg": 4,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "TQ02": {
+        "total": 4,
+        "human_pos": 1,
+        "human_neg": 3,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 1
+        },
+        "pairwise_triplets": 3
+      },
+      "TQ03": {
+        "total": 5,
+        "human_pos": 2,
+        "human_neg": 3,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 6
+      },
+      "TQ04": {
+        "total": 5,
+        "human_pos": 1,
+        "human_neg": 4,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "TQ05": {
+        "total": 5,
+        "human_pos": 1,
+        "human_neg": 4,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "TQ06": {
+        "total": 5,
+        "human_pos": 1,
+        "human_neg": 4,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "TQ07": {
+        "total": 5,
+        "human_pos": 2,
+        "human_neg": 3,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 6
+      },
+      "TQ08": {
+        "total": 5,
+        "human_pos": 2,
+        "human_neg": 3,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 6
+      },
+      "TQ09": {
+        "total": 5,
+        "human_pos": 2,
+        "human_neg": 3,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 6
+      },
+      "TQ10": {
+        "total": 5,
+        "human_pos": 2,
+        "human_neg": 3,
+        "orig_pair_kinds": {
+          "easy_negative": 1,
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 6
+      }
+    }
+  },
+  "val_stats": {
+    "total_rows": 16,
+    "human_positives": 8,
+    "human_negatives": 8,
+    "orig_pair_kind_counts": {
+      "hard_negative": 8,
+      "positive": 8
+    },
+    "questions": 4,
+    "questions_with_pos_and_neg": 4,
+    "distinct_origin_case_families": 4,
+    "distinct_passage_case_families": 12,
+    "distinct_documents": 12,
+    "pairwise_triplets": 16,
+    "per_question": {
+      "VQ01": {
+        "total": 4,
+        "human_pos": 2,
+        "human_neg": 2,
+        "orig_pair_kinds": {
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "VQ02": {
+        "total": 4,
+        "human_pos": 2,
+        "human_neg": 2,
+        "orig_pair_kinds": {
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "VQ03": {
+        "total": 4,
+        "human_pos": 2,
+        "human_neg": 2,
+        "orig_pair_kinds": {
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      },
+      "VQ04": {
+        "total": 4,
+        "human_pos": 2,
+        "human_neg": 2,
+        "orig_pair_kinds": {
+          "hard_negative": 2,
+          "positive": 2
+        },
+        "pairwise_triplets": 4
+      }
+    }
+  },
+  "quality_checks": {
+    "unique_pair_ids_all_70_accounted": true,
+    "all_labels_valid_binary": true,
+    "all_included_human_confirmed": true,
+    "rr001_semantic_consistency_fixed": true,
+    "semantic_consistency_issues": [],
+    "train_questions": 10,
+    "train_questions_with_pos_and_neg": 10,
+    "val_questions": 4,
+    "val_origin_families": 4,
+    "origin_family_overlap_train_val": [],
+    "passage_family_overlap_train_val": [],
+    "exact_passage_sha256_overlap_train_val": [],
+    "private_client_markers": 0,
+    "leakage_guard": {
+      "checked_pairs": 65,
+      "violations": 0,
+      "explicit_blacklist_doc_ids": [
+        "sc-74f1b1c23655d62b",
+        "sc-a2ed0c333c005b26"
+      ],
+      "public_reference_docs_blocked": 10,
+      "public_reference_80char_windows_checked": 449
+    },
+    "protected_artifacts_unchanged": true
+  },
+  "file_sha256": {
+    "train_pairs_v3.jsonl": "4dfca9a33b66dd76aa88ff561fcda855ac8baea308a4b8d5d534a5ee627cb423",
+    "val_pairs_v3.jsonl": "00358a03c95c4db65368e11e257769473b4d85afe18bda51cbd0c45707d0b7d6",
+    "excluded_pairs.json": "1549a6ffd9d5b5f56c47a28dcd5201824f1c3d95b6cfd03d5ce028e19a116207",
+    "reviewer_correction_log.json": "43086774254bf9fd31e4279eac1d6b01824c1435871727d092a99eec3690dd53"
+  },
+  "protected_artifact_sha256_verified": {
+    "artifacts/stage05/dataset/manual_review_sheet.csv": "70a5b58c1f3e452976b3c46b70f650245c0a5fb46475e41236e50069118a7f76",
+    "artifacts/stage05/dataset/all_pairs.jsonl": "4f74008d3b70c368e151692f909e2a08be6ff79838ea1ed2b691172563cacb59",
+    "artifacts/stage05/dataset/train_pairs.jsonl": "cfc1a0a7ec70b229b449c8c10f1f3645d4f39d0d2e97c3f086823a2153c9c9ea",
+    "artifacts/stage05/dataset/val_pairs.jsonl": "8e58265c68bc324f25ee87b76db9ad6974eb24a599251a20d8717fd8a54cda5c",
+    "artifacts/stage05/ablation_results.json": "063830c8c7559b5c59f755706b31594c9c59f2e70d78b76f61e1dcda1bc714e9",
+    "artifacts/stage05/reranker_metrics.json": "71b1e09eb65402bf94a342a220d336a85e16cbc27922b7fa63fb7b264dd69431",
+    "artifacts/stage05/dataset/v2_ai_assisted/dataset_manifest.json": "7b0bac8270f597cca1812117c4b24ebedbb3f8f2afdfbd7741347eedbe83909c",
+    "artifacts/stage05/v2_ai_assisted/v2_exploratory_results.json": "b0be61f290748893bfa05d008458a91f53fbb5f990962eed21157f9d4d672d2b",
+    "artifacts/stage03/hybrid_candidate_pools_q01_q10.jsonl": "44386a4badd103c143a585a9e3d47b54c849dd7021752c6e842eb69e04ab3c77",
+    "artifacts/stage04/graph_statistics.json": "50e291263bcda9b3db31eff30f426684b79104adf4e3c8cd1ab4bd74ebe9444c"
+  },
+  "training_executed": false
+}

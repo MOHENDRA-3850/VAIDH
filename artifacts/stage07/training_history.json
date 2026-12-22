@@ -1,0 +1,61 @@
+{
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "training_mode": "full_weight_fine_tuning",
+  "hyperparams": {
+    "epochs": 3,
+    "best_epoch": 3,
+    "batch_size": 16,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "max_length": 96,
+    "seed": 42,
+    "use_class_weights": true,
+    "class_weights_sqrt_dampened": [
+      0.6095,
+      1.0673,
+      1.4127,
+      1.3682,
+      0.8633,
+      0.5763,
+      0.7637,
+      0.6821,
+      0.9564,
+      1.3682,
+      1.4069,
+      0.9254
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.14768,
+      "steps": 244,
+      "epoch_seconds": 361.01,
+      "rss_mib": 881.65,
+      "dev_macro_f1": 0.1875,
+      "dev_accuracy": 0.2848
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.31769,
+      "steps": 244,
+      "epoch_seconds": 366.73,
+      "rss_mib": 714.39,
+      "dev_macro_f1": 0.6179,
+      "dev_accuracy": 0.6551
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.66795,
+      "steps": 244,
+      "epoch_seconds": 366.05,
+      "rss_mib": 666.74,
+      "dev_macro_f1": 0.7604,
+      "dev_accuracy": 0.75
+    }
+  ],
+  "ram_start_mib": 322.95,
+  "ram_peak_mib": 1074.98,
+  "ram_end_mib": 673.12,
+  "total_elapsed_seconds": 1106.35
+}

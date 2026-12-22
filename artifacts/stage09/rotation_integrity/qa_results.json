@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-12-22T17:17:05.968Z",
+  "courtAutoRotate": {
+    "yaw1": 0.2203,
+    "yaw2": 0.3368,
+    "delta": 0.1165,
+    "formation": 1
+  },
+  "courtPauseStops": {
+    "paused": true,
+    "yaw1": 0.5834,
+    "yaw2": 0.5834,
+    "delta": 0
+  },
+  "courtDragWhilePaused": {
+    "beforeYaw": 0.5834,
+    "afterYaw": -0.4274,
+    "delta": -1.0108
+  },
+  "courtResumeContinues": {
+    "afterDragYaw": -0.4274,
+    "resumedYaw": -0.4177,
+    "delta": 0.0097
+  },
+  "courtIntactOnScrollDownExit": {
+    "formation": 1,
+    "yaw": -0.3362,
+    "pitch": -0.0261,
+    "paused": false
+  },
+  "courtReplayOnScrollUp": {
+    "earlyFormation": 0.186,
+    "lateFormation": 1
+  },
+  "ladyAutoRotate": {
+    "yaw1": 0.2353,
+    "yaw2": 0.3494,
+    "delta": 0.1141,
+    "formation": 1
+  },
+  "overflowAudits": [
+    {
+      "viewport": "390x844",
+      "overflowPx": 0
+    }
+  ],
+  "screenshots": [
+    "rot_01_court_rotating.png",
+    "rot_02_court_paused.png",
+    "rot_03_exit_down_court_intact.png",
+    "rot_04_lady_rotating.png",
+    "rot_05_scroll_up_court_replay.png",
+    "rot_06_mobile_court_390.png"
+  ],
+  "pageErrors": []
+}

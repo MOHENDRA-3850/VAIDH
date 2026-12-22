@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-12-20T15:13:45.506285+00:00",
+  "selection_metric": "dev macro_f1 (12-class equal average, zero_division=0); NEVER public_eval",
+  "selected_model": "finetuned_contextual",
+  "selected_checkpoint_dir": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage07\\models\\finetuned_contextual",
+  "dev_ranking": [
+    {
+      "model": "finetuned_contextual",
+      "dev_macro_f1": 0.7604,
+      "dev_accuracy": 0.75
+    },
+    {
+      "model": "tfidf_logistic_baseline",
+      "dev_macro_f1": 0.5444,
+      "dev_accuracy": 0.5475
+    },
+    {
+      "model": "initial_unfinetuned_contextual",
+      "dev_macro_f1": 0.016,
+      "dev_accuracy": 0.1044
+    }
+  ],
+  "public_eval_accessed_before_freeze": false
+}

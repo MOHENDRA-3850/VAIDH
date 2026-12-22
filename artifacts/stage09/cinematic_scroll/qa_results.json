@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-20T22:58:28.939Z",
+  "baseUrl": "http://127.0.0.1:8000",
+  "screenshots": [
+    "01_chamber_ashoka_opening.png",
+    "02_chamber_supreme_court.png",
+    "03_chamber_supreme_court_rotated.png",
+    "04_chamber_lady_justice.png",
+    "05_chamber_lady_justice_rotated.png",
+    "06_chamber_vaidh_reveal.png",
+    "07_reverse_scroll_ashoka_intact.png",
+    "08_workspace_new_brand.png",
+    "09_tablet_layered_768.png",
+    "10_mobile_ashoka_390.png",
+    "11_mobile_court_390.png",
+    "12_mobile_vaidh_reveal_390.png",
+    "13_brand_identity_sheet.png"
+  ],
+  "ashokaLoaded": true,
+  "authorRailVisible": true,
+  "overflowAudits": [
+    {
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    },
+    {
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "brokenImgs": 0
+    }
+  ],
+  "reverseScrollOk": true,
+  "reducedMotionOk": true,
+  "consoleErrors": [],
+  "pageErrors": []
+}

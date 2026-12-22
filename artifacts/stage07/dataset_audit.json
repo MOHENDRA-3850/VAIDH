@@ -1,0 +1,121 @@
+{
+  "total_meetings": 100,
+  "meeting_counts_by_split": {
+    "train": 80,
+    "dev": 10,
+    "public_eval": 10
+  },
+  "span_counts_by_split": {
+    "train": 3893,
+    "dev": 316,
+    "public_eval": 337
+  },
+  "total_spans": 4546,
+  "num_classes": 12,
+  "labels": [
+    {
+      "id": 0,
+      "name": "OTHER"
+    },
+    {
+      "id": 1,
+      "name": "FACT"
+    },
+    {
+      "id": 2,
+      "name": "LEGAL_REFERENCE"
+    },
+    {
+      "id": 3,
+      "name": "LEGAL_INTERPRETATION"
+    },
+    {
+      "id": 4,
+      "name": "DOCUMENT_STATUS"
+    },
+    {
+      "id": 5,
+      "name": "ACTION_ITEM"
+    },
+    {
+      "id": 6,
+      "name": "DECISION"
+    },
+    {
+      "id": 7,
+      "name": "RECOMMENDATION"
+    },
+    {
+      "id": 8,
+      "name": "OPEN_QUESTION"
+    },
+    {
+      "id": 9,
+      "name": "RISK"
+    },
+    {
+      "id": 10,
+      "name": "SCHEDULED_EVENT"
+    },
+    {
+      "id": 11,
+      "name": "DEADLINE"
+    }
+  ],
+  "label_distribution_by_split": {
+    "train": {
+      "OTHER": 650,
+      "FACT": 212,
+      "LEGAL_REFERENCE": 121,
+      "LEGAL_INTERPRETATION": 129,
+      "DOCUMENT_STATUS": 324,
+      "ACTION_ITEM": 727,
+      "DECISION": 414,
+      "RECOMMENDATION": 519,
+      "OPEN_QUESTION": 264,
+      "RISK": 129,
+      "SCHEDULED_EVENT": 122,
+      "DEADLINE": 282
+    },
+    "dev": {
+      "OTHER": 21,
+      "FACT": 33,
+      "LEGAL_REFERENCE": 17,
+      "LEGAL_INTERPRETATION": 17,
+      "DOCUMENT_STATUS": 16,
+      "ACTION_ITEM": 44,
+      "DECISION": 35,
+      "RECOMMENDATION": 36,
+      "OPEN_QUESTION": 35,
+      "RISK": 21,
+      "SCHEDULED_EVENT": 17,
+      "DEADLINE": 24
+    },
+    "public_eval": {
+      "OTHER": 34,
+      "FACT": 41,
+      "LEGAL_REFERENCE": 16,
+      "LEGAL_INTERPRETATION": 13,
+      "DOCUMENT_STATUS": 16,
+      "ACTION_ITEM": 58,
+      "DECISION": 37,
+      "RECOMMENDATION": 45,
+      "OPEN_QUESTION": 24,
+      "RISK": 14,
+      "SCHEDULED_EVENT": 16,
+      "DEADLINE": 23
+    }
+  },
+  "meeting_overlap_between_splits": {
+    "train_dev": [],
+    "train_public_eval": [],
+    "dev_public_eval": []
+  },
+  "offset_errors": [],
+  "sha256_errors": [],
+  "malformed_spans": [],
+  "overlapping_spans_count": 0,
+  "client_a_meeting_id": "matter-a-meeting",
+  "client_a_meeting_split": "public_eval",
+  "audit_passed": true
+}

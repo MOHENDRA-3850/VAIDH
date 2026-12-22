@@ -1,0 +1,204 @@
+{
+  "changed_factor": "training_objective (pairwise_margin_loss vs pointwise_bce_loss)",
+  "fixed_factors": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "learning_rate": 2e-05,
+    "batch_size": 4,
+    "max_length": 256,
+    "seed": 42,
+    "weight_decay": 0.01,
+    "dataset": "train_pairs.jsonl (50) -> val_pairs.jsonl (20)"
+  },
+  "selection_criterion": "family-held-out validation MRR@5 (public_eval NEVER used for selection)",
+  "selected_config": "config_a_pairwise_margin",
+  "reference_method_paper": "Nogueira & Cho (2019) Passage Re-ranking with BERT; Burges et al. (2005) RankNet pairwise ranking.",
+  "config_a_pairwise_val": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "objective": "pairwise_margin",
+    "hyperparams": {
+      "epochs_requested": 4,
+      "best_epoch": 1,
+      "batch_size": 4,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "max_length": 256,
+      "margin": 1.0,
+      "seed": 42,
+      "patience": 2
+    },
+    "train_examples": 60,
+    "val_mrr_before_training": 1.0,
+    "best_val_mrr_at_5": 1.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.629855,
+        "steps": 15,
+        "rss_mib": 935.04,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.231103,
+        "steps": 15,
+        "rss_mib": 1078.09,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0137,
+        "steps": 15,
+        "rss_mib": 794.99,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      }
+    ],
+    "ram_start_mib": 283.62,
+    "ram_peak_mib": 1087.36,
+    "ram_end_mib": 752.61,
+    "elapsed_sec": 188.68
+  },
+  "config_b_bce_val": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "objective": "pointwise_bce",
+    "hyperparams": {
+      "epochs_requested": 4,
+      "best_epoch": 1,
+      "batch_size": 4,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "max_length": 256,
+      "margin": null,
+      "seed": 42,
+      "patience": 2
+    },
+    "train_examples": 50,
+    "val_mrr_before_training": 1.0,
+    "best_val_mrr_at_5": 1.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.000409,
+        "steps": 13,
+        "rss_mib": 825.12,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.703759,
+        "steps": 13,
+        "rss_mib": 939.8,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.401772,
+        "steps": 13,
+        "rss_mib": 943.14,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      }
+    ],
+    "ram_start_mib": 387.79,
+    "ram_peak_mib": 958.04,
+    "ram_end_mib": 937.62,
+    "elapsed_sec": 78.98
+  },
+  "config_a_frozen": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "objective": "pairwise_margin",
+    "hyperparams": {
+      "epochs_requested": 1,
+      "best_epoch": 1,
+      "batch_size": 4,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "max_length": 256,
+      "margin": 1.0,
+      "seed": 42,
+      "patience": 2
+    },
+    "train_examples": 84,
+    "val_mrr_before_training": null,
+    "best_val_mrr_at_5": null,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.487753,
+        "steps": 21,
+        "rss_mib": 833.42
+      }
+    ],
+    "ram_start_mib": 398.14,
+    "ram_peak_mib": 889.79,
+    "ram_end_mib": 883.53
+  },
+  "config_b_frozen": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "objective": "pointwise_bce",
+    "hyperparams": {
+      "epochs_requested": 1,
+      "best_epoch": 1,
+      "batch_size": 4,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "max_length": 256,
+      "margin": null,
+      "seed": 42,
+      "patience": 2
+    },
+    "train_examples": 70,
+    "val_mrr_before_training": null,
+    "best_val_mrr_at_5": null,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.029679,
+        "steps": 18,
+        "rss_mib": 870.11
+      }
+    ],
+    "ram_start_mib": 376.56,
+    "ram_peak_mib": 962.51,
+    "ram_end_mib": 885.48
+  }
+}

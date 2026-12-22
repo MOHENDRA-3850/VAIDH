@@ -1,0 +1,189 @@
+{
+  "dataset_version": "v2_ai_assisted",
+  "disclosure": "AI-assisted corrected dataset ONLY. NOT human-confirmed. Assignment requirement of >=60 genuinely human-checked pairs remains UNMET (0/60).",
+  "human_confirmed_count": 0,
+  "minimum_human_confirmed_required": 60,
+  "manual_review_requirement_met": false,
+  "v1_rows": 70,
+  "v2_active_rows": 64,
+  "excluded_near_duplicates": [
+    "RR-007"
+  ],
+  "held_unresolved_rows": [
+    "RR-016",
+    "RR-017",
+    "RR-018",
+    "RR-022",
+    "RR-027"
+  ],
+  "easy_negatives_replaced": 14,
+  "train_stats": {
+    "total_rows": 44,
+    "positives": 15,
+    "hard_negatives": 19,
+    "easy_negatives": 10,
+    "questions": 10,
+    "questions_with_positive_and_negative": 9,
+    "distinct_origin_case_families": 10,
+    "distinct_passage_case_families": 31,
+    "distinct_documents": 31,
+    "pairwise_triplets": 45,
+    "per_question": {
+      "TQ01": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "TQ02": {
+        "total": 4,
+        "positives": 1,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 3
+      },
+      "TQ03": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "TQ04": {
+        "total": 2,
+        "positives": 0,
+        "hard_negatives": 1,
+        "easy_negatives": 1,
+        "pairwise_triplets": 0
+      },
+      "TQ05": {
+        "total": 4,
+        "positives": 1,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 3
+      },
+      "TQ06": {
+        "total": 4,
+        "positives": 1,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 3
+      },
+      "TQ07": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "TQ08": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "TQ09": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "TQ10": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      }
+    }
+  },
+  "val_stats": {
+    "total_rows": 20,
+    "positives": 8,
+    "hard_negatives": 8,
+    "easy_negatives": 4,
+    "questions": 4,
+    "questions_with_positive_and_negative": 4,
+    "distinct_origin_case_families": 4,
+    "distinct_passage_case_families": 16,
+    "distinct_documents": 16,
+    "pairwise_triplets": 24,
+    "per_question": {
+      "VQ01": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "VQ02": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "VQ03": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      },
+      "VQ04": {
+        "total": 5,
+        "positives": 2,
+        "hard_negatives": 2,
+        "easy_negatives": 1,
+        "pairwise_triplets": 6
+      }
+    }
+  },
+  "quality_checks": {
+    "duplicate_row_ids": 0,
+    "origin_family_overlap_train_val": [],
+    "passage_family_overlap_train_val": [],
+    "exact_passage_overlap_train_val": 0,
+    "reused_sc_fe54c077efe58bec_present": false,
+    "offset_mismatches": 0,
+    "private_client_markers": 0,
+    "leakage_guard": {
+      "checked_pairs": 64,
+      "violations": 0,
+      "explicit_blacklist_doc_ids": [
+        "sc-74f1b1c23655d62b",
+        "sc-a2ed0c333c005b26"
+      ],
+      "public_reference_docs_blocked": 10,
+      "public_reference_80char_windows_checked": 449
+    },
+    "all_labels_valid_binary": true,
+    "all_human_confirmed_false": true,
+    "all_reviewer_confirmed_pending": true,
+    "protected_v1_hashes_unchanged": true
+  },
+  "file_sha256": {
+    "train_pairs_v2.jsonl": "f7dc43d1411350afc8d38dc68f646162df71e002c9c7f6b00c77415d8f456d4e",
+    "val_pairs_v2.jsonl": "941b53c63cb391b05ee0561fe1a222f99d2b75ec012515441f6d97c131965a5a",
+    "unresolved_pairs.json": "8751197322b5c881f6b62465d72ae00d8e6c2680e1fbbb1761496118dd5fcae5",
+    "correction_log.json": "c4b2e4a0ebfb7feff5b33f53ec5e7f3c4aa4094f6d6095141cf52eadfcd4a971"
+  },
+  "protected_v1_sha256_verified": {
+    "artifacts/stage05/dataset/all_pairs.jsonl": "4f74008d3b70c368e151692f909e2a08be6ff79838ea1ed2b691172563cacb59",
+    "artifacts/stage05/dataset/train_pairs.jsonl": "cfc1a0a7ec70b229b449c8c10f1f3645d4f39d0d2e97c3f086823a2153c9c9ea",
+    "artifacts/stage05/dataset/val_pairs.jsonl": "8e58265c68bc324f25ee87b76db9ad6974eb24a599251a20d8717fd8a54cda5c",
+    "artifacts/stage05/dataset/manual_review_sheet.csv": "70a5b58c1f3e452976b3c46b70f650245c0a5fb46475e41236e50069118a7f76",
+    "artifacts/stage05/dataset/manual_review_working_copy.csv": "f36974ac8edccaeabfc8a3e65d27709cda14674a6887eb9d9dce9be76f36f014",
+    "artifacts/stage05/ablation_results.json": "063830c8c7559b5c59f755706b31594c9c59f2e70d78b76f61e1dcda1bc714e9",
+    "artifacts/stage05/reranker_metrics.json": "71b1e09eb65402bf94a342a220d336a85e16cbc27922b7fa63fb7b264dd69431",
+    "artifacts/stage03/hybrid_candidate_pools_q01_q10.jsonl": "44386a4badd103c143a585a9e3d47b54c849dd7021752c6e842eb69e04ab3c77"
+  },
+  "exploratory_training_gate": {
+    "justified": true,
+    "note": "Exploratory AI-assisted training ONLY (no public_eval access, no human-review claim). TQ04 has 0 positives in v2 (held RR-016/017/018) so contributes 0 pairwise triplets and 2 negative-only BCE rows."
+  }
+}

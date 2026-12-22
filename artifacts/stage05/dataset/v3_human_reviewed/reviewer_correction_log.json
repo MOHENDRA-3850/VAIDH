@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "timestamp_utc": "2026-12-20T14:16:15.823339+00:00",
+  "authorized_by": "user_explicit_authorization_decision_1",
+  "working_copy_sha256_before": "a01813cffe083d8704a9c44c07b8035756e3254eb06028e78ac460a9d982ae6d",
+  "working_copy_sha256_after": "d6f8a269c91b2e63fcac386888a9485778ad9c2893ba743a521d037b1738a40b",
+  "entries": [
+    {
+      "row_id": "RR-001",
+      "question_id": "TQ01",
+      "field_changed": "reviewer_decision",
+      "old_value": "NOT_RELEVANT",
+      "new_value": "RELEVANT",
+      "reviewer_notes_preserved_verbatim": "Agree with proposed label. Passage is on-topic: sets out the Forward Contracts Act notification violation, the HC setting aside the award, and the Clause 14 arbitration scope. It frames the exact issue but does not itself state the SC holding on clause survival, so relevance is moderate (background). Overlap with RR-002 (281 chars) noted.",
+      "reviewer_confirmed": "TRUE",
+      "reason": "Authorized correction of apparent UI misclick: saved reviewer_notes explicitly state 'Agree with proposed label. Passage is on-topic ... relevance is moderate (background).'",
+      "other_rows_modified": false
+    }
+  ],
+  "semantic_consistency_issues_after_fix": [],
+  "validator_summary_after_fix": {
+    "working_csv": "C:\\Users\\mohen\\OneDrive\\Desktop\\VAIDH PROJECT\\artifacts\\stage05\\dataset\\manual_review_working_copy.csv",
+    "total_rows": 70,
+    "decision_counts": {
+      "NOT_RELEVANT": 46,
+      "RELEVANT": 24
+    },
+    "confirmed_counts": {
+      "TRUE": 70
+    },
+    "override_count": 6,
+    "confirmed_binary_eligible_count": 70,
+    "error_count": 0
+  }
+}

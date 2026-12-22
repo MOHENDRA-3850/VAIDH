@@ -1,0 +1,71 @@
+{
+  "timestamp_utc": "2026-12-20T21:35:01.209Z",
+  "base_url": "http://127.0.0.1:8000",
+  "total_checks": 14,
+  "passed_checks": 14,
+  "broken_images": [],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+  ],
+  "page_errors": [],
+  "checks": [
+    {
+      "test": "all_landing_images_loaded",
+      "passed": true,
+      "count": 7,
+      "brokenImages": []
+    },
+    {
+      "test": "india_map_interactive_state_select",
+      "passed": true
+    },
+    {
+      "test": "dashboard_loaded",
+      "passed": true
+    },
+    {
+      "test": "documents_loaded",
+      "passed": true
+    },
+    {
+      "test": "legal_search_real_results",
+      "passed": true
+    },
+    {
+      "test": "evidence_answers_loaded",
+      "passed": true
+    },
+    {
+      "test": "graph_explorer_loaded",
+      "passed": true
+    },
+    {
+      "test": "comparison_loaded",
+      "passed": true
+    },
+    {
+      "test": "claims_c01_c09_loaded",
+      "passed": true
+    },
+    {
+      "test": "meetings_client_a_loaded",
+      "passed": true
+    },
+    {
+      "test": "client_b_isolation_enforced",
+      "passed": true
+    },
+    {
+      "test": "security_monitor_and_fault_trace",
+      "passed": true
+    },
+    {
+      "test": "tablet_responsive_ok",
+      "passed": true
+    },
+    {
+      "test": "mobile_responsive_ok",
+      "passed": true
+    }
+  ]
+}

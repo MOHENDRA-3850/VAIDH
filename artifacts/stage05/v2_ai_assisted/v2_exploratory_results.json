@@ -1,0 +1,178 @@
+{
+  "experiment_type": "EXPLORATORY_AI_ASSISTED_V2_ONLY",
+  "disclosure": "Trained strictly on AI-assisted v2_ai_assisted/train_pairs_v2.jsonl and validated strictly on val_pairs_v2.jsonl. public_eval (Q01-Q10) was NOT accessed. Human manual-review requirement (>=60 pairs) remains UNMET (0/60).",
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "public_eval_accessed": false,
+  "total_elapsed_seconds": 185.94,
+  "zero_shot_val_diagnostics": {
+    "val_mrr_at_5": 1.0,
+    "per_question_mrr": {
+      "VQ01": 1.0,
+      "VQ02": 1.0,
+      "VQ03": 1.0,
+      "VQ04": 1.0
+    },
+    "mean_pos_logit": 1.4806,
+    "mean_hard_neg_logit": -4.7154,
+    "mean_easy_neg_logit": -10.9587,
+    "pos_minus_hard_neg_gap": 6.1961,
+    "pos_minus_easy_neg_gap": 12.4393
+  },
+  "config_a_pairwise_val": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "objective": "pairwise_margin",
+    "hyperparams": {
+      "epochs_requested": 3,
+      "best_epoch": 1,
+      "batch_size": 4,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "max_length": 256,
+      "margin": 1.0,
+      "seed": 42,
+      "patience": 2
+    },
+    "train_examples": 45,
+    "val_mrr_before_training": 1.0,
+    "best_val_mrr_at_5": 1.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.568297,
+        "steps": 12,
+        "rss_mib": 935.76,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.200019,
+        "steps": 12,
+        "rss_mib": 1066.57,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.025989,
+        "steps": 12,
+        "rss_mib": 929.04,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      }
+    ],
+    "ram_start_mib": 431.25,
+    "ram_peak_mib": 1093.14,
+    "ram_end_mib": 915.98,
+    "elapsed_seconds": 106.92
+  },
+  "config_a_val_diagnostics": {
+    "val_mrr_at_5": 1.0,
+    "per_question_mrr": {
+      "VQ01": 1.0,
+      "VQ02": 1.0,
+      "VQ03": 1.0,
+      "VQ04": 1.0
+    },
+    "mean_pos_logit": 1.5645,
+    "mean_hard_neg_logit": -3.9815,
+    "mean_easy_neg_logit": -10.0542,
+    "pos_minus_hard_neg_gap": 5.546,
+    "pos_minus_easy_neg_gap": 11.6187
+  },
+  "config_b_bce_val": {
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_mode": "full_weight_fine_tuning",
+    "objective": "pointwise_bce",
+    "hyperparams": {
+      "epochs_requested": 3,
+      "best_epoch": 1,
+      "batch_size": 4,
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "max_length": 256,
+      "margin": null,
+      "seed": 42,
+      "patience": 2
+    },
+    "train_examples": 44,
+    "val_mrr_before_training": 1.0,
+    "best_val_mrr_at_5": 1.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.758322,
+        "steps": 11,
+        "rss_mib": 864.21,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.444985,
+        "steps": 11,
+        "rss_mib": 910.16,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.227921,
+        "steps": 11,
+        "rss_mib": 946.99,
+        "val_mrr_at_5": 1.0,
+        "val_per_question_mrr": {
+          "VQ01": 1.0,
+          "VQ02": 1.0,
+          "VQ03": 1.0,
+          "VQ04": 1.0
+        }
+      }
+    ],
+    "ram_start_mib": 483.47,
+    "ram_peak_mib": 979.4,
+    "ram_end_mib": 945.96,
+    "elapsed_seconds": 61.86
+  },
+  "config_b_val_diagnostics": {
+    "val_mrr_at_5": 1.0,
+    "per_question_mrr": {
+      "VQ01": 1.0,
+      "VQ02": 1.0,
+      "VQ03": 1.0,
+      "VQ04": 1.0
+    },
+    "mean_pos_logit": 2.6447,
+    "mean_hard_neg_logit": -2.7412,
+    "mean_easy_neg_logit": -10.1789,
+    "pos_minus_hard_neg_gap": 5.3859,
+    "pos_minus_easy_neg_gap": 12.8235
+  },
+  "validation_caveat": "val_pairs_v2.jsonl has only 4 questions with cross-document BM25 negatives (and VQ01 positives RR-051/052 are LIC party pleadings). Saturation at MRR@5=1.0 does NOT establish strong generalization."
+}

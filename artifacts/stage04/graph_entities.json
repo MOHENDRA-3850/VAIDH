@@ -1,0 +1,1886 @@
+[
+  {
+    "entity_id": "case:sc-2438a5933b0f5db1",
+    "entity_type": "LegalCase",
+    "canonical_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+    "metadata": {
+      "document_id": "sc-2438a5933b0f5db1",
+      "case_family_id": "family-9eae361f9632a3ef",
+      "decision_date": "2003-04-17",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-4c4284c9c3e39208",
+    "entity_type": "LegalCase",
+    "canonical_name": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+    "metadata": {
+      "document_id": "sc-4c4284c9c3e39208",
+      "case_family_id": "family-fe403131206b33ed",
+      "decision_date": "1988-03-24",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-74f1b1c23655d62b",
+    "entity_type": "LegalCase",
+    "canonical_name": "The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...",
+    "metadata": {
+      "document_id": "sc-74f1b1c23655d62b",
+      "case_family_id": "family-4f8ab34353377c78",
+      "decision_date": "2023-04-17",
+      "court": "Supreme Court of India",
+      "split": "train"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-74f1b1c23655d62b",
+        "surface_text": "The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-796c056cd27c4167",
+    "entity_type": "LegalCase",
+    "canonical_name": "Fateh Chand vs Balkishan Das",
+    "metadata": {
+      "document_id": "sc-796c056cd27c4167",
+      "case_family_id": "family-48d44e95f30ff85b",
+      "decision_date": "1963-01-15",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Fateh Chand vs Balkishan Das",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-7e4e483983b04ca5",
+    "entity_type": "LegalCase",
+    "canonical_name": "Maula Bux vs Union Of India",
+    "metadata": {
+      "document_id": "sc-7e4e483983b04ca5",
+      "case_family_id": "family-0c1ed13a09bc2452",
+      "decision_date": "1969-08-19",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Maula Bux vs Union Of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-8fcec41b4f558d04",
+    "entity_type": "LegalCase",
+    "canonical_name": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+    "metadata": {
+      "document_id": "sc-8fcec41b4f558d04",
+      "case_family_id": "family-bf43129ed0d3f62b",
+      "decision_date": "1953-11-16",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-a2ed0c333c005b26",
+    "entity_type": "LegalCase",
+    "canonical_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+    "metadata": {
+      "document_id": "sc-a2ed0c333c005b26",
+      "case_family_id": "family-a330c08ff684ecce",
+      "decision_date": "2015-01-09",
+      "court": "Supreme Court of India",
+      "split": "train"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-ab2a746e4d3deaf9",
+    "entity_type": "LegalCase",
+    "canonical_name": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+    "metadata": {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "case_family_id": "family-43b8968773581a1b",
+      "decision_date": "2008-09-18",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-abaf0e20b5b849c1",
+    "entity_type": "LegalCase",
+    "canonical_name": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+    "metadata": {
+      "document_id": "sc-abaf0e20b5b849c1",
+      "case_family_id": "family-b1735b60abed020d",
+      "decision_date": "2021-03-10",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "case:sc-efbf193a24e75f12",
+    "entity_type": "LegalCase",
+    "canonical_name": "R.L. Kalathia & Co vs State Of Gujarat",
+    "metadata": {
+      "document_id": "sc-efbf193a24e75f12",
+      "case_family_id": "family-b8beb9d864ac80cb",
+      "decision_date": "2011-01-14",
+      "court": "Supreme Court of India",
+      "split": "public_eval"
+    },
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "R.L. Kalathia & Co vs State Of Gujarat",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "court:supreme-court-of-india",
+    "entity_type": "Court",
+    "canonical_name": "Supreme Court of India",
+    "metadata": {},
+    "mention_count": 10,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Supreme Court of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.court"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Supreme Court of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.court"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Supreme Court of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.court"
+      },
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "Supreme Court of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.court"
+      },
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Supreme Court of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.court"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:1953-11-16",
+    "entity_type": "Date",
+    "canonical_name": "1953-11-16",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "1953-11-16",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:1963-01-15",
+    "entity_type": "Date",
+    "canonical_name": "1963-01-15",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "1963-01-15",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:1969-08-19",
+    "entity_type": "Date",
+    "canonical_name": "1969-08-19",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "1969-08-19",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:1988-03-24",
+    "entity_type": "Date",
+    "canonical_name": "1988-03-24",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "1988-03-24",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:2003-04-17",
+    "entity_type": "Date",
+    "canonical_name": "2003-04-17",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "2003-04-17",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:2008-09-18",
+    "entity_type": "Date",
+    "canonical_name": "2008-09-18",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "2008-09-18",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:2011-01-14",
+    "entity_type": "Date",
+    "canonical_name": "2011-01-14",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "2011-01-14",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:2015-01-09",
+    "entity_type": "Date",
+    "canonical_name": "2015-01-09",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "2015-01-09",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:2021-03-10",
+    "entity_type": "Date",
+    "canonical_name": "2021-03-10",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "2021-03-10",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "date:2023-04-17",
+    "entity_type": "Date",
+    "canonical_name": "2023-04-17",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-74f1b1c23655d62b",
+        "surface_text": "2023-04-17",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.decision_date"
+      }
+    ]
+  },
+  {
+    "entity_id": "issue:arbitration-dispute-existence",
+    "entity_type": "LegalIssue",
+    "canonical_name": "Existence of Arbitrable Dispute",
+    "metadata": {},
+    "mention_count": 10,
+    "sample_mentions": [
+      {
+        "document_id": "statute-arbitration-extract",
+        "surface_text": "reference to arbitration",
+        "offset_start": 4491,
+        "offset_end": 4515,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "reference to arbitration",
+        "offset_start": 14209,
+        "offset_end": 14233,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "reference to arbitration",
+        "offset_start": 15206,
+        "offset_end": 15230,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "reference to arbitration",
+        "offset_start": 30366,
+        "offset_end": 30390,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "reference to arbitration",
+        "offset_start": 9564,
+        "offset_end": 9588,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "issue:impossibility-frustration",
+    "entity_type": "LegalIssue",
+    "canonical_name": "Impossibility / Frustration of Contract",
+    "metadata": {},
+    "mention_count": 3,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Doctrine of frustration",
+        "offset_start": 470,
+        "offset_end": 493,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "doctrine of frustration",
+        "offset_start": 666,
+        "offset_end": 689,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "physical impossibility",
+        "offset_start": 954,
+        "offset_end": 976,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "issue:no-dues-full-settlement",
+    "entity_type": "LegalIssue",
+    "canonical_name": "Disputed No-Dues / Full & Final Settlement",
+    "metadata": {},
+    "mention_count": 9,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "full and final settlement",
+        "offset_start": 3597,
+        "offset_end": 3622,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "full and final settlement",
+        "offset_start": 4611,
+        "offset_end": 4636,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "full and final settlement",
+        "offset_start": 9053,
+        "offset_end": 9078,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "No-claim Certificate",
+        "offset_start": 10782,
+        "offset_end": 10802,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "no-claim certificate",
+        "offset_start": 11621,
+        "offset_end": 11641,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "issue:penalty-liquidated-damages",
+    "entity_type": "LegalIssue",
+    "canonical_name": "Penalty & Liquidated Damages",
+    "metadata": {},
+    "mention_count": 16,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "stipulation by way of penalty",
+        "offset_start": 12188,
+        "offset_end": 12217,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "stipulation by \nway of penalty",
+        "offset_start": 12596,
+        "offset_end": 12626,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "stipulation by way of \npenalty",
+        "offset_start": 14410,
+        "offset_end": 14440,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "stipulation by way of penalty",
+        "offset_start": 432,
+        "offset_end": 461,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "stipulation by way of penalty",
+        "offset_start": 486,
+        "offset_end": 515,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "issue:time-barred-limitation",
+    "entity_type": "LegalIssue",
+    "canonical_name": "Time-Barred Claims & Limitation",
+    "metadata": {},
+    "mention_count": 8,
+    "sample_mentions": [
+      {
+        "document_id": "statute-limitation-extract",
+        "surface_text": "period of limitation",
+        "offset_start": 8,
+        "offset_end": 28,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-limitation-extract",
+        "surface_text": "period of limitation",
+        "offset_start": 1380,
+        "offset_end": 1400,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-limitation-extract",
+        "surface_text": "period \nof limitation",
+        "offset_start": 2107,
+        "offset_end": 2128,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Period of limitation",
+        "offset_start": 700,
+        "offset_end": 720,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "barred by limitation",
+        "offset_start": 5498,
+        "offset_end": 5518,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:a-n-grover",
+    "entity_type": "Judge",
+    "canonical_name": "A.N. Grover",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "A.N. Grover",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:ajay-rastogi",
+    "entity_type": "Judge",
+    "canonical_name": "Ajay Rastogi",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Ajay Rastogi",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:arun-kumar",
+    "entity_type": "Judge",
+    "canonical_name": "Arun Kumar",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Arun Kumar",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:b-k-mukherjea",
+    "entity_type": "Judge",
+    "canonical_name": "B.K. Mukherjea",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "B.K. Mukherjea",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:b-s-chauhan",
+    "entity_type": "Judge",
+    "canonical_name": "B.S. Chauhan",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "B.S. Chauhan",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:b-v-nagarathna",
+    "entity_type": "Judge",
+    "canonical_name": "B.V. Nagarathna",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-74f1b1c23655d62b",
+        "surface_text": "B.V. Nagarathna",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:bhuvneshwar-p-sinha",
+    "entity_type": "Judge",
+    "canonical_name": "Bhuvneshwar P. Sinha",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Bhuvneshwar P. Sinha",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:indu-malhotra",
+    "entity_type": "Judge",
+    "canonical_name": "Indu Malhotra",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Indu Malhotra",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:j-c-shah",
+    "entity_type": "Judge",
+    "canonical_name": "J.C. Shah",
+    "metadata": {},
+    "mention_count": 2,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "J.C. Shah",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "J.C. Shah",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:k-c-das-gupta",
+    "entity_type": "Judge",
+    "canonical_name": "K.C. Das Gupta",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "K.C. Das Gupta",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:k-n-wanchoo",
+    "entity_type": "Judge",
+    "canonical_name": "K.N. Wanchoo",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "K.N. Wanchoo",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:lokeshwar-singh-panta",
+    "entity_type": "Judge",
+    "canonical_name": "Lokeshwar Singh Panta",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "Lokeshwar Singh Panta",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:m-b-shah",
+    "entity_type": "Judge",
+    "canonical_name": "M.B. Shah",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "M.B. Shah",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:m-r-shah",
+    "entity_type": "Judge",
+    "canonical_name": "M.R. Shah",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-74f1b1c23655d62b",
+        "surface_text": "M.R. Shah",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:natwarlal-h-bhagwati",
+    "entity_type": "Judge",
+    "canonical_name": "Natwarlal H. Bhagwati",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Natwarlal H. Bhagwati",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:p-b-gajendragadkar",
+    "entity_type": "Judge",
+    "canonical_name": "P.B. Gajendragadkar",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "P.B. Gajendragadkar",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:p-sathasivam",
+    "entity_type": "Judge",
+    "canonical_name": "P. Sathasivam",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "P. Sathasivam",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:r-f-nariman",
+    "entity_type": "Judge",
+    "canonical_name": "R.F. Nariman",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "R.F. Nariman",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:r-v-raveendran",
+    "entity_type": "Judge",
+    "canonical_name": "R V Raveendran",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "R V Raveendran",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:ranjan-gogoi",
+    "entity_type": "Judge",
+    "canonical_name": "Ranjan Gogoi",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "Ranjan Gogoi",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:sabyasachi-mukharji",
+    "entity_type": "Judge",
+    "canonical_name": "Sabyasachi Mukharji",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Sabyasachi Mukharji",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:v-ramaswami",
+    "entity_type": "Judge",
+    "canonical_name": "V. Ramaswami",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "V. Ramaswami",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "judge:vivian-bose",
+    "entity_type": "Judge",
+    "canonical_name": "Vivian Bose",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Vivian Bose",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.bench"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:balkishan-das",
+    "entity_type": "Party",
+    "canonical_name": "Balkishan Das",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Balkishan Das",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:bharat-sanchar-nigam-limited",
+    "entity_type": "Party",
+    "canonical_name": "Bharat Sanchar Nigam Limited",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Bharat Sanchar Nigam Limited",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:boghara-polyfab-pvt-ltd",
+    "entity_type": "Party",
+    "canonical_name": "Boghara Polyfab Pvt.Ltd",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "Boghara Polyfab Pvt.Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:delhi-development-authority",
+    "entity_type": "Party",
+    "canonical_name": "Delhi Development Authority",
+    "metadata": {},
+    "mention_count": 2,
+    "sample_mentions": [
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "Delhi Development Authority",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Delhi Development Authority",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:fateh-chand",
+    "entity_type": "Party",
+    "canonical_name": "Fateh Chand",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Fateh Chand",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:kailash-nath-associates",
+    "entity_type": "Party",
+    "canonical_name": "Kailash Nath Associates",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "Kailash Nath Associates",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:major-retd-inder-singh-rekhi",
+    "entity_type": "Party",
+    "canonical_name": "Major (Retd.) Inder Singh Rekhi",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Major (Retd.) Inder Singh Rekhi",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:maula-bux",
+    "entity_type": "Party",
+    "canonical_name": "Maula Bux",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Maula Bux",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:mugneeram-bangur-co-and-another",
+    "entity_type": "Party",
+    "canonical_name": "Mugneeram Bangur & Co., And Another",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Mugneeram Bangur & Co., And Another",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:national-insurance-co-ltd",
+    "entity_type": "Party",
+    "canonical_name": "National Insurance Co. Ltd",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "National Insurance Co. Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:nortel-networks-india-pvt-ltd",
+    "entity_type": "Party",
+    "canonical_name": "Nortel Networks India Pvt. Ltd",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Nortel Networks India Pvt. Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:oil-natural-gas-corporation-ltd",
+    "entity_type": "Party",
+    "canonical_name": "Oil & Natural Gas Corporation Ltd",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Oil & Natural Gas Corporation Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:r-l-kalathia-co",
+    "entity_type": "Party",
+    "canonical_name": "R.L. Kalathia & Co",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "R.L. Kalathia & Co",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:satyabrata-ghose",
+    "entity_type": "Party",
+    "canonical_name": "Satyabrata Ghose",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Satyabrata Ghose",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:saw-pipes-ltd",
+    "entity_type": "Party",
+    "canonical_name": "Saw Pipes Ltd",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Saw Pipes Ltd",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:saw-pipes-ltd-known-as-jindal-saw",
+    "entity_type": "Party",
+    "canonical_name": "Saw Pipes Ltd. (Known As Jindal Saw",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-74f1b1c23655d62b",
+        "surface_text": "Saw Pipes Ltd. (Known As Jindal Saw",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:state-of-gujarat",
+    "entity_type": "Party",
+    "canonical_name": "State Of Gujarat",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "surface_text": "State Of Gujarat",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:the-state-of-gujarat-and-anr",
+    "entity_type": "Party",
+    "canonical_name": "The State Of Gujarat And Anr",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-74f1b1c23655d62b",
+        "surface_text": "The State Of Gujarat And Anr",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "party:union-of-india",
+    "entity_type": "Party",
+    "canonical_name": "Union Of India",
+    "metadata": {},
+    "mention_count": 1,
+    "sample_mentions": [
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Union Of India",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      }
+    ]
+  },
+  {
+    "entity_id": "principle:duress-coercion",
+    "entity_type": "LegalPrinciple",
+    "canonical_name": "Coercion / Undue Influence in Release",
+    "metadata": {},
+    "mention_count": 13,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "coercion",
+        "offset_start": 1348,
+        "offset_end": 1356,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "coercion",
+        "offset_start": 1439,
+        "offset_end": 1447,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-arbitration-extract",
+        "surface_text": "coercion",
+        "offset_start": 6279,
+        "offset_end": 6287,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-arbitration-extract",
+        "surface_text": "undue influence",
+        "offset_start": 6289,
+        "offset_end": 6304,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "coercion",
+        "offset_start": 3919,
+        "offset_end": 3927,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "principle:proof-of-actual-loss",
+    "entity_type": "LegalPrinciple",
+    "canonical_name": "Proof of Actual Loss",
+    "metadata": {},
+    "mention_count": 10,
+    "sample_mentions": [
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "actual loss",
+        "offset_start": 24362,
+        "offset_end": 24373,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "legal injury",
+        "offset_start": 24469,
+        "offset_end": 24481,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Proof of loss",
+        "offset_start": 443,
+        "offset_end": 456,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "actual loss",
+        "offset_start": 15245,
+        "offset_end": 15256,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "actual loss",
+        "offset_start": 61030,
+        "offset_end": 61041,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "principle:reasonable-compensation",
+    "entity_type": "LegalPrinciple",
+    "canonical_name": "Reasonable Compensation Principle",
+    "metadata": {},
+    "mention_count": 14,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "reasonable compensation",
+        "offset_start": 12400,
+        "offset_end": 12423,
+        "source_field": "text"
+      },
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "reasonable compensation",
+        "offset_start": 14875,
+        "offset_end": 14898,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "reasonable compensation",
+        "offset_start": 2821,
+        "offset_end": 2844,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "reasonable compensation",
+        "offset_start": 20211,
+        "offset_end": 20234,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "reasonable compensation",
+        "offset_start": 21743,
+        "offset_end": 21766,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "section:ACA-1996-S11",
+    "entity_type": "StatutorySection",
+    "canonical_name": "Section 11 (Arbitration Act)",
+    "metadata": {
+      "statute_id": "statute:arbitration-act-1996"
+    },
+    "mention_count": 6,
+    "sample_mentions": [
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "section 11",
+        "offset_start": 8825,
+        "offset_end": 8835,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "section 11",
+        "offset_start": 9228,
+        "offset_end": 9238,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "section 11",
+        "offset_start": 11582,
+        "offset_end": 11592,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Section 11",
+        "offset_start": 434,
+        "offset_end": 444,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Section 11",
+        "offset_start": 575,
+        "offset_end": 585,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "section:ICA-1872-S56",
+    "entity_type": "StatutorySection",
+    "canonical_name": "Section 56 (Contract Act)",
+    "metadata": {
+      "statute_id": "statute:contract-act-1872"
+    },
+    "mention_count": 4,
+    "sample_mentions": [
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Section 56",
+        "offset_start": 70976,
+        "offset_end": 70986,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "Section 56",
+        "offset_start": 1264,
+        "offset_end": 1274,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "section 56",
+        "offset_start": 15008,
+        "offset_end": 15018,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-8fcec41b4f558d04",
+        "surface_text": "section 56",
+        "offset_start": 15639,
+        "offset_end": 15649,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "section:ICA-1872-S73",
+    "entity_type": "StatutorySection",
+    "canonical_name": "Section 73 (Contract Act)",
+    "metadata": {
+      "statute_id": "statute:contract-act-1872",
+      "document_id": "statute-contract-extract"
+    },
+    "mention_count": 7,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "73.Compensation for loss or damage caused by breach of contract.",
+        "offset_start": 1996,
+        "offset_end": 2060,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Section 73",
+        "offset_start": 33817,
+        "offset_end": 33827,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Section 73",
+        "offset_start": 80377,
+        "offset_end": 80387,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Section 73",
+        "offset_start": 85863,
+        "offset_end": 85873,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "Section 73",
+        "offset_start": 47178,
+        "offset_end": 47188,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "section:ICA-1872-S74",
+    "entity_type": "StatutorySection",
+    "canonical_name": "Section 74 (Contract Act)",
+    "metadata": {
+      "statute_id": "statute:contract-act-1872",
+      "document_id": "statute-contract-extract"
+    },
+    "mention_count": 11,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "74. Compensation for breach of contract where penalty stipulated for.",
+        "offset_start": 11960,
+        "offset_end": 12029,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Section 74",
+        "offset_start": 23087,
+        "offset_end": 23097,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Section 74",
+        "offset_start": 29210,
+        "offset_end": 29220,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Section 74",
+        "offset_start": 10296,
+        "offset_end": 10306,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Section 74",
+        "offset_start": 11345,
+        "offset_end": 11355,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "section:ICA-1872-S75",
+    "entity_type": "StatutorySection",
+    "canonical_name": "Section 75 (Contract Act)",
+    "metadata": {
+      "statute_id": "statute:contract-act-1872",
+      "document_id": "statute-contract-extract"
+    },
+    "mention_count": 2,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "75.Party rightfully rescinding contract, entitled to compensation.",
+        "offset_start": 15444,
+        "offset_end": 15510,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Section 75",
+        "offset_start": 3938,
+        "offset_end": 3948,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "section:LA-1963-ART137",
+    "entity_type": "StatutorySection",
+    "canonical_name": "Article 137 (Limitation Act)",
+    "metadata": {
+      "statute_id": "statute:limitation-act-1963"
+    },
+    "mention_count": 6,
+    "sample_mentions": [
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Article 137",
+        "offset_start": 580,
+        "offset_end": 591,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Article 137",
+        "offset_start": 1645,
+        "offset_end": 1656,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Article 137",
+        "offset_start": 5693,
+        "offset_end": 5704,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Article 137",
+        "offset_start": 4117,
+        "offset_end": 4128,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-abaf0e20b5b849c1",
+        "surface_text": "Article 137",
+        "offset_start": 11573,
+        "offset_end": 11584,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "statute:arbitration-act-1996",
+    "entity_type": "Statute",
+    "canonical_name": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+    "metadata": {
+      "document_id": "statute-arbitration-extract",
+      "page_map": [
+        {
+          "page": 9,
+          "offset_start": 0,
+          "offset_end": 3201
+        },
+        {
+          "page": 10,
+          "offset_start": 3203,
+          "offset_end": 6760
+        }
+      ],
+      "decision_date": null,
+      "court": null
+    },
+    "mention_count": 13,
+    "sample_mentions": [
+      {
+        "document_id": "statute-arbitration-extract",
+        "surface_text": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "ARBITRATION AND CONCILIATION ACT",
+        "offset_start": 262,
+        "offset_end": 294,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Arbitration and Conciliation Act, 1996",
+        "offset_start": 553,
+        "offset_end": 591,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "surface_text": "Arbitration Act",
+        "offset_start": 17716,
+        "offset_end": 17731,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "surface_text": "Arbitration Act",
+        "offset_start": 21048,
+        "offset_end": 21063,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "statute:contract-act-1872",
+    "entity_type": "Statute",
+    "canonical_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+    "metadata": {
+      "document_id": "statute-contract-extract",
+      "page_map": [
+        {
+          "page": 29,
+          "offset_start": 0,
+          "offset_end": 3407
+        },
+        {
+          "page": 30,
+          "offset_start": 3409,
+          "offset_end": 9484
+        },
+        {
+          "page": 31,
+          "offset_start": 9486,
+          "offset_end": 14157
+        },
+        {
+          "page": 32,
+          "offset_start": 14159,
+          "offset_end": 17618
+        }
+      ],
+      "decision_date": null,
+      "court": null
+    },
+    "mention_count": 16,
+    "sample_mentions": [
+      {
+        "document_id": "statute-contract-extract",
+        "surface_text": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Indian Contract Act, 1872",
+        "offset_start": 516,
+        "offset_end": 541,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Indian Contract Act",
+        "offset_start": 2896,
+        "offset_end": 2915,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-796c056cd27c4167",
+        "surface_text": "Indian Contract Act",
+        "offset_start": 21315,
+        "offset_end": 21334,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "surface_text": "Indian Contract Act",
+        "offset_start": 279,
+        "offset_end": 298,
+        "source_field": "text"
+      }
+    ]
+  },
+  {
+    "entity_id": "statute:limitation-act-1963",
+    "entity_type": "Statute",
+    "canonical_name": "Limitation Act, 1963 - supplied page 10",
+    "metadata": {
+      "document_id": "statute-limitation-extract",
+      "page_map": [
+        {
+          "page": 10,
+          "offset_start": 0,
+          "offset_end": 3801
+        }
+      ],
+      "decision_date": null,
+      "court": null
+    },
+    "mention_count": 8,
+    "sample_mentions": [
+      {
+        "document_id": "statute-limitation-extract",
+        "surface_text": "Limitation Act, 1963 - supplied page 10",
+        "offset_start": null,
+        "offset_end": null,
+        "source_field": "metadata.title"
+      },
+      {
+        "document_id": "sc-a2ed0c333c005b26",
+        "surface_text": "Limitation Act",
+        "offset_start": 27842,
+        "offset_end": 27856,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Limitation Act, 1963",
+        "offset_start": 558,
+        "offset_end": 578,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Limitation Act, 1963",
+        "offset_start": 1664,
+        "offset_end": 1684,
+        "source_field": "text"
+      },
+      {
+        "document_id": "sc-4c4284c9c3e39208",
+        "surface_text": "Limitation Act, 1963",
+        "offset_start": 5713,
+        "offset_end": 5733,
+        "source_field": "text"
+      }
+    ]
+  }
+]

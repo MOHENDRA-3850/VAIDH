@@ -1,0 +1,329 @@
+{
+  "pdfs_discovered_total": 12,
+  "pdfs_discovered_raw": 7,
+  "pdfs_discovered_client": 5,
+  "discovered_files": [
+    {
+      "path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "filename": "controlled_ocr_en_scan.pdf",
+      "byte_size": 55378,
+      "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "page_count": 1
+    },
+    {
+      "path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "filename": "controlled_ocr_hi_scan.pdf",
+      "byte_size": 54927,
+      "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "page_count": 1
+    },
+    {
+      "path": "data/raw_pdfs/statute-arbitration_source_en.pdf",
+      "filename": "statute-arbitration_source_en.pdf",
+      "byte_size": 845504,
+      "sha256": "6fb32e5ffe2581740345d948c1e362bfbb5018ca7958932cde8ca92436485b6c",
+      "page_count": 53
+    },
+    {
+      "path": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "filename": "statute-contract_source_en.pdf",
+      "byte_size": 712769,
+      "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "page_count": 53
+    },
+    {
+      "path": "data/raw_pdfs/statute-limitation_source_en.pdf",
+      "filename": "statute-limitation_source_en.pdf",
+      "byte_size": 414383,
+      "sha256": "570bb159bd1eb3452da545d922f24ccb012f4b8fef0ce45fe48798d929577cc6",
+      "page_count": 27
+    },
+    {
+      "path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "filename": "statute_contract_source_hi.pdf",
+      "byte_size": 1844543,
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "page_count": 41
+    },
+    {
+      "path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+      "filename": "statute_contract_source_hi_duplicate.pdf",
+      "byte_size": 1844543,
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "page_count": 41
+    },
+    {
+      "path": "data/matters/matter-a/petition.pdf",
+      "filename": "petition.pdf",
+      "byte_size": 278601,
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "page_count": 1
+    },
+    {
+      "path": "data/matters/matter-a/response_v1.pdf",
+      "filename": "response_v1.pdf",
+      "byte_size": 278517,
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "page_count": 1
+    },
+    {
+      "path": "data/matters/matter-a/response_v2.pdf",
+      "filename": "response_v2.pdf",
+      "byte_size": 278579,
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "page_count": 1
+    },
+    {
+      "path": "data/matters/matter-b/private_note.pdf",
+      "filename": "private_note.pdf",
+      "byte_size": 278348,
+      "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "page_count": 1
+    },
+    {
+      "path": "data/matters/matter-b/response.pdf",
+      "filename": "response.pdf",
+      "byte_size": 278272,
+      "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "page_count": 1
+    }
+  ],
+  "registry_stats": {
+    "documents_versions": 11,
+    "unique_document_ids": 10,
+    "duplicate_aliases": 1,
+    "pages_stored": 9,
+    "ocr_results": 3,
+    "entities": 69,
+    "chunks": 12
+  },
+  "document_extraction_statuses": {
+    "DISCOVERED_SOURCE_ONLY": 2,
+    "NATIVE_EXTRACTED": 6,
+    "OCR_COMPLETED": 2,
+    "OCR_FALLBACK_COMPLETED": 1
+  },
+  "duplicates_detected": [
+    {
+      "duplicate_id": 1,
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "canonical_doc_id": "statute-contract-source-hi",
+      "canonical_version": "download-snapshot",
+      "alias_filename": "statute_contract_source_hi_duplicate.pdf",
+      "alias_path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+      "detected_timestamp": "2026-12-20T07:59:19.540793+00:00"
+    }
+  ],
+  "version_conflicts": [],
+  "page_extraction_summary": {
+    "pages_extracted": 9,
+    "native_ok_pages": 6,
+    "empty_pages": 2,
+    "suspicious_short_pages": 0,
+    "scanned_pages": 2,
+    "corrupted_text_pages": 1,
+    "pages_requiring_ocr": 3,
+    "total_chars": 11536,
+    "total_words": 2026,
+    "quality_flags_by_page": {
+      "statute-contract-source-hi@download-snapshot:p2": [
+        "corrupted_devanagari_cmap_leading_i_matra:39/594"
+      ],
+      "controlled-ocr-en@v1:p1": [
+        "empty_native_text",
+        "scanned_image_only",
+        "policy_force_ocr"
+      ],
+      "controlled-ocr-hi@v1:p1": [
+        "empty_native_text",
+        "scanned_image_only",
+        "policy_force_ocr"
+      ]
+    }
+  },
+  "ocr_status_counts": {
+    "COMPLETED": 3
+  },
+  "ocr_details": [
+    {
+      "document_id": "controlled-ocr-en",
+      "version": "v1",
+      "page_number": 1,
+      "language": "eng",
+      "status": "COMPLETED",
+      "mean_confidence": 95.56,
+      "char_count": 321,
+      "error_message": null,
+      "cer_status": "EVALUATED",
+      "raw_cer_pct": 0.9404,
+      "norm_cer_pct": 0.0
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "version": "v1",
+      "page_number": 1,
+      "language": "hin",
+      "status": "COMPLETED",
+      "mean_confidence": 93.61,
+      "char_count": 312,
+      "error_message": null,
+      "cer_status": "EVALUATED",
+      "raw_cer_pct": 2.2727,
+      "norm_cer_pct": 1.3029
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "version": "download-snapshot",
+      "page_number": 2,
+      "language": "hin",
+      "status": "COMPLETED",
+      "mean_confidence": 92.67,
+      "char_count": 2819,
+      "error_message": null,
+      "cer_status": "NOT EVALUATED",
+      "raw_cer_pct": null,
+      "norm_cer_pct": null
+    }
+  ],
+  "entity_counts_by_type": {
+    "AMOUNT": 21,
+    "DATE": 11,
+    "DOCUMENT_REF": 15,
+    "PARTY": 22
+  },
+  "total_entities": 69,
+  "total_chunks": 12,
+  "registration_outcomes": [
+    {
+      "status": "REGISTERED",
+      "document_id": "statute-contract-extract-source",
+      "version": "download-snapshot",
+      "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "canonical_doc_id": "statute-contract-extract-source",
+      "canonical_version": "download-snapshot",
+      "message": "Registered statute-contract-extract-source@download-snapshot (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "statute-arbitration-extract-source",
+      "version": "download-snapshot",
+      "sha256": "6fb32e5ffe2581740345d948c1e362bfbb5018ca7958932cde8ca92436485b6c",
+      "canonical_doc_id": "statute-arbitration-extract-source",
+      "canonical_version": "download-snapshot",
+      "message": "Registered statute-arbitration-extract-source@download-snapshot (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "statute-limitation-extract-source",
+      "version": "download-snapshot",
+      "sha256": "570bb159bd1eb3452da545d922f24ccb012f4b8fef0ce45fe48798d929577cc6",
+      "canonical_doc_id": "statute-limitation-extract-source",
+      "canonical_version": "download-snapshot",
+      "message": "Registered statute-limitation-extract-source@download-snapshot (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "statute-contract-source-hi",
+      "version": "download-snapshot",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "canonical_doc_id": "statute-contract-source-hi",
+      "canonical_version": "download-snapshot",
+      "message": "Registered statute-contract-source-hi@download-snapshot (active=True)."
+    },
+    {
+      "status": "DUPLICATE_ALIAS",
+      "document_id": "statute-contract-source-hi",
+      "version": "download-snapshot",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "canonical_doc_id": "statute-contract-source-hi",
+      "canonical_version": "download-snapshot",
+      "message": "Exact byte duplicate of statute-contract-source-hi@download-snapshot recorded as alias 'statute_contract_source_hi_duplicate.pdf'."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "controlled-ocr-en",
+      "version": "v1",
+      "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "canonical_doc_id": "controlled-ocr-en",
+      "canonical_version": "v1",
+      "message": "Registered controlled-ocr-en@v1 (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "controlled-ocr-hi",
+      "version": "v1",
+      "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "canonical_doc_id": "controlled-ocr-hi",
+      "canonical_version": "v1",
+      "message": "Registered controlled-ocr-hi@v1 (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "matter-a-petition",
+      "version": "v1",
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "canonical_doc_id": "matter-a-petition",
+      "canonical_version": "v1",
+      "message": "Registered matter-a-petition@v1 (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "matter-a-response",
+      "version": "v1",
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "canonical_doc_id": "matter-a-response",
+      "canonical_version": "v1",
+      "message": "Registered matter-a-response@v1 (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "matter-a-response",
+      "version": "v2",
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "canonical_doc_id": "matter-a-response",
+      "canonical_version": "v2",
+      "message": "Registered matter-a-response@v2 (active=False)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "matter-b-note",
+      "version": "v1",
+      "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "canonical_doc_id": "matter-b-note",
+      "canonical_version": "v1",
+      "message": "Registered matter-b-note@v1 (active=True)."
+    },
+    {
+      "status": "REGISTERED",
+      "document_id": "matter-b-response",
+      "version": "v1",
+      "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "canonical_doc_id": "matter-b-response",
+      "canonical_version": "v1",
+      "message": "Registered matter-b-response@v1 (active=True)."
+    }
+  ],
+  "tesseract_available": true,
+  "ocr_overall_cer": {
+    "evaluated_pages": 2,
+    "not_evaluated_pages": 1,
+    "raw_micro_cer": 0.01594896331738437,
+    "raw_micro_cer_pct": 1.5949,
+    "raw_macro_cer": 0.016065830721003135,
+    "raw_macro_cer_pct": 1.6066,
+    "raw_total_edit_distance": 10,
+    "raw_total_reference_chars": 627,
+    "normalized_micro_cer": 0.0064,
+    "normalized_micro_cer_pct": 0.64,
+    "normalized_macro_cer": 0.006514657980456026,
+    "normalized_macro_cer_pct": 0.6515,
+    "normalized_total_edit_distance": 4,
+    "normalized_total_reference_chars": 625
+  },
+  "tesseract_version": "tesseract v5.5.3.20260724",
+  "tesseract_languages": [
+    "eng",
+    "hin",
+    "osd"
+  ]
+}

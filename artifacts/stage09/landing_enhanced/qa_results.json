@@ -1,0 +1,101 @@
+{
+  "timestamp": "2026-12-22T16:55:27.337Z",
+  "screenshots": [
+    "enh_01_ashoka_opening.png",
+    "enh_06_transition_mid.png",
+    "enh_02_court_complete.png",
+    "enh_03_lady_complete.png",
+    "enh_04_vaidh_reveal.png",
+    "enh_05_atlas_band.png",
+    "enh_07_mobile_ashoka_390.png"
+  ],
+  "crossedFlagsRemoved": true,
+  "ashokaCornerPresent": true,
+  "overflowAudits": [
+    {
+      "file": "enh_01_ashoka_opening.png",
+      "overflowPx": 0
+    },
+    {
+      "file": "enh_06_transition_mid.png",
+      "overflowPx": 0
+    },
+    {
+      "file": "enh_02_court_complete.png",
+      "overflowPx": 0
+    },
+    {
+      "file": "enh_03_lady_complete.png",
+      "overflowPx": 0
+    },
+    {
+      "file": "enh_04_vaidh_reveal.png",
+      "overflowPx": 0
+    },
+    {
+      "file": "enh_05_atlas_band.png",
+      "overflowPx": 0
+    },
+    {
+      "file": "enh_07_mobile_ashoka_390.png",
+      "overflowPx": 0
+    }
+  ],
+  "apiEndpointChecks": [
+    {
+      "endpoint": "/api/health",
+      "status": 200,
+      "contentType": "application/json",
+      "acao": null,
+      "isJson": true
+    },
+    {
+      "endpoint": "/api/dashboard",
+      "status": 200,
+      "contentType": "application/json",
+      "acao": null,
+      "isJson": true
+    },
+    {
+      "endpoint": "/api/graph/summary",
+      "status": 200,
+      "contentType": "application/json",
+      "acao": null,
+      "isJson": true
+    },
+    {
+      "endpoint": "/api/meetings/summary",
+      "status": 200,
+      "contentType": "application/json",
+      "acao": null,
+      "isJson": true
+    },
+    {
+      "endpoint": "/api/system/monitor",
+      "status": 200,
+      "contentType": "application/json",
+      "acao": null,
+      "isJson": true
+    },
+    {
+      "endpoint": "/api/nonexistent-endpoint-check",
+      "status": 404,
+      "contentType": "application/json",
+      "acao": null,
+      "isJson": true
+    },
+    {
+      "endpoint": "OPTIONS /api/health (Origin: netlify.app)",
+      "status": 405,
+      "contentType": "application/json",
+      "acao": "http://127.0.0.1:8000",
+      "isJson": false
+    }
+  ],
+  "pageErrors": [],
+  "appConsoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 405 (Method Not Allowed)"
+  ],
+  "offlineFontErrors": 2
+}

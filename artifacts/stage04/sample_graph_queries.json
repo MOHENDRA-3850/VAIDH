@@ -1,0 +1,805 @@
+{
+  "cases_citing_fateh_chand": [
+    {
+      "case": {
+        "entity_id": "case:sc-2438a5933b0f5db1",
+        "entity_type": "LegalCase",
+        "canonical_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "metadata": {
+          "document_id": "sc-2438a5933b0f5db1",
+          "case_family_id": "family-9eae361f9632a3ef",
+          "decision_date": "2003-04-17",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-2438a5933b0f5db1",
+        "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "relation_type": "CASE_CITES_CASE",
+        "target_entity": "case:sc-796c056cd27c4167",
+        "target_name": "Fateh Chand vs Balkishan Das",
+        "edge_key": "CASE_CITES_CASE:sc-2438a5933b0f5db1:4",
+        "document_id": "sc-2438a5933b0f5db1",
+        "evidence_quote": " V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Ram",
+        "offset_start": 56392,
+        "offset_end": 56620,
+        "extraction_method": "disambiguated_case_citation_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.95,
+        "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-7e4e483983b04ca5",
+        "entity_type": "LegalCase",
+        "canonical_name": "Maula Bux vs Union Of India",
+        "metadata": {
+          "document_id": "sc-7e4e483983b04ca5",
+          "case_family_id": "family-0c1ed13a09bc2452",
+          "decision_date": "1969-08-19",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-7e4e483983b04ca5",
+        "source_name": "Maula Bux vs Union Of India",
+        "relation_type": "CASE_CITES_CASE",
+        "target_entity": "case:sc-796c056cd27c4167",
+        "target_name": "Fateh Chand vs Balkishan Das",
+        "edge_key": "CASE_CITES_CASE:sc-7e4e483983b04ca5:40",
+        "document_id": "sc-7e4e483983b04ca5",
+        "evidence_quote": "h of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayach",
+        "offset_start": 2447,
+        "offset_end": 2658,
+        "extraction_method": "disambiguated_case_citation_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.95,
+        "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-a2ed0c333c005b26",
+        "entity_type": "LegalCase",
+        "canonical_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "metadata": {
+          "document_id": "sc-a2ed0c333c005b26",
+          "case_family_id": "family-a330c08ff684ecce",
+          "decision_date": "2015-01-09",
+          "court": "Supreme Court of India",
+          "split": "train"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-a2ed0c333c005b26",
+        "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "relation_type": "CASE_CITES_CASE",
+        "target_entity": "case:sc-796c056cd27c4167",
+        "target_name": "Fateh Chand vs Balkishan Das",
+        "edge_key": "CASE_CITES_CASE:sc-a2ed0c333c005b26:61",
+        "document_id": "sc-a2ed0c333c005b26",
+        "evidence_quote": "for breach of contract under Section 74 only where damage or loss is caused by such breach.\n\n34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to eliminate the somewhat el",
+        "offset_start": 36370,
+        "offset_end": 36598,
+        "extraction_method": "disambiguated_case_citation_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.95,
+        "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+      }
+    }
+  ],
+  "cases_discussing_contract_act": [
+    {
+      "case": {
+        "entity_id": "case:sc-2438a5933b0f5db1",
+        "entity_type": "LegalCase",
+        "canonical_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "metadata": {
+          "document_id": "sc-2438a5933b0f5db1",
+          "case_family_id": "family-9eae361f9632a3ef",
+          "decision_date": "2003-04-17",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-2438a5933b0f5db1",
+        "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S73",
+        "target_name": "Section 73 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:1",
+        "document_id": "sc-2438a5933b0f5db1",
+        "evidence_quote": "of serious irregularity affecting the tribunal, the proceedings or the award. A party may lose the right to object (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and (3).\n\n(2) Serious irregularity means an i",
+        "offset_start": 33697,
+        "offset_end": 33947,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S73"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-2438a5933b0f5db1",
+        "entity_type": "LegalCase",
+        "canonical_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "metadata": {
+          "document_id": "sc-2438a5933b0f5db1",
+          "case_family_id": "family-9eae361f9632a3ef",
+          "decision_date": "2003-04-17",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-2438a5933b0f5db1",
+        "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:2",
+        "document_id": "sc-2438a5933b0f5db1",
+        "evidence_quote": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered becaus",
+        "offset_start": 48447,
+        "offset_end": 48697,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S74"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-2438a5933b0f5db1",
+        "entity_type": "LegalCase",
+        "canonical_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "metadata": {
+          "document_id": "sc-2438a5933b0f5db1",
+          "case_family_id": "family-9eae361f9632a3ef",
+          "decision_date": "2003-04-17",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-2438a5933b0f5db1",
+        "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S75",
+        "target_name": "Section 75 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:3",
+        "document_id": "sc-2438a5933b0f5db1",
+        "evidence_quote": "public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clauses (i) to (iv) of s",
+        "offset_start": 3818,
+        "offset_end": 4068,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S75"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-796c056cd27c4167",
+        "entity_type": "LegalCase",
+        "canonical_name": "Fateh Chand vs Balkishan Das",
+        "metadata": {
+          "document_id": "sc-796c056cd27c4167",
+          "case_family_id": "family-48d44e95f30ff85b",
+          "decision_date": "1963-01-15",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-796c056cd27c4167",
+        "source_name": "Fateh Chand vs Balkishan Das",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-796c056cd27c4167:27",
+        "document_id": "sc-796c056cd27c4167",
+        "evidence_quote": "t shall be deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum",
+        "offset_start": 22967,
+        "offset_end": 23217,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S74"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-7e4e483983b04ca5",
+        "entity_type": "LegalCase",
+        "canonical_name": "Maula Bux vs Union Of India",
+        "metadata": {
+          "document_id": "sc-7e4e483983b04ca5",
+          "case_family_id": "family-0c1ed13a09bc2452",
+          "decision_date": "1969-08-19",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-7e4e483983b04ca5",
+        "source_name": "Maula Bux vs Union Of India",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-7e4e483983b04ca5:39",
+        "document_id": "sc-7e4e483983b04ca5",
+        "evidence_quote": "laimed as security for guaranteeing due performance of the contracts.Such deposits cannot be regarded as earnest money. Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is named in the contract as the amount to be p",
+        "offset_start": 10176,
+        "offset_end": 10426,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S74"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-a2ed0c333c005b26",
+        "entity_type": "LegalCase",
+        "canonical_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "metadata": {
+          "document_id": "sc-a2ed0c333c005b26",
+          "case_family_id": "family-a330c08ff684ecce",
+          "decision_date": "2015-01-09",
+          "court": "Supreme Court of India",
+          "split": "train"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-a2ed0c333c005b26",
+        "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S73",
+        "target_name": "Section 73 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-a2ed0c333c005b26:58",
+        "document_id": "sc-a2ed0c333c005b26",
+        "evidence_quote": " of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss",
+        "offset_start": 47058,
+        "offset_end": 47308,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S73"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-a2ed0c333c005b26",
+        "entity_type": "LegalCase",
+        "canonical_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "metadata": {
+          "document_id": "sc-a2ed0c333c005b26",
+          "case_family_id": "family-a330c08ff684ecce",
+          "decision_date": "2015-01-09",
+          "court": "Supreme Court of India",
+          "split": "train"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-a2ed0c333c005b26",
+        "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-a2ed0c333c005b26:59",
+        "document_id": "sc-a2ed0c333c005b26",
+        "evidence_quote": "d the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately a",
+        "offset_start": 32977,
+        "offset_end": 33227,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      },
+      "via": "section:ICA-1872-S74"
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-a2ed0c333c005b26",
+        "entity_type": "LegalCase",
+        "canonical_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "metadata": {
+          "document_id": "sc-a2ed0c333c005b26",
+          "case_family_id": "family-a330c08ff684ecce",
+          "decision_date": "2015-01-09",
+          "court": "Supreme Court of India",
+          "split": "train"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-a2ed0c333c005b26",
+        "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "relation_type": "CASE_INTERPRETS_STATUTE",
+        "target_entity": "statute:contract-act-1872",
+        "target_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+        "edge_key": "CASE_INTERPRETS_STATUTE:sc-a2ed0c333c005b26:71",
+        "document_id": "sc-a2ed0c333c005b26",
+        "evidence_quote": "tter of 1.12.1987 had been issued under a mistake of fact, it would be void under Section 20 of the Contract Act and the said letter should, therefore, be ignored. If it is ignored, then the termination of the co",
+        "offset_start": 15268,
+        "offset_end": 15480,
+        "extraction_method": "statute_plus_interpretive_cue_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Judgment explicitly references this statute alongside interpretive/section wording."
+      },
+      "via": null
+    }
+  ],
+  "cases_for_no_dues_issue": [
+    {
+      "case": {
+        "entity_id": "case:sc-ab2a746e4d3deaf9",
+        "entity_type": "LegalCase",
+        "canonical_name": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+        "metadata": {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "case_family_id": "family-43b8968773581a1b",
+          "decision_date": "2008-09-18",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-ab2a746e4d3deaf9",
+        "source_name": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+        "relation_type": "CASE_CONCERNS_ISSUE",
+        "target_entity": "issue:no-dues-full-settlement",
+        "target_name": "Disputed No-Dues / Full & Final Settlement",
+        "edge_key": "CASE_CONCERNS_ISSUE:sc-ab2a746e4d3deaf9:74",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "evidence_quote": "voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent t",
+        "offset_start": 3507,
+        "offset_end": 3712,
+        "extraction_method": "issue_phrase_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.85,
+        "note": "Verbatim issue/principle phrase matched inside judgment text."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-abaf0e20b5b849c1",
+        "entity_type": "LegalCase",
+        "canonical_name": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+        "metadata": {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "case_family_id": "family-b1735b60abed020d",
+          "decision_date": "2021-03-10",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-abaf0e20b5b849c1",
+        "source_name": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+        "relation_type": "CASE_CONCERNS_ISSUE",
+        "target_entity": "issue:no-dues-full-settlement",
+        "target_name": "Disputed No-Dues / Full & Final Settlement",
+        "edge_key": "CASE_CONCERNS_ISSUE:sc-abaf0e20b5b849c1:86",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "evidence_quote": "dment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is dif",
+        "offset_start": 35387,
+        "offset_end": 35590,
+        "extraction_method": "issue_phrase_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.85,
+        "note": "Verbatim issue/principle phrase matched inside judgment text."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-efbf193a24e75f12",
+        "entity_type": "LegalCase",
+        "canonical_name": "R.L. Kalathia & Co vs State Of Gujarat",
+        "metadata": {
+          "document_id": "sc-efbf193a24e75f12",
+          "case_family_id": "family-b8beb9d864ac80cb",
+          "decision_date": "2011-01-14",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-efbf193a24e75f12",
+        "source_name": "R.L. Kalathia & Co vs State Of Gujarat",
+        "relation_type": "CASE_CONCERNS_ISSUE",
+        "target_entity": "issue:no-dues-full-settlement",
+        "target_name": "Disputed No-Dues / Full & Final Settlement",
+        "edge_key": "CASE_CONCERNS_ISSUE:sc-efbf193a24e75f12:98",
+        "document_id": "sc-efbf193a24e75f12",
+        "evidence_quote": "ica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor. The following conclusions are relevant which read as under:- \"16. Sin",
+        "offset_start": 10692,
+        "offset_end": 10892,
+        "extraction_method": "issue_phrase_regex",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.85,
+        "note": "Verbatim issue/principle phrase matched inside judgment text."
+      }
+    }
+  ],
+  "relationships_ongc_and_fateh_chand": [
+    {
+      "source_entity": "case:sc-2438a5933b0f5db1",
+      "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "relation_type": "CASE_CITES_CASE",
+      "target_entity": "case:sc-796c056cd27c4167",
+      "target_name": "Fateh Chand vs Balkishan Das",
+      "edge_key": "CASE_CITES_CASE:sc-2438a5933b0f5db1:4",
+      "document_id": "sc-2438a5933b0f5db1",
+      "evidence_quote": " V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Ram",
+      "offset_start": 56392,
+      "offset_end": 56620,
+      "extraction_method": "disambiguated_case_citation_regex",
+      "verification_status": "extracted_explicit",
+      "confidence": 0.95,
+      "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+    }
+  ],
+  "cases_connected_via_section_74": [
+    {
+      "case": {
+        "entity_id": "case:sc-2438a5933b0f5db1",
+        "entity_type": "LegalCase",
+        "canonical_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "metadata": {
+          "document_id": "sc-2438a5933b0f5db1",
+          "case_family_id": "family-9eae361f9632a3ef",
+          "decision_date": "2003-04-17",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-2438a5933b0f5db1",
+        "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:2",
+        "document_id": "sc-2438a5933b0f5db1",
+        "evidence_quote": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered becaus",
+        "offset_start": 48447,
+        "offset_end": 48697,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-796c056cd27c4167",
+        "entity_type": "LegalCase",
+        "canonical_name": "Fateh Chand vs Balkishan Das",
+        "metadata": {
+          "document_id": "sc-796c056cd27c4167",
+          "case_family_id": "family-48d44e95f30ff85b",
+          "decision_date": "1963-01-15",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-796c056cd27c4167",
+        "source_name": "Fateh Chand vs Balkishan Das",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-796c056cd27c4167:27",
+        "document_id": "sc-796c056cd27c4167",
+        "evidence_quote": "t shall be deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum",
+        "offset_start": 22967,
+        "offset_end": 23217,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-7e4e483983b04ca5",
+        "entity_type": "LegalCase",
+        "canonical_name": "Maula Bux vs Union Of India",
+        "metadata": {
+          "document_id": "sc-7e4e483983b04ca5",
+          "case_family_id": "family-0c1ed13a09bc2452",
+          "decision_date": "1969-08-19",
+          "court": "Supreme Court of India",
+          "split": "public_eval"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-7e4e483983b04ca5",
+        "source_name": "Maula Bux vs Union Of India",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-7e4e483983b04ca5:39",
+        "document_id": "sc-7e4e483983b04ca5",
+        "evidence_quote": "laimed as security for guaranteeing due performance of the contracts.Such deposits cannot be regarded as earnest money. Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is named in the contract as the amount to be p",
+        "offset_start": 10176,
+        "offset_end": 10426,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      }
+    },
+    {
+      "case": {
+        "entity_id": "case:sc-a2ed0c333c005b26",
+        "entity_type": "LegalCase",
+        "canonical_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "metadata": {
+          "document_id": "sc-a2ed0c333c005b26",
+          "case_family_id": "family-a330c08ff684ecce",
+          "decision_date": "2015-01-09",
+          "court": "Supreme Court of India",
+          "split": "train"
+        }
+      },
+      "edge": {
+        "source_entity": "case:sc-a2ed0c333c005b26",
+        "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+        "relation_type": "CASE_APPLIES_SECTION",
+        "target_entity": "section:ICA-1872-S74",
+        "target_name": "Section 74 (Contract Act)",
+        "edge_key": "CASE_APPLIES_SECTION:sc-a2ed0c333c005b26:59",
+        "document_id": "sc-a2ed0c333c005b26",
+        "evidence_quote": "d the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately a",
+        "offset_start": 32977,
+        "offset_end": 33227,
+        "extraction_method": "section_regex_with_domain_guard",
+        "verification_status": "extracted_explicit",
+        "confidence": 0.9,
+        "note": "Grounded section reference linked to statute:contract-act-1872."
+      }
+    }
+  ],
+  "paths_ongc_to_contract_act_extract": [
+    {
+      "nodes": [
+        "case:sc-2438a5933b0f5db1",
+        "case:sc-a2ed0c333c005b26",
+        "statute:contract-act-1872"
+      ],
+      "hop_count": 2,
+      "edges": [
+        {
+          "source_entity": "case:sc-a2ed0c333c005b26",
+          "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+          "relation_type": "CASE_CITES_CASE",
+          "target_entity": "case:sc-2438a5933b0f5db1",
+          "target_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "edge_key": "CASE_CITES_CASE:sc-a2ed0c333c005b26:60",
+          "document_id": "sc-a2ed0c333c005b26",
+          "evidence_quote": "espondents would have had an opportunity of meeting such a claim.\"(At page 142)\n\n37. And finally in ONGC Ltd. v. Saw Pipes Ltd., (2003) 5 SCC 705, it was held: \"64. It is apparent from the aforesaid reasoning recorded by t",
+          "offset_start": 46557,
+          "offset_end": 46779,
+          "extraction_method": "disambiguated_case_citation_regex",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.95,
+          "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+        },
+        {
+          "source_entity": "case:sc-a2ed0c333c005b26",
+          "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+          "relation_type": "CASE_INTERPRETS_STATUTE",
+          "target_entity": "statute:contract-act-1872",
+          "target_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "edge_key": "CASE_INTERPRETS_STATUTE:sc-a2ed0c333c005b26:71",
+          "document_id": "sc-a2ed0c333c005b26",
+          "evidence_quote": "tter of 1.12.1987 had been issued under a mistake of fact, it would be void under Section 20 of the Contract Act and the said letter should, therefore, be ignored. If it is ignored, then the termination of the co",
+          "offset_start": 15268,
+          "offset_end": 15480,
+          "extraction_method": "statute_plus_interpretive_cue_regex",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.9,
+          "note": "Judgment explicitly references this statute alongside interpretive/section wording."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        "case:sc-2438a5933b0f5db1",
+        "section:ICA-1872-S73",
+        "statute:contract-act-1872"
+      ],
+      "hop_count": 2,
+      "edges": [
+        {
+          "source_entity": "case:sc-2438a5933b0f5db1",
+          "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "relation_type": "CASE_APPLIES_SECTION",
+          "target_entity": "section:ICA-1872-S73",
+          "target_name": "Section 73 (Contract Act)",
+          "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:1",
+          "document_id": "sc-2438a5933b0f5db1",
+          "evidence_quote": "of serious irregularity affecting the tribunal, the proceedings or the award. A party may lose the right to object (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and (3).\n\n(2) Serious irregularity means an i",
+          "offset_start": 33697,
+          "offset_end": 33947,
+          "extraction_method": "section_regex_with_domain_guard",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.9,
+          "note": "Grounded section reference linked to statute:contract-act-1872."
+        },
+        {
+          "source_entity": "statute:contract-act-1872",
+          "source_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "relation_type": "STATUTE_CONTAINS_SECTION",
+          "target_entity": "section:ICA-1872-S73",
+          "target_name": "Section 73 (Contract Act)",
+          "edge_key": "STATUTE_CONTAINS_SECTION:statute-contract-extract:105",
+          "document_id": "statute-contract-extract",
+          "evidence_quote": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss",
+          "offset_start": 1996,
+          "offset_end": 2226,
+          "extraction_method": "regex_section_heading",
+          "verification_status": "extracted_explicit",
+          "confidence": 1.0,
+          "note": "Verified directly against Indian Contract Act statutory extract heading."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        "case:sc-2438a5933b0f5db1",
+        "section:ICA-1872-S74",
+        "statute:contract-act-1872"
+      ],
+      "hop_count": 2,
+      "edges": [
+        {
+          "source_entity": "case:sc-2438a5933b0f5db1",
+          "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "relation_type": "CASE_APPLIES_SECTION",
+          "target_entity": "section:ICA-1872-S74",
+          "target_name": "Section 74 (Contract Act)",
+          "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:2",
+          "document_id": "sc-2438a5933b0f5db1",
+          "evidence_quote": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered becaus",
+          "offset_start": 48447,
+          "offset_end": 48697,
+          "extraction_method": "section_regex_with_domain_guard",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.9,
+          "note": "Grounded section reference linked to statute:contract-act-1872."
+        },
+        {
+          "source_entity": "statute:contract-act-1872",
+          "source_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "relation_type": "STATUTE_CONTAINS_SECTION",
+          "target_entity": "section:ICA-1872-S74",
+          "target_name": "Section 74 (Contract Act)",
+          "edge_key": "STATUTE_CONTAINS_SECTION:statute-contract-extract:106",
+          "document_id": "statute-contract-extract",
+          "evidence_quote": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stip",
+          "offset_start": 11960,
+          "offset_end": 12192,
+          "extraction_method": "regex_section_heading",
+          "verification_status": "extracted_explicit",
+          "confidence": 1.0,
+          "note": "Verified directly against Indian Contract Act statutory extract heading."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        "case:sc-2438a5933b0f5db1",
+        "section:ICA-1872-S75",
+        "statute:contract-act-1872"
+      ],
+      "hop_count": 2,
+      "edges": [
+        {
+          "source_entity": "case:sc-2438a5933b0f5db1",
+          "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "relation_type": "CASE_APPLIES_SECTION",
+          "target_entity": "section:ICA-1872-S75",
+          "target_name": "Section 75 (Contract Act)",
+          "edge_key": "CASE_APPLIES_SECTION:sc-2438a5933b0f5db1:3",
+          "document_id": "sc-2438a5933b0f5db1",
+          "evidence_quote": "public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clauses (i) to (iv) of s",
+          "offset_start": 3818,
+          "offset_end": 4068,
+          "extraction_method": "section_regex_with_domain_guard",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.9,
+          "note": "Grounded section reference linked to statute:contract-act-1872."
+        },
+        {
+          "source_entity": "statute:contract-act-1872",
+          "source_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "relation_type": "STATUTE_CONTAINS_SECTION",
+          "target_entity": "section:ICA-1872-S75",
+          "target_name": "Section 75 (Contract Act)",
+          "edge_key": "STATUTE_CONTAINS_SECTION:statute-contract-extract:107",
+          "document_id": "statute-contract-extract",
+          "evidence_quote": "75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully \nrescinds a contract is entitled to compensation for any damage which he has sustained through the  \nnon-fulfilment of the contract. \nIllust",
+          "offset_start": 15444,
+          "offset_end": 15675,
+          "extraction_method": "regex_section_heading",
+          "verification_status": "extracted_explicit",
+          "confidence": 1.0,
+          "note": "Verified directly against Indian Contract Act statutory extract heading."
+        }
+      ]
+    },
+    {
+      "nodes": [
+        "case:sc-2438a5933b0f5db1",
+        "case:sc-796c056cd27c4167",
+        "case:sc-a2ed0c333c005b26",
+        "statute:contract-act-1872"
+      ],
+      "hop_count": 3,
+      "edges": [
+        {
+          "source_entity": "case:sc-2438a5933b0f5db1",
+          "source_name": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "relation_type": "CASE_CITES_CASE",
+          "target_entity": "case:sc-796c056cd27c4167",
+          "target_name": "Fateh Chand vs Balkishan Das",
+          "edge_key": "CASE_CITES_CASE:sc-2438a5933b0f5db1:4",
+          "document_id": "sc-2438a5933b0f5db1",
+          "evidence_quote": " V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Ram",
+          "offset_start": 56392,
+          "offset_end": 56620,
+          "extraction_method": "disambiguated_case_citation_regex",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.95,
+          "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+        },
+        {
+          "source_entity": "case:sc-a2ed0c333c005b26",
+          "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+          "relation_type": "CASE_CITES_CASE",
+          "target_entity": "case:sc-796c056cd27c4167",
+          "target_name": "Fateh Chand vs Balkishan Das",
+          "edge_key": "CASE_CITES_CASE:sc-a2ed0c333c005b26:61",
+          "document_id": "sc-a2ed0c333c005b26",
+          "evidence_quote": "for breach of contract under Section 74 only where damage or loss is caused by such breach.\n\n34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to eliminate the somewhat el",
+          "offset_start": 36370,
+          "offset_end": 36598,
+          "extraction_method": "disambiguated_case_citation_regex",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.95,
+          "note": "Citation records mention only — does NOT imply the cited case was followed or approved."
+        },
+        {
+          "source_entity": "case:sc-a2ed0c333c005b26",
+          "source_name": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+          "relation_type": "CASE_INTERPRETS_STATUTE",
+          "target_entity": "statute:contract-act-1872",
+          "target_name": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "edge_key": "CASE_INTERPRETS_STATUTE:sc-a2ed0c333c005b26:71",
+          "document_id": "sc-a2ed0c333c005b26",
+          "evidence_quote": "tter of 1.12.1987 had been issued under a mistake of fact, it would be void under Section 20 of the Contract Act and the said letter should, therefore, be ignored. If it is ignored, then the termination of the co",
+          "offset_start": 15268,
+          "offset_end": 15480,
+          "extraction_method": "statute_plus_interpretive_cue_regex",
+          "verification_status": "extracted_explicit",
+          "confidence": 0.9,
+          "note": "Judgment explicitly references this statute alongside interpretive/section wording."
+        }
+      ]
+    }
+  ]
+}
